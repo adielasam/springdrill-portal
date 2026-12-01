@@ -22,6 +22,7 @@ export function SiteFooter() {
           <ul>
             <li><a href="/tools/remove-background">Background remover</a></li>
             <li><a href="/jamb-practice">JAMB practice</a></li>
+            <li><a href="/waec-practice">WAEC practice</a></li>
           </ul>
         </nav>
 

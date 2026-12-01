@@ -54,7 +54,7 @@ export async function proxy(request: NextRequest) {
     'admin_dashboard.html', 'teacher_dashboard.html', 'student_dashboard.html',
     'admin_create_user.html', 'vendor_dashboard.html', 'school_setup.html',
     'school_signup.html', 'school.html', 'school_paused.html',
-    'contact', 'jamb-practice', 'tools', 'high', 'api', 'sitemap.xml', 'robots.txt',
+    'contact', 'jamb-practice', 'waec-practice', 'tools', 'high', 'api', 'sitemap.xml', 'robots.txt',
   ]);
   const SUBDOMAIN_RESERVED = new Set(['www', 'api']);
   const schoolDomain = process.env.SCHOOL_DOMAIN;

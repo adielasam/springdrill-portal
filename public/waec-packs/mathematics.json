@@ -1,0 +1,306 @@
+{
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": "Add the indices when multiplying and subtract when dividing: 2³ × 2² ÷ 2⁴ = 2^(3 + 2 − 4) = 2¹ = 2.",
+   "id": "waec-mathematics-001",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "text": "Simplify 2³ × 2² ÷ 2⁴.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "36 = 2² × 3² and 60 = 2² × 3 × 5. The common prime factors are 2² × 3 = 12.",
+   "id": "waec-mathematics-002",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "24",
+    "36"
+   ],
+   "text": "Find the highest common factor (HCF) of 36 and 60.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "3x − 7 = 11, so 3x = 18 and x = 6.",
+   "id": "waec-mathematics-003",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "text": "Solve the equation 3x − 7 = 11.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Two numbers that multiply to 6 and add to 5 are 2 and 3, so x² + 5x + 6 = (x + 2)(x + 3).",
+   "id": "waec-mathematics-004",
+   "options": [
+    "(x + 1)(x + 6)",
+    "(x + 2)(x + 3)",
+    "(x − 2)(x − 3)",
+    "(x + 3)(x + 3)",
+    "(x + 2)(x + 2)"
+   ],
+   "text": "Factorise x² + 5x + 6.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 3,
+   "explanation": "Adding the two equations: (x + y) + (x − y) = 10 + 4, so 2x = 14 and x = 7.",
+   "id": "waec-mathematics-005",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "text": "If x + y = 10 and x − y = 4, find the value of x.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3. The smaller root is 2.",
+   "id": "waec-mathematics-006",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "text": "Find the smaller root of the equation x² − 5x + 6 = 0.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "After a 10% discount the buyer pays 90% of the original price. Original price = ₦4,500 ÷ 0.90 = ₦5,000.",
+   "id": "waec-mathematics-007",
+   "options": [
+    "₦4,050",
+    "₦4,950",
+    "₦5,000",
+    "₦5,500",
+    "₦6,000"
+   ],
+   "text": "A shirt costs ₦4,500 after a 10% discount. What was the original price of the shirt?",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "Complementary angles add to 90°. The ratio 2 : 3 has 5 parts, so each part is 90° ÷ 5 = 18°. The larger angle is 3 × 18° = 54°.",
+   "id": "waec-mathematics-008",
+   "options": [
+    "36°",
+    "45°",
+    "54°",
+    "60°",
+    "72°"
+   ],
+   "text": "Two complementary angles are in the ratio 2 : 3. Find the larger angle.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "By Pythagoras' theorem, height² = 5² − 3² = 25 − 9 = 16, so the height is 4 m.",
+   "id": "waec-mathematics-009",
+   "options": [
+    "2 m",
+    "3 m",
+    "4 m",
+    "5 m",
+    "6 m"
+   ],
+   "text": "A ladder 5 m long leans against a vertical wall with its foot 3 m from the wall. How high up the wall does the ladder reach?",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "sin²θ + cos²θ = 1, so cos²θ = 1 − 9/25 = 16/25 and cos θ = 4/5 = 0.8 (positive, since θ is acute).",
+   "id": "waec-mathematics-010",
+   "options": [
+    "0.6",
+    "0.75",
+    "0.8",
+    "0.9",
+    "1.0"
+   ],
+   "text": "If sin θ = 3/5 and θ is acute, find cos θ.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "Area = πr² = (22/7) × 7² = (22/7) × 49 = 22 × 7 = 154 cm².",
+   "id": "waec-mathematics-011",
+   "options": [
+    "44 cm²",
+    "77 cm²",
+    "154 cm²",
+    "308 cm²",
+    "616 cm²"
+   ],
+   "text": "Find the area of a circle of radius 7 cm. (Take π = 22/7.)",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Volume = πr²h = (22/7) × 7² × 10 = (22/7) × 49 × 10 = 22 × 7 × 10 = 1,540 cm³.",
+   "id": "waec-mathematics-012",
+   "options": [
+    "770 cm³",
+    "1,540 cm³",
+    "3,080 cm³",
+    "4,400 cm³",
+    "15,400 cm³"
+   ],
+   "text": "Find the volume of a cylindrical tank of radius 7 cm and height 10 cm. (Take π = 22/7.)",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Area = ½ × base × height = ½ × 12 × 5 = 30 cm².",
+   "id": "waec-mathematics-013",
+   "options": [
+    "17 cm²",
+    "30 cm²",
+    "60 cm²",
+    "34 cm²",
+    "15 cm²"
+   ],
+   "text": "Find the area of a triangle with base 12 cm and height 5 cm.",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "Mean = (4 + 8 + 6 + 10 + 7) ÷ 5 = 35 ÷ 5 = 7.",
+   "id": "waec-mathematics-014",
+   "options": [
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "text": "Find the mean of the numbers 4, 8, 6, 10 and 7.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The numbers are already in order. With 7 values, the median is the 4th value, which is 12.",
+   "id": "waec-mathematics-015",
+   "options": [
+    "9",
+    "12",
+    "15",
+    "10.5",
+    "13.5"
+   ],
+   "text": "Find the median of the numbers 3, 7, 9, 12, 15, 18 and 20.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "There are 8 balls in total and 5 are red, so the probability is 5/8.",
+   "id": "waec-mathematics-016",
+   "options": [
+    "3/8",
+    "5/8",
+    "5/3",
+    "3/5",
+    "1/2"
+   ],
+   "text": "A bag contains 5 red balls and 3 blue balls. A ball is picked at random. What is the probability that it is red?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "The even numbers on a die are 2, 4 and 6 — 3 out of 6 outcomes — so the probability is 3/6 = 1/2.",
+   "id": "waec-mathematics-017",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3",
+    "5/6"
+   ],
+   "text": "A fair die is thrown once. What is the probability of obtaining an even number?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "With LCM 12: 3/4 + 1/6 = 9/12 + 2/12 = 11/12.",
+   "id": "waec-mathematics-018",
+   "options": [
+    "4/10",
+    "11/12",
+    "1/2",
+    "5/6",
+    "2/3"
+   ],
+   "text": "Simplify 3/4 + 1/6.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "32 = 2^5, so 2^x = 2^5 and x = 5.",
+   "id": "waec-mathematics-019",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "16",
+    "32"
+   ],
+   "text": "If 2^x = 32, find the value of x.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The angles of a triangle add to 180°, so the third angle is 180° − 65° − 75° = 40°.",
+   "id": "waec-mathematics-020",
+   "options": [
+    "30°",
+    "40°",
+    "50°",
+    "55°",
+    "65°"
+   ],
+   "text": "Two angles of a triangle are 65° and 75°. Find the third angle.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  }
+ ],
+ "subject": "Mathematics",
+ "version": 1
+}
