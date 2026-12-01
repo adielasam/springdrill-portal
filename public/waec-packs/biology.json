@@ -1,0 +1,756 @@
+{
+  "subject": "Biology",
+  "version": 1,
+  "questions": [
+    {
+      "id": "waec-biology-001",
+      "year": "2025",
+      "topic": "Cell Biology",
+      "text": "Which organelle is the main site of aerobic respiration in a cell?",
+      "options": [
+        "Golgi body",
+        "Ribosome",
+        "Mitochondrion",
+        "Nucleus",
+        "Chloroplast"
+      ],
+      "answer": 2,
+      "explanation": "The mitochondrion is the site of aerobic respiration, where glucose is broken down in the presence of oxygen to release energy in the form of ATP."
+    },
+    {
+      "id": "waec-biology-002",
+      "year": "2025",
+      "topic": "Cell Biology",
+      "text": "Which organelle is responsible for the synthesis of proteins in a cell?",
+      "options": [
+        "Mitochondrion",
+        "Vacuole",
+        "Ribosome",
+        "Chloroplast",
+        "Lysosome"
+      ],
+      "answer": 2,
+      "explanation": "Ribosomes are the sites of protein synthesis. They join amino acids together in the order specified by messenger RNA to build proteins."
+    },
+    {
+      "id": "waec-biology-003",
+      "year": "2025",
+      "topic": "Cell Biology",
+      "text": "A bag made of a selectively permeable membrane containing a concentrated salt solution is placed in distilled water. In which direction will water move by osmosis?",
+      "options": [
+        "Salt will move out of the bag into the distilled water",
+        "From the distilled water into the salt solution",
+        "Equally in both directions, so there is no net movement",
+        "There will be no movement of water at all",
+        "From the salt solution into the distilled water"
+      ],
+      "answer": 1,
+      "explanation": "Osmosis is the movement of water from a region of high water concentration to a region of low water concentration through a selectively permeable membrane. Distilled water has a higher water concentration than the concentrated salt solution, so water moves into the bag."
+    },
+    {
+      "id": "waec-biology-004",
+      "year": "2025",
+      "topic": "Cell Biology",
+      "text": "Which process requires energy and moves substances across a cell membrane against a concentration gradient?",
+      "options": [
+        "Diffusion",
+        "Active transport",
+        "Plasmolysis",
+        "Osmosis",
+        "Facilitated diffusion"
+      ],
+      "answer": 1,
+      "explanation": "Active transport uses energy from respiration to move substances from a region of low concentration to a region of high concentration, against the concentration gradient. Diffusion and osmosis are passive processes that need no energy."
+    },
+    {
+      "id": "waec-biology-005",
+      "year": "2025",
+      "topic": "Cell Biology",
+      "text": "Which statement best describes the function of the cell membrane?",
+      "options": [
+        "It controls the substances that enter and leave the cell",
+        "It manufactures proteins",
+        "It carries genetic information",
+        "It produces energy for the cell",
+        "It stores water and food substances"
+      ],
+      "answer": 0,
+      "explanation": "The cell membrane is selectively permeable. It surrounds the cell and controls which substances enter and leave, while keeping the contents of the cell together."
+    },
+    {
+      "id": "waec-biology-006",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "In Mendel's experiments, a pure-breeding tall pea plant was crossed with a pure-breeding dwarf pea plant. All the offspring in the first generation were tall. What phenotypic ratio would be expected in the second generation?",
+      "options": [
+        "1 tall : 3 dwarf",
+        "1 tall : 2 intermediate : 1 dwarf",
+        "9 tall : 3 intermediate : 3 dwarf : 1 short",
+        "1 tall : 1 dwarf",
+        "3 tall : 1 dwarf"
+      ],
+      "answer": 4,
+      "explanation": "The first generation plants are all heterozygous tall. When they are crossed, the second generation shows the classic monohybrid ratio of three tall plants to one dwarf plant, because the dwarf allele is recessive and only appears when two copies are inherited."
+    },
+    {
+      "id": "waec-biology-007",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "In pea plants, tallness is controlled by a dominant allele represented by T and dwarfness by a recessive allele represented by t. What is the genotype of a heterozygous tall plant?",
+      "options": [
+        "TtTt",
+        "tt",
+        "Tt",
+        "TT",
+        "T"
+      ],
+      "answer": 2,
+      "explanation": "A heterozygous organism carries two different alleles for a gene. A heterozygous tall plant carries one dominant tall allele and one recessive dwarf allele, written as Tt, and it appears tall because the dominant allele masks the recessive one."
+    },
+    {
+      "id": "waec-biology-008",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "In humans, which parent determines the sex of a child?",
+      "options": [
+        "The father, because the sperm carries either an X or a Y chromosome",
+        "Both parents equally, because each contributes a Y chromosome",
+        "Neither parent, because sex is determined by the environment",
+        "The mother, because the egg carries two X chromosomes",
+        "The mother, because the egg carries either an X or a Y chromosome"
+      ],
+      "answer": 0,
+      "explanation": "Human females have two X chromosomes, so every egg carries an X chromosome. Human males have one X and one Y chromosome, so a sperm may carry either X or Y. A child who receives an X from the father is female, while a child who receives a Y is male, so the father determines the sex."
+    },
+    {
+      "id": "waec-biology-009",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "A man with blood group AB marries a woman with blood group O. Which blood groups could their children have?",
+      "options": [
+        "AB only",
+        "A, B and O only",
+        "A and B only",
+        "AB and O only",
+        "O only"
+      ],
+      "answer": 2,
+      "explanation": "The man with blood group AB passes on either an A allele or a B allele, while the woman with blood group O passes on only an O allele. Their children therefore have genotype AO or BO, giving blood group A or blood group B only."
+    },
+    {
+      "id": "waec-biology-010",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "Which of the following characteristics shows continuous variation in humans?",
+      "options": [
+        "Blood group",
+        "Height",
+        "Sex",
+        "Ability to roll the tongue",
+        "Attached or free ear lobe"
+      ],
+      "answer": 1,
+      "explanation": "Continuous variation is shown by characteristics that vary gradually over a range of values and are influenced by many genes and by the environment. Height is a typical example, whereas blood group, tongue rolling, sex and ear lobe attachment show discontinuous variation with distinct categories."
+    },
+    {
+      "id": "waec-biology-011",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "Which of the following is the most accurate definition of a mutation?",
+      "options": [
+        "The transfer of pollen from anther to stigma",
+        "The fusion of male and female gametes",
+        "The crossing over of chromosomes during meiosis only",
+        "A sudden change in the structure of a gene or chromosome",
+        "The gradual adaptation of an organism to its environment"
+      ],
+      "answer": 3,
+      "explanation": "A mutation is a sudden, random change in the genetic material of an organism, in the structure of a gene or a chromosome. Mutations are a source of new variation and may be caused by radiation or certain chemicals, although many occur spontaneously."
+    },
+    {
+      "id": "waec-biology-012",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "In a food chain, which organism is the producer?",
+      "options": [
+        "A decomposer that breaks down dead matter",
+        "A parasite that lives on a host",
+        "A green plant that makes its own food",
+        "A herbivore that feeds on leaves",
+        "A carnivore that feeds on herbivores"
+      ],
+      "answer": 2,
+      "explanation": "A producer is an organism that makes its own food by photosynthesis. Green plants trap light energy and use it to build food substances, forming the first trophic level on which all other organisms in the food chain depend."
+    },
+    {
+      "id": "waec-biology-013",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "Why is a pyramid of energy always upright in shape?",
+      "options": [
+        "Because decomposers add energy at each level",
+        "Because energy is lost at each trophic level and cannot be recycled",
+        "Because the biomass of herbivores is always greater than that of producers",
+        "Because the number of organisms always increases at each level",
+        "Because producers are always smaller than consumers"
+      ],
+      "answer": 1,
+      "explanation": "Energy flows through a food chain and is lost at each trophic level through respiration, excretion, movement and as heat. Only a small proportion, roughly ten percent, is passed on to the next level, so each level has less energy available than the one below it."
+    },
+    {
+      "id": "waec-biology-014",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "Which organism is responsible for nitrogen fixation in the root nodules of leguminous plants?",
+      "options": [
+        "Rhizobium bacteria",
+        "Denitrifying bacteria",
+        "Penicillium fungi",
+        "Nitrosomonas bacteria",
+        "Nitrobacter bacteria"
+      ],
+      "answer": 0,
+      "explanation": "Rhizobium bacteria live in root nodules of leguminous plants such as beans and groundnuts. They convert free nitrogen gas from the air into nitrogen compounds the plant can use, and in return the plant supplies the bacteria with food and shelter."
+    },
+    {
+      "id": "waec-biology-015",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "Which pair of processes correctly shows the movement of carbon dioxide in the carbon cycle?",
+      "options": [
+        "Photosynthesis releases carbon dioxide; respiration removes it",
+        "Respiration removes carbon dioxide; combustion stores it in plants",
+        "Decomposition removes carbon dioxide; photosynthesis releases it",
+        "Photosynthesis removes carbon dioxide; respiration and combustion release it",
+        "Nitrogen fixation removes carbon dioxide; denitrification releases it"
+      ],
+      "answer": 3,
+      "explanation": "Green plants remove carbon dioxide from the atmosphere during photosynthesis and lock the carbon into food substances. Carbon dioxide is returned to the atmosphere when organisms respire, when dead matter decomposes, and when fuels containing carbon are burned."
+    },
+    {
+      "id": "waec-biology-016",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "Which of the following is the main reason for establishing national parks and game reserves?",
+      "options": [
+        "To increase the hunting of wild animals",
+        "To build roads through forests",
+        "To provide timber for export",
+        "To protect wildlife and their natural habitats from destruction",
+        "To provide land for farming"
+      ],
+      "answer": 3,
+      "explanation": "National parks and game reserves are protected areas set aside to conserve wild animals and plants and their habitats. They prevent over-hunting, habitat destruction and extinction, and allow endangered species to survive and breed."
+    },
+    {
+      "id": "waec-biology-017",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "In ecological succession on bare rock, which organisms are the pioneer species?",
+      "options": [
+        "Grasses",
+        "Lichens",
+        "Large trees",
+        "Flowering shrubs",
+        "Mosses only after trees are established"
+      ],
+      "answer": 1,
+      "explanation": "Lichens are pioneer species because they can survive on bare rock with very little soil or water. They slowly break down the rock surface, and when they die their remains help to form soil in which other plants can later grow."
+    },
+    {
+      "id": "waec-biology-018",
+      "year": "2025",
+      "topic": "Ecology",
+      "text": "A population of rabbits in a grassland stops growing when the number of rabbits reaches the limit the environment can support. What is this limit called?",
+      "options": [
+        "Biotic potential",
+        "Birth rate",
+        "Carrying capacity",
+        "Population density",
+        "Ecological niche"
+      ],
+      "answer": 2,
+      "explanation": "The carrying capacity is the maximum population size that an environment can support over a long period, given the available food, water, shelter and space. When the population reaches this limit, shortage of resources and increased competition prevent further growth."
+    },
+    {
+      "id": "waec-biology-019",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "In which part of a green plant cell does photosynthesis take place?",
+      "options": [
+        "Vacuole",
+        "Ribosome",
+        "Mitochondrion",
+        "Chloroplast",
+        "Nucleus"
+      ],
+      "answer": 3,
+      "explanation": "Photosynthesis takes place in the chloroplast, which contains the green pigment chlorophyll. Chlorophyll traps light energy, which is used to combine carbon dioxide and water to form glucose and release oxygen."
+    },
+    {
+      "id": "waec-biology-020",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "What happens to most enzymes when the temperature rises well above their optimum temperature?",
+      "options": [
+        "They are denatured and lose their activity",
+        "They are broken down into amino acids and rebuilt",
+        "They work faster and faster without limit",
+        "They become more specific to their substrate",
+        "They change into a different type of enzyme"
+      ],
+      "answer": 0,
+      "explanation": "Enzymes are proteins, and high temperatures break the bonds that hold their shape. The active site loses its shape, so the enzyme is denatured and can no longer bind its substrate, and its activity is lost."
+    },
+    {
+      "id": "waec-biology-021",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "What is the main function of bile in human digestion?",
+      "options": [
+        "To absorb digested food into the blood",
+        "To digest starch into maltose",
+        "To kill bacteria in the stomach",
+        "To digest proteins into amino acids",
+        "To emulsify fats into small droplets"
+      ],
+      "answer": 4,
+      "explanation": "Bile is produced by the liver and stored in the gall bladder. It emulsifies fats, breaking large fat globules into tiny droplets with a larger surface area, so that the enzyme lipase can digest them more easily. Bile does not itself digest fat."
+    },
+    {
+      "id": "waec-biology-022",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which chamber of the human heart has the thickest muscular wall, and why?",
+      "options": [
+        "Right atrium, because it receives blood from the body",
+        "Left ventricle, because it pumps blood to the whole body",
+        "Left atrium, because it receives blood from the lungs",
+        "Right ventricle, because it pumps blood to the lungs",
+        "Right ventricle, because it pumps blood to the whole body"
+      ],
+      "answer": 1,
+      "explanation": "The left ventricle has the thickest muscular wall because it must generate enough pressure to pump oxygenated blood through the aorta to all parts of the body. The right ventricle only pumps blood a short distance to the lungs, so its wall is thinner."
+    },
+    {
+      "id": "waec-biology-023",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which component of blood is mainly responsible for the clotting of blood at a wound?",
+      "options": [
+        "Plasma proteins that carry oxygen",
+        "White blood cells",
+        "Red blood cells",
+        "Platelets",
+        "Lymphocytes that produce antibodies"
+      ],
+      "answer": 3,
+      "explanation": "Platelets are small cell fragments in the blood. When a blood vessel is damaged, platelets gather at the wound and release substances that start the clotting process, forming a clot that seals the wound and prevents further blood loss."
+    },
+    {
+      "id": "waec-biology-024",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which feature of the alveoli best adapts them for efficient gaseous exchange in the lungs?",
+      "options": [
+        "A muscular wall that pumps air in and out",
+        "The presence of mucus that traps all oxygen",
+        "Thick walls that prevent gases from escaping",
+        "A single large air sac with no blood vessels",
+        "A large surface area with thin, moist walls and a rich blood supply"
+      ],
+      "answer": 4,
+      "explanation": "Alveoli are tiny air sacs with a very large total surface area, walls only one cell thick, a moist surface so gases can dissolve, and a dense network of capillaries. These features allow oxygen and carbon dioxide to diffuse rapidly between the air and the blood."
+    },
+    {
+      "id": "waec-biology-025",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "In which organ is urea formed, and in which organ is it removed from the body?",
+      "options": [
+        "Formed in the lungs and removed by the skin",
+        "Formed in the kidney and removed by the skin",
+        "Formed in the kidney and removed by the liver",
+        "Formed in the pancreas and removed by the kidney",
+        "Formed in the liver and removed by the kidney"
+      ],
+      "answer": 4,
+      "explanation": "Urea is formed in the liver when excess amino acids are deaminated, producing ammonia which is converted to the less toxic urea. The urea is carried in the blood to the kidneys, where it is filtered out and removed in urine."
+    },
+    {
+      "id": "waec-biology-026",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which sequence correctly shows the path of an impulse in a simple reflex action?",
+      "options": [
+        "Receptor, motor neurone, brain, sensory neurone, effector",
+        "Sensory neurone, receptor, motor neurone, effector, spinal cord",
+        "Effector, sensory neurone, brain, motor neurone, receptor",
+        "Receptor, sensory neurone, central nervous system, motor neurone, effector",
+        "Effector, motor neurone, spinal cord, sensory neurone, receptor"
+      ],
+      "answer": 3,
+      "explanation": "In a reflex action, a receptor detects a stimulus and sends an impulse along a sensory neurone to the central nervous system. The impulse is then passed to a motor neurone, which carries it to an effector such as a muscle, which responds."
+    },
+    {
+      "id": "waec-biology-027",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "A person who produces too little insulin is likely to suffer from which condition?",
+      "options": [
+        "Goitre",
+        "Anaemia",
+        "Diabetes mellitus",
+        "Cretinism",
+        "Rickets"
+      ],
+      "answer": 2,
+      "explanation": "Insulin is a hormone produced by the pancreas that lowers blood glucose by helping body cells take up glucose and by promoting its storage as glycogen. When too little insulin is produced, blood glucose remains high, which is the condition known as diabetes mellitus."
+    },
+    {
+      "id": "waec-biology-028",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "What is pollination in flowering plants?",
+      "options": [
+        "The dispersal of seeds away from the parent plant",
+        "The formation of fruit from the ovary",
+        "The transfer of pollen grains from an anther to a stigma",
+        "The germination of a seed in the soil",
+        "The fusion of a male gamete with a female gamete"
+      ],
+      "answer": 2,
+      "explanation": "Pollination is the transfer of pollen grains from the anther of a flower to the stigma of the same flower or another flower of the same species. It is a necessary step before fertilisation, which is the fusion of the male and female gametes."
+    },
+    {
+      "id": "waec-biology-029",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which statement correctly describes the function of the placenta during human pregnancy?",
+      "options": [
+        "It produces milk for the baby after birth",
+        "It produces the sex cells of the foetus",
+        "It allows the exchange of nutrients, oxygen and waste products between mother and foetus",
+        "It allows the direct mixing of maternal and foetal blood",
+        "It carries the foetus out of the uterus at birth"
+      ],
+      "answer": 2,
+      "explanation": "The placenta is the organ through which the foetus obtains nutrients and oxygen from the mother's blood and passes waste products such as carbon dioxide and urea back to her. The maternal and foetal blood do not mix directly; exchange takes place by diffusion across the placental membranes."
+    },
+    {
+      "id": "waec-biology-030",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "Which feature best adapts a seed for dispersal by wind?",
+      "options": [
+        "A seed with hooks that cling to animal fur",
+        "A fleshy fruit that animals eat",
+        "A heavy seed with a hard coat",
+        "A seed that explodes when dry",
+        "A light seed with wings or a parachute of hairs"
+      ],
+      "answer": 4,
+      "explanation": "Wind-dispersed seeds are light so that they can be carried by air currents, and they often have wings or a parachute of fine hairs that increase air resistance and slow their fall. This allows them to travel far from the parent plant before landing."
+    },
+    {
+      "id": "waec-biology-031",
+      "year": "2025",
+      "topic": "Evolution",
+      "text": "According to the theory of natural selection, why do organisms that are better adapted to their environment survive and reproduce more successfully?",
+      "options": [
+        "Because the environment directly changes their inherited characteristics",
+        "Because they do not need to compete with other organisms",
+        "Because they always produce more offspring than other organisms",
+        "Because they can change their genes during their lifetime",
+        "Because they are more likely to obtain food, escape predators and produce offspring"
+      ],
+      "answer": 4,
+      "explanation": "Natural selection works on variation within a population. Individuals with characteristics that suit their environment are more likely to survive, find food, escape predators and reproduce, passing those advantageous characteristics to their offspring, so the characteristics become more common over generations."
+    },
+    {
+      "id": "waec-biology-032",
+      "year": "2025",
+      "topic": "Evolution",
+      "text": "Which of the following provides the strongest direct evidence that organisms have changed over a long period of time?",
+      "options": [
+        "The similarity of the forelimbs of mammals",
+        "The distribution of organisms in different habitats",
+        "The ability of organisms to adapt during their lifetime",
+        "The presence of fossils in layers of sedimentary rock",
+        "The similarity of the embryos of different vertebrates"
+      ],
+      "answer": 3,
+      "explanation": "Fossils are the preserved remains or traces of organisms that lived long ago, found in layers of sedimentary rock. Older layers contain simpler organisms and younger layers contain organisms more like those alive today, showing a sequence of change over geological time."
+    },
+    {
+      "id": "waec-biology-033",
+      "year": "2025",
+      "topic": "Evolution",
+      "text": "Which idea is associated with Lamarck's theory of evolution but is NOT accepted in the modern theory of evolution?",
+      "options": [
+        "Organisms produce more offspring than can survive",
+        "The environment selects organisms best suited to it",
+        "Variation exists within a population",
+        "Characteristics acquired during an organism's lifetime can be inherited by its offspring",
+        "Fossils show that organisms have changed over time"
+      ],
+      "answer": 3,
+      "explanation": "Lamarck proposed that characteristics acquired during an organism's lifetime, such as a muscle enlarged by use, could be passed to its offspring. Modern genetics shows that acquired characteristics do not change the genes in the sex cells, so they are not inherited."
+    },
+    {
+      "id": "waec-biology-034",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "What is transpiration in plants, and what is its main benefit to the plant?",
+      "options": [
+        "The movement of food from leaves to storage organs",
+        "The absorption of water by the roots from the soil",
+        "The loss of carbon dioxide from the stomata",
+        "The opening of flowers to attract pollinators",
+        "The loss of water vapour from leaves, which creates a pull that draws water up the plant"
+      ],
+      "answer": 4,
+      "explanation": "Transpiration is the loss of water vapour from the leaves, mainly through the stomata. As water evaporates, it creates a transpiration pull that draws water and dissolved mineral salts up through the xylem from the roots."
+    },
+    {
+      "id": "waec-biology-035",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "A shoot bends towards a source of light. What is this response called, and what causes it?",
+      "options": [
+        "Geotropism, caused by gravity acting on the roots",
+        "Phototropism, caused by auxin accumulating on the shaded side and making it grow faster",
+        "Chemotropism, caused by chemicals in the soil",
+        "Hydrotropism, caused by water in the soil",
+        "Thigmotropism, caused by contact with a support"
+      ],
+      "answer": 1,
+      "explanation": "Phototropism is the growth of a shoot towards light. Auxin, a plant growth substance, moves to the shaded side of the shoot, where it promotes faster cell elongation, so the shaded side grows longer and the shoot bends towards the light."
+    },
+    {
+      "id": "waec-biology-036",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "Which feature of palisade mesophyll cells best adapts them for photosynthesis?",
+      "options": [
+        "They have thick walls that prevent water loss",
+        "They contain no chloroplasts and store water",
+        "They contain a large vacuole and no nucleus",
+        "They are loosely arranged with large air spaces",
+        "They contain many chloroplasts and are packed near the upper surface of the leaf"
+      ],
+      "answer": 4,
+      "explanation": "Palisade mesophyll cells are found just below the upper epidermis of the leaf, where they receive the most light. They are closely packed and contain many chloroplasts, giving them a large amount of chlorophyll to trap light energy for photosynthesis."
+    },
+    {
+      "id": "waec-biology-037",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "How do root hairs increase the absorption of water and mineral salts by a plant?",
+      "options": [
+        "By closing the stomata on the leaves",
+        "By storing food in the root",
+        "By pumping water up the stem by active transport",
+        "By producing chlorophyll for photosynthesis",
+        "By increasing the surface area of the root in contact with the soil"
+      ],
+      "answer": 4,
+      "explanation": "Root hairs are tiny extensions of the root epidermal cells. They greatly increase the surface area of the root in contact with soil water, so more water and dissolved mineral salts can be absorbed by osmosis and active transport."
+    },
+    {
+      "id": "waec-biology-038",
+      "year": "2025",
+      "topic": "Plant Biology",
+      "text": "Which statement correctly distinguishes the xylem from the phloem in a flowering plant?",
+      "options": [
+        "Xylem transports water and mineral salts, while phloem transports manufactured food",
+        "Xylem transports gases, while phloem transports water",
+        "Xylem is found only in roots, while phloem is found only in leaves",
+        "Xylem transports water downwards, while phloem transports food upwards only",
+        "Xylem transports food, while phloem transports water"
+      ],
+      "answer": 0,
+      "explanation": "The xylem vessels carry water and dissolved mineral salts from the roots up to the leaves. The phloem carries manufactured food substances, mainly sugars, from the leaves to all parts of the plant where they are needed or stored."
+    },
+    {
+      "id": "waec-biology-039",
+      "year": "2025",
+      "topic": "Animal Biology",
+      "text": "Which set of characteristics is found in all mammals?",
+      "options": [
+        "Scales, gills and cold blood",
+        "Moist skin, lungs and laying eggs in water",
+        "Hair, mammary glands and warm blood",
+        "Jointed legs, exoskeleton and antennae",
+        "Feathers, beak and laying of eggs"
+      ],
+      "answer": 2,
+      "explanation": "Mammals are warm-blooded vertebrates with hair or fur on their bodies and mammary glands that produce milk to feed their young. They also have a diaphragm and a four-chambered heart."
+    },
+    {
+      "id": "waec-biology-040",
+      "year": "2025",
+      "topic": "Animal Biology",
+      "text": "Which feature is characteristic of all arthropods?",
+      "options": [
+        "A soft body with no skeleton",
+        "A moist skin used for gaseous exchange",
+        "A shell made of calcium carbonate",
+        "Jointed legs and an exoskeleton made of chitin",
+        "A backbone and four limbs"
+      ],
+      "answer": 3,
+      "explanation": "Arthropods, which include insects, spiders, crabs and millipedes, have a segmented body, jointed legs and a hard exoskeleton made of chitin. The exoskeleton protects the body and provides attachment for muscles, but it must be shed as the animal grows."
+    },
+    {
+      "id": "waec-biology-041",
+      "year": "2025",
+      "topic": "Animal Biology",
+      "text": "What is homeostasis?",
+      "options": [
+        "The maintenance of a constant internal environment in the body",
+        "The production of heat during exercise",
+        "The response of an organism to a stimulus",
+        "The breakdown of food in the gut",
+        "The transport of oxygen by red blood cells"
+      ],
+      "answer": 0,
+      "explanation": "Homeostasis is the maintenance of a relatively constant internal environment in the body, despite changes in the external environment. Examples include the regulation of body temperature, blood glucose level, water content and the pH of body fluids."
+    },
+    {
+      "id": "waec-biology-042",
+      "year": "2025",
+      "topic": "Animal Biology",
+      "text": "When the arm is bent at the elbow, the biceps contracts and the triceps relaxes. What is this pair of muscles an example of?",
+      "options": [
+        "Muscles that work independently",
+        "Voluntary muscles only",
+        "Smooth muscles",
+        "Antagonistic muscles",
+        "Cardiac muscles"
+      ],
+      "answer": 3,
+      "explanation": "Antagonistic muscles work in pairs and have opposite effects. When the biceps contracts to bend the arm, the triceps relaxes, and when the arm is straightened the triceps contracts while the biceps relaxes, because a muscle can only pull and cannot push."
+    },
+    {
+      "id": "waec-biology-043",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "Which statement correctly distinguishes a virus from a bacterium?",
+      "options": [
+        "A virus can only reproduce inside a living host cell, while a bacterium can reproduce on its own",
+        "A virus is a single cell, while a bacterium is made of many cells",
+        "A virus is killed by antibiotics, while a bacterium is not",
+        "A virus is larger than a bacterium",
+        "A virus has a nucleus, while a bacterium does not"
+      ],
+      "answer": 0,
+      "explanation": "Viruses are not cells. They consist of genetic material inside a protein coat and can only reproduce by taking over a living host cell. Bacteria are single-celled organisms that can reproduce independently by binary fission, and antibiotics act on bacteria but not on viruses."
+    },
+    {
+      "id": "waec-biology-044",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "Malaria is caused by Plasmodium and is transmitted to humans by which vector?",
+      "options": [
+        "The female Anopheles mosquito",
+        "The housefly",
+        "The tsetse fly",
+        "The male Anopheles mosquito",
+        "The female Aedes mosquito"
+      ],
+      "answer": 0,
+      "explanation": "Malaria is caused by the protozoan Plasmodium. It is transmitted from person to person by the bite of an infected female Anopheles mosquito, which needs blood to develop her eggs. The male mosquito does not bite humans."
+    },
+    {
+      "id": "waec-biology-045",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "How does the human immunodeficiency virus cause AIDS?",
+      "options": [
+        "By blocking the airways in the lungs",
+        "By attacking white blood cells and weakening the immune system",
+        "By destroying the insulin-producing cells of the pancreas",
+        "By causing the liver to produce too much bile",
+        "By destroying red blood cells and causing anaemia"
+      ],
+      "answer": 1,
+      "explanation": "The human immunodeficiency virus attacks and destroys white blood cells, particularly the helper T-cells that coordinate the immune response. As the immune system weakens, the body becomes unable to fight off infections that would normally be harmless, and this stage is called AIDS."
+    },
+    {
+      "id": "waec-biology-046",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "How does vaccination protect a person against a disease?",
+      "options": [
+        "It prevents the disease-causing organism from entering the body",
+        "It stimulates the body to produce antibodies and memory cells against the disease",
+        "It supplies the body with ready-made food for the immune system",
+        "It kills all microorganisms in the body immediately",
+        "It replaces the white blood cells with stronger ones"
+      ],
+      "answer": 1,
+      "explanation": "A vaccine contains a weakened or dead form of the disease-causing organism, or part of it. It stimulates the immune system to produce antibodies and memory cells, so that if the real organism enters the body later, the immune response is rapid and the disease is prevented or made milder."
+    },
+    {
+      "id": "waec-biology-047",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "Cholera is mainly spread through which route?",
+      "options": [
+        "Sexual contact",
+        "Contaminated water and food",
+        "Direct contact with the skin of an infected person",
+        "Droplet infection from coughing",
+        "Bites from infected mosquitoes"
+      ],
+      "answer": 1,
+      "explanation": "Cholera is caused by the bacterium Vibrio cholerae and is spread mainly through water and food contaminated with the faeces of an infected person. It is common where there is poor sanitation and unsafe drinking water, and it causes severe diarrhoea and dehydration."
+    },
+    {
+      "id": "waec-biology-048",
+      "year": "2025",
+      "topic": "Microorganisms and Disease",
+      "text": "During the anaerobic respiration of glucose by yeast, which products are formed?",
+      "options": [
+        "Ethanol and carbon dioxide",
+        "Glucose and oxygen",
+        "Lactic acid and water",
+        "Carbon dioxide and water only",
+        "Ethanol and water only"
+      ],
+      "answer": 0,
+      "explanation": "Yeast carries out anaerobic respiration, also called fermentation, in the absence of oxygen. Glucose is broken down to ethanol and carbon dioxide, releasing a small amount of energy. This process is used in brewing and in baking, where the carbon dioxide makes bread rise."
+    },
+    {
+      "id": "waec-biology-049",
+      "year": "2025",
+      "topic": "Physiology",
+      "text": "Which adaptation best helps a desert plant to reduce water loss?",
+      "options": [
+        "A thick waxy cuticle and sunken stomata",
+        "Leaves that are always open to the sun",
+        "A thin cuticle that allows rapid evaporation",
+        "Large, thin leaves with many stomata",
+        "A shallow root system that spreads widely"
+      ],
+      "answer": 0,
+      "explanation": "Desert plants, or xerophytes, reduce water loss with a thick waxy cuticle that limits evaporation from the leaf surface and with sunken stomata that trap moist air and reduce the rate at which water vapour escapes."
+    },
+    {
+      "id": "waec-biology-050",
+      "year": "2025",
+      "topic": "Genetics",
+      "text": "What is a gene?",
+      "options": [
+        "A whole chromosome found in the nucleus",
+        "A chemical that causes a mutation",
+        "A cell that produces gametes",
+        "A protein that carries oxygen in the blood",
+        "A section of DNA that controls a particular characteristic"
+      ],
+      "answer": 4,
+      "explanation": "A gene is a section of a DNA molecule that carries the instructions for a particular characteristic, such as eye colour or blood group. Genes are arranged along chromosomes in the nucleus of a cell, and they control the production of specific proteins."
+    }
+  ]
+}

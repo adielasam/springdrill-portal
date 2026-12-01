@@ -15,7 +15,7 @@
  * changes in a way that must reach devices that already cached it: old
  * caches are deleted on activate.
  */
-const CACHE_VERSION = "sd-pwa-v5";
+const CACHE_VERSION = "sd-pwa-v6";
 const PACK_CACHE = CACHE_VERSION + "-packs";
 const SHELL_CACHE = CACHE_VERSION + "-shell";
 
@@ -29,6 +29,12 @@ const PACK_URLS = [
   "/jamb-packs/economics.json",
   "/jamb-packs/government.json",
   "/waec-packs/mathematics.json",
+  "/waec-packs/english.json",
+  "/waec-packs/biology.json",
+  "/waec-packs/chemistry.json",
+  "/waec-packs/physics.json",
+  "/waec-packs/economics.json",
+  "/waec-packs/government.json",
 ];
 
 const SHELL_URLS = [

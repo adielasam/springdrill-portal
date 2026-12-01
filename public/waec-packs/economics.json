@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 4,
+      "explanation": "Demand is not mere desire; it is effective demand, which requires both the willingness and the ability to pay, considered at different prices over a stated period of time.",
+      "id": "waec-economics-001",
+      "options": [
+        "the quantity of a commodity supplied by producers at a given price",
+        "the quantity of a commodity consumers wish to buy regardless of price",
+        "the amount of money consumers spend in a market",
+        "the total quantity of goods produced in a country",
+        "the quantity of a commodity consumers are willing and able to buy at various prices over a period of time"
+      ],
+      "text": "In economics, demand is best defined as",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Giffen goods are strongly inferior goods with no close substitutes. When their price rises, the fall in real income forces consumers to cut back on more expensive foods and buy even more of the Giffen good, so quantity demanded rises with price.",
+      "id": "waec-economics-002",
+      "options": [
+        "Normal goods",
+        "Inferior goods",
+        "Giffen goods",
+        "Substitute goods",
+        "Complementary goods"
+      ],
+      "text": "Which of the following is an exception to the law of demand?",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Percentage change in quantity demanded = (130 - 100) / 100 × 100 = 30%. Percentage change in price = (40 - 50) / 50 × 100 = -20%. Price elasticity of demand = 30% / 20% = 1.5. Since the value is greater than 1, demand is elastic.",
+      "id": "waec-economics-003",
+      "options": [
+        "0.67",
+        "1.00",
+        "1.50",
+        "2.00",
+        "0.50"
+      ],
+      "text": "The price of a commodity falls from ₦50 to ₦40 and the quantity demanded rises from 100 units to 130 units. Calculate the price elasticity of demand.",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Cross elasticity of demand = percentage change in quantity demanded of coffee / percentage change in price of tea = 15% / 10% = 1.5. A positive cross elasticity means the goods are substitutes: a rise in the price of tea pushes consumers towards coffee.",
+      "id": "waec-economics-004",
+      "options": [
+        "0.67; the two goods are substitutes",
+        "0.00; the two goods are unrelated",
+        "-1.50; the two goods are complements",
+        "1.50; the two goods are substitutes",
+        "-0.67; the two goods are complements"
+      ],
+      "text": "The price of tea rises by 10% and the quantity demanded of coffee rises by 15%. What is the cross elasticity of demand between tea and coffee, and what does it show?",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Income elasticity of demand = 5% / 25% = 0.2. The value is positive but less than 1, so garri is a normal good and a necessity: demand rises with income, but by a smaller proportion than income.",
+      "id": "waec-economics-005",
+      "options": [
+        "0.20; garri is a normal necessity",
+        "5.00; garri is a luxury good",
+        "-0.20; garri is an inferior good",
+        "1.00; garri is a normal good with unitary elasticity",
+        "2.00; garri is a luxury good"
+      ],
+      "text": "A consumer's income rises by 25% and the quantity of garri demanded rises by 5%. Calculate the income elasticity of demand and interpret the result.",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A shift of the whole demand curve is caused by a change in a non-price determinant, such as a rise in income or a change in taste. A shift to the right means demand has increased, so more is demanded at every price, unlike a movement along the curve, which is caused by a price change alone.",
+      "id": "waec-economics-006",
+      "options": [
+        "there has been a decrease in the demand for the commodity",
+        "there has been a movement along the demand curve",
+        "there has been a fall in the quantity supplied",
+        "there has been a fall in the price of the commodity",
+        "consumers demand more of the commodity at every price"
+      ],
+      "text": "A shift of the demand curve to the right means that",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Below the equilibrium price, the quantity demanded exceeds the quantity supplied, so there is excess demand, also called a shortage. Buyers compete for the limited supply, which tends to push the price back up towards equilibrium.",
+      "id": "waec-economics-007",
+      "options": [
+        "an increase in supply",
+        "a fall in demand",
+        "a surplus of the commodity",
+        "a shortage of the commodity",
+        "equilibrium in the market"
+      ],
+      "text": "If the price of a commodity is fixed below its equilibrium price, the market will experience",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Higher input costs reduce the profitability of production, so producers supply less at every price. This is a decrease in supply, shown by a leftward shift of the whole supply curve.",
+      "id": "waec-economics-008",
+      "options": [
+        "demand for the commodity to increase",
+        "the price of the commodity to fall",
+        "no change in supply",
+        "supply to increase and the supply curve to shift to the right",
+        "supply to decrease and the supply curve to shift to the left"
+      ],
+      "text": "An increase in the cost of raw materials used in producing a commodity will cause",
+      "topic": "Demand and Supply",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Perfect competition requires many buyers and sellers, a homogeneous product, free entry and exit, and perfect knowledge. No single firm can influence price, so firms are price takers.",
+      "id": "waec-economics-009",
+      "options": [
+        "There are high barriers to entry",
+        "Products are heavily differentiated",
+        "A single seller in the market",
+        "Products are identical and there are many buyers and sellers",
+        "Firms are price makers"
+      ],
+      "text": "Which of the following best describes a perfectly competitive market?",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A monopoly has one seller, no close substitutes for its product, and barriers that block entry. Because it faces the whole market demand alone, it is a price maker and can earn abnormal profit in the long run.",
+      "id": "waec-economics-010",
+      "options": [
+        "a few firms depend on each other's decisions",
+        "many firms sell differentiated products",
+        "firms earn only normal profit in the long run",
+        "many firms sell identical products",
+        "a single firm controls the entire supply of a product with no close substitutes"
+      ],
+      "text": "A monopoly is a market structure in which",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Oligopoly is dominated by a few large firms, so each firm's pricing and output decisions affect its rivals and invite a reaction. This mutual interdependence is the defining feature of the market structure.",
+      "id": "waec-economics-011",
+      "options": [
+        "Free entry and exit of firms",
+        "A large number of small firms",
+        "A few large firms whose decisions are interdependent",
+        "A single seller with no substitutes",
+        "Identical products sold at the same price"
+      ],
+      "text": "Which of the following is a feature of an oligopolistic market?",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Like perfect competition, monopolistic competition has many sellers and free entry, but each firm sells a differentiated product, through branding, quality or packaging, giving it some control over price.",
+      "id": "waec-economics-012",
+      "options": [
+        "a few firms and identical products",
+        "government-controlled prices",
+        "identical products and many sellers",
+        "differentiated products and many sellers",
+        "a single seller and blocked entry"
+      ],
+      "text": "Monopolistic competition is distinguished from perfect competition mainly by",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Price discrimination means charging different prices for the identical product to different buyers, for example student and adult fares. It requires market power, the ability to separate buyers, and the prevention of resale between them.",
+      "id": "waec-economics-013",
+      "options": [
+        "sets price equal to marginal cost",
+        "sells below cost to drive out rivals",
+        "fixes prices by agreement among firms",
+        "charges the same price to all buyers",
+        "charges different prices for the same product to different consumers"
+      ],
+      "text": "Price discrimination occurs when a firm",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In the short run, fixed costs must be paid whether or not the firm produces. If price covers average variable cost, revenue pays all variable costs and part of the fixed costs, so producing loses less than shutting down. The firm closes only when price falls below average variable cost.",
+      "id": "waec-economics-014",
+      "options": [
+        "total revenue exceeds total cost",
+        "the firm earns abnormal profit",
+        "price covers average total cost",
+        "price covers average variable cost",
+        "price is below average variable cost"
+      ],
+      "text": "A firm will continue to produce in the short run, even at a loss, as long as",
+      "topic": "Market Structures",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "GDP measures the value of all final goods and services produced within the geographical boundaries of a country over a period, usually a year. Only final goods are counted, to avoid double counting intermediate goods.",
+      "id": "waec-economics-015",
+      "options": [
+        "the total money supply in an economy",
+        "the total value of exports minus imports",
+        "the total income of the government",
+        "the total income earned by citizens living abroad",
+        "the total market value of final goods and services produced within a country in a year"
+      ],
+      "text": "Gross Domestic Product (GDP) is defined as",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "GNP = GDP + net factor income from abroad. GNP = ₦800 billion + ₦50 billion = ₦850 billion. Net factor income from abroad is the income citizens earn abroad minus the income foreigners earn in the country.",
+      "id": "waec-economics-016",
+      "options": [
+        "₦750 billion",
+        "₦800 billion",
+        "₦850 billion",
+        "₦900 billion",
+        "₦1,050 billion"
+      ],
+      "text": "If a country's GDP is ₦800 billion and its net factor income from abroad is ₦50 billion, what is its Gross National Product (GNP)?",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "By the expenditure approach, GDP = C + I + G + (X - M). GDP = 400 + 150 + 100 + (80 - 60) = 400 + 150 + 100 + 20 = ₦670 billion. Imports are subtracted because they represent spending on goods produced abroad.",
+      "id": "waec-economics-017",
+      "options": [
+        "₦790 billion",
+        "₦850 billion",
+        "₦610 billion",
+        "₦670 billion",
+        "₦730 billion"
+      ],
+      "text": "In a given year, consumption is ₦400 billion, investment is ₦150 billion, government spending is ₦100 billion, exports are ₦80 billion and imports are ₦60 billion. Calculate the Gross Domestic Product using the expenditure approach.",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Net National Product = Gross National Product minus depreciation. NNP = ₦900 billion - ₦80 billion = ₦820 billion. Depreciation is the value of capital worn out during production, so removing it gives the net addition to the nation's output.",
+      "id": "waec-economics-018",
+      "options": [
+        "₦820 billion",
+        "₦900 billion",
+        "₦980 billion",
+        "₦1,000 billion",
+        "₦720 billion"
+      ],
+      "text": "If a country's Gross National Product is ₦900 billion and depreciation (capital consumption) is ₦80 billion, what is its Net National Product?",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Real GDP = (Nominal GDP / Price index) × 100 = (1,200 / 150) × 100 = ₦800 billion. Real GDP removes the effect of price changes, so it measures the actual change in the volume of goods and services produced.",
+      "id": "waec-economics-019",
+      "options": [
+        "₦800 billion",
+        "₦1,000 billion",
+        "₦1,200 billion",
+        "₦1,800 billion",
+        "₦600 billion"
+      ],
+      "text": "A country's nominal GDP is ₦1,200 billion and its GDP price index is 150 (base year = 100). Calculate its real GDP.",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Per capita income = National income / Population = ₦5,000,000,000,000 / 50,000,000 = ₦100,000. It is the average income per person and is widely used to compare living standards between countries.",
+      "id": "waec-economics-020",
+      "options": [
+        "₦200,000",
+        "₦250,000",
+        "₦500,000",
+        "₦50,000",
+        "₦100,000"
+      ],
+      "text": "A country's national income is ₦5 trillion and its population is 50 million. What is its per capita income?",
+      "topic": "National Income",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Money's primary function is to serve as a medium of exchange, allowing goods and services to be bought and sold without barter. Its other functions include acting as a store of value, a unit of account and a standard of deferred payment.",
+      "id": "waec-economics-021",
+      "options": [
+        "Setting interest rates",
+        "Producing goods and services",
+        "Creating employment",
+        "Acting as a medium of exchange",
+        "Controlling inflation directly"
+      ],
+      "text": "Which of the following is a function of money?",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Under barter, a person who wanted a good had to find someone who both had that good and wanted what the first person offered. This double coincidence of wants rarely occurred, making exchange slow and difficult, which is why money developed.",
+      "id": "waec-economics-022",
+      "options": [
+        "the double coincidence of wants",
+        "the use of coins and notes",
+        "the existence of markets",
+        "the division of labour",
+        "the presence of middlemen"
+      ],
+      "text": "The main problem of the barter system was",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The central bank is the banker's bank and the government's bank: it holds government accounts, lends to the government, issues currency, and acts as lender of last resort by lending to commercial banks in difficulty. Accepting deposits from the public is the work of commercial banks.",
+      "id": "waec-economics-023",
+      "options": [
+        "Providing loans to small businesses",
+        "Paying interest on savings accounts",
+        "Issuing shares to the public",
+        "Accepting deposits from the general public",
+        "Lending to the government and acting as lender of last resort"
+      ],
+      "text": "Which of the following is a function of the central bank?",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The credit multiplier = 1 / cash reserve ratio = 1 / 0.25 = 4. Maximum total deposits = initial deposit × multiplier = ₦20,000 × 4 = ₦80,000. The bank keeps 25% as reserve and lends the rest, which is re-deposited and re-lent repeatedly.",
+      "id": "waec-economics-024",
+      "options": [
+        "₦20,000",
+        "₦40,000",
+        "₦60,000",
+        "₦80,000",
+        "₦100,000"
+      ],
+      "text": "A customer deposits ₦20,000 in a commercial bank and the cash reserve ratio is 25%. What is the maximum total deposit that the banking system can create from this initial deposit?",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Selling securities takes money out of the hands of commercial banks and the public in exchange for the securities, reducing bank reserves and their ability to create credit. This contractionary open market operation therefore reduces the money supply.",
+      "id": "waec-economics-025",
+      "options": [
+        "double",
+        "become zero",
+        "increase",
+        "decrease",
+        "remain unchanged"
+      ],
+      "text": "When the central bank sells government securities in the open market, the money supply will",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The bank rate is the interest rate charged by the central bank when it lends to commercial banks. Raising it makes borrowing from the central bank more expensive, discouraging commercial bank lending and reducing the money supply.",
+      "id": "waec-economics-026",
+      "options": [
+        "bank rate",
+        "treasury bill rate",
+        "exchange rate",
+        "inflation rate",
+        "mortgage rate"
+      ],
+      "text": "The rate at which the central bank lends money to commercial banks is known as the",
+      "topic": "Money and Banking",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The current account records trade in visible goods and invisible services, plus income and current transfers. Investment flows, loans and reserve changes belong to the capital and financial accounts.",
+      "id": "waec-economics-027",
+      "options": [
+        "exports and imports of goods and services",
+        "foreign direct investment flows",
+        "changes in foreign reserves",
+        "capital transfers",
+        "loans from international banks"
+      ],
+      "text": "The current account of a country's balance of payments records",
+      "topic": "International Trade",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Amount in naira = 2,000 × ₦500 = ₦1,000,000. At an exchange rate of ₦500 per dollar, each dollar costs ₦500, so $2,000 costs two thousand times that amount.",
+      "id": "waec-economics-028",
+      "options": [
+        "₦2,000,000",
+        "₦100,000",
+        "₦250,000",
+        "₦500,000",
+        "₦1,000,000"
+      ],
+      "text": "If the exchange rate is ₦500 to $1, how many naira would be needed to buy $2,000?",
+      "topic": "International Trade",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Devaluation is a deliberate policy action by the government or central bank to lower the official value of the currency under a fixed exchange rate system. A fall caused by market forces under a floating system is called depreciation, not devaluation.",
+      "id": "waec-economics-029",
+      "options": [
+        "a tax on imported goods",
+        "a ban on foreign trade",
+        "a fall in the value of a currency caused by market forces",
+        "a deliberate reduction in the value of a currency by the government under a fixed exchange rate system",
+        "a rise in the value of a currency"
+      ],
+      "text": "Devaluation of a currency means",
+      "topic": "International Trade",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Terms of trade = (Export price index / Import price index) × 100 = (120 / 150) × 100 = 80. A value below 100 means the terms of trade are unfavourable: the country must export more to pay for the same volume of imports.",
+      "id": "waec-economics-030",
+      "options": [
+        "80",
+        "100",
+        "120",
+        "125",
+        "150"
+      ],
+      "text": "If a country's export price index is 120 and its import price index is 150, calculate its terms of trade.",
+      "topic": "International Trade",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Economic development goes beyond rising output: it includes better living standards, health, education and a fairer distribution of income. A country can record economic growth (higher real GDP) without development if most of its people remain poor.",
+      "id": "waec-economics-031",
+      "options": [
+        "It includes improvements in living standards, health and education as well as output",
+        "It is measured by GDP alone",
+        "It occurs only in developed countries",
+        "It ignores changes in income distribution",
+        "It refers only to an increase in real GDP"
+      ],
+      "text": "Economic development differs from economic growth in that development",
+      "topic": "Economic Development",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The Human Development Index combines three dimensions: a long and healthy life (life expectancy at birth), knowledge (expected and mean years of schooling), and a decent standard of living (gross national income per capita).",
+      "id": "waec-economics-032",
+      "options": [
+        "health, population and defence",
+        "income, inflation and unemployment",
+        "life expectancy, education and per capita income",
+        "GDP, exports and population",
+        "savings, investment and trade"
+      ],
+      "text": "Which of the following are the three components of the Human Development Index (HDI)?",
+      "topic": "Economic Development",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Underdevelopment is marked by low per capita income, widespread poverty, poor health and education, high unemployment and heavy dependence on primary production. High per capita income and advanced technology are features of developed economies.",
+      "id": "waec-economics-033",
+      "options": [
+        "high per capita income",
+        "low levels of poverty",
+        "widespread poverty and low per capita income",
+        "advanced technology in all sectors",
+        "low unemployment"
+      ],
+      "text": "Which of the following is a characteristic of an underdeveloped economy?",
+      "topic": "Economic Development",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "When population grows faster than output, the extra people share a barely growing total, so income per head stagnates or falls and resources are diverted from investment to feeding the population. High savings, political stability and a skilled labour force all support development.",
+      "id": "waec-economics-034",
+      "options": [
+        "a high savings rate",
+        "political stability",
+        "rapid population growth outpacing output",
+        "a skilled labour force",
+        "abundant natural resources"
+      ],
+      "text": "Which of the following is an obstacle to economic development?",
+      "topic": "Economic Development",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Inflation is a persistent and general rise in the price level, which reduces the purchasing power of money. A fall in the general price level is deflation, while stagflation is inflation combined with high unemployment.",
+      "id": "waec-economics-035",
+      "options": [
+        "inflation",
+        "stagflation",
+        "recession",
+        "depression",
+        "deflation"
+      ],
+      "text": "A persistent and general rise in the general price level is known as",
+      "topic": "Inflation and Unemployment",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Inflation rate = (132 - 120) / 120 × 100 = 12 / 120 × 100 = 10%. The consumer price index measures the average change in the prices of a basket of goods and services, and the inflation rate is its percentage change over the period.",
+      "id": "waec-economics-036",
+      "options": [
+        "12%",
+        "20%",
+        "32%",
+        "8%",
+        "10%"
+      ],
+      "text": "If the consumer price index rises from 120 in 2024 to 132 in 2025, what is the rate of inflation in 2025?",
+      "topic": "Inflation and Unemployment",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Demand-pull inflation occurs when total spending in the economy grows faster than the economy's capacity to produce, so too much money chases too few goods and prices are bid up. Cost-push inflation, by contrast, comes from rising production costs.",
+      "id": "waec-economics-037",
+      "options": [
+        "a rise in the cost of raw materials",
+        "aggregate demand growing faster than aggregate supply",
+        "a fall in consumer spending",
+        "an increase in unemployment",
+        "a reduction in the money supply"
+      ],
+      "text": "Demand-pull inflation is caused by",
+      "topic": "Inflation and Unemployment",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Unemployment rate = (Number unemployed / Labour force) × 100 = (4 million / 40 million) × 100 = 10%. The labour force is the total of employed and unemployed persons who are willing and able to work.",
+      "id": "waec-economics-038",
+      "options": [
+        "4%",
+        "8%",
+        "10%",
+        "16%",
+        "40%"
+      ],
+      "text": "In a country, the labour force is 40 million and 4 million people are unemployed. Calculate the unemployment rate.",
+      "topic": "Inflation and Unemployment",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Structural unemployment arises when the skills, location or qualifications of workers do not match the jobs available, for example when an industry declines and its workers cannot easily move into new industries. Retraining and education are the main remedies.",
+      "id": "waec-economics-039",
+      "options": [
+        "workers moving between jobs",
+        "workers whose skills no longer match the jobs available",
+        "workers laid off during a recession",
+        "workers unemployed during the off-season",
+        "workers who refuse jobs offered to them"
+      ],
+      "text": "Which of the following best describes structural unemployment?",
+      "topic": "Inflation and Unemployment",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Under a progressive tax system, the tax rate rises as income rises, so higher earners pay a larger proportion of their income than lower earners. This is the principle behind personal income tax in most countries.",
+      "id": "waec-economics-040",
+      "options": [
+        "everyone pays the same amount of tax",
+        "the tax rate rises as income rises",
+        "the tax rate falls as income rises",
+        "only businesses pay the tax",
+        "the tax is levied on goods and services"
+      ],
+      "text": "A progressive tax is one in which",
+      "topic": "Public Finance",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Value Added Tax is levied on goods and services at each stage of production and is passed on to the final consumer in the price, so the person who bears the tax is not the person who pays it to the government. Income tax, company tax and capital gains tax are direct taxes.",
+      "id": "waec-economics-041",
+      "options": [
+        "personal income tax",
+        "company income tax",
+        "Value Added Tax (VAT)",
+        "capital gains tax",
+        "Pay-As-You-Earn tax"
+      ],
+      "text": "Which of the following is an indirect tax?",
+      "topic": "Public Finance",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Budget balance = Government revenue - Government expenditure = ₦420 billion - ₦500 billion = -₦80 billion. A negative balance is a budget deficit of ₦80 billion, which the government must finance by borrowing.",
+      "id": "waec-economics-042",
+      "options": [
+        "₦80 billion surplus",
+        "₦80 billion deficit",
+        "₦920 billion deficit",
+        "₦420 billion surplus",
+        "no deficit or surplus"
+      ],
+      "text": "A government spends ₦500 billion in a year and collects ₦420 billion in revenue. What is the state of its budget?",
+      "topic": "Public Finance",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "During a recession, expansionary fiscal policy raises aggregate demand: cutting taxes leaves households with more disposable income, and higher government spending injects demand directly. Raising taxes and cutting spending would deepen the recession.",
+      "id": "waec-economics-043",
+      "options": [
+        "increase taxes and reduce government spending",
+        "reduce taxes and increase government spending",
+        "increase interest rates",
+        "sell government securities",
+        "reduce the money supply"
+      ],
+      "text": "To fight a recession, the government should use fiscal policy to",
+      "topic": "Public Finance",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "When government spending exceeds revenue, the shortfall is financed by borrowing from the public, the central bank or foreign sources. The accumulated stock of such borrowing is called the public (national) debt, on which interest must be paid.",
+      "id": "waec-economics-044",
+      "options": [
+        "a budget surplus",
+        "public debt",
+        "a fall in government spending only",
+        "deflation",
+        "a trade surplus"
+      ],
+      "text": "Government borrowing to finance a budget deficit leads to",
+      "topic": "Public Finance",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Population density = Population / Land area = 20,000,000 / 40,000 = 500 persons per square kilometre. Density measures how crowded an area is and is used to compare settlement pressure between regions.",
+      "id": "waec-economics-045",
+      "options": [
+        "50 persons per km²",
+        "200 persons per km²",
+        "500 persons per km²",
+        "800 persons per km²",
+        "2,000 persons per km²"
+      ],
+      "text": "A region has a population of 20 million people and a land area of 40,000 square kilometres. Calculate its population density.",
+      "topic": "Population and Labour",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Malthus argued that population grows in a geometric progression (1, 2, 4, 8...) while food supply grows in an arithmetic progression (1, 2, 3, 4...). Population therefore tends to outgrow the means of subsistence unless checked by famine, disease or deliberate restraint.",
+      "id": "waec-economics-046",
+      "options": [
+        "population grows geometrically while food supply grows arithmetically",
+        "population and food supply grow at the same rate",
+        "food supply grows faster than population",
+        "population growth always raises living standards",
+        "birth rates fall as income rises"
+      ],
+      "text": "According to the Malthusian theory of population,",
+      "topic": "Population and Labour",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The optimum population is the size of population that, combined with the available resources and technology, gives the maximum output per head. Below it, resources are underused; above it, overcrowding reduces output per head.",
+      "id": "waec-economics-047",
+      "options": [
+        "the largest population a country can have",
+        "the population size at which output per head is at its maximum",
+        "the population that produces the most children",
+        "the population of the capital city",
+        "the working-age population"
+      ],
+      "text": "The optimum population of a country is",
+      "topic": "Population and Labour",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The labour force consists of people of working age who are willing and able to work, whether or not they are currently employed. Children, full-time students, the retired and those unable to work are excluded.",
+      "id": "waec-economics-048",
+      "options": [
+        "all persons in a country",
+        "all persons of working age who are willing and able to work",
+        "all persons in paid employment",
+        "all persons under 18 years of age",
+        "all persons receiving government benefits"
+      ],
+      "text": "The labour force of a country is made up of",
+      "topic": "Population and Labour",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A trade union is an association of workers formed to protect and advance their interests, mainly by collective bargaining with employers over wages, hours and working conditions. It may also provide welfare benefits and legal support to members.",
+      "id": "waec-economics-049",
+      "options": [
+        "setting government tax policy",
+        "bargaining for better wages and working conditions for members",
+        "controlling the money supply",
+        "fixing exchange rates",
+        "producing goods for export"
+      ],
+      "text": "One of the main functions of a trade union is",
+      "topic": "Population and Labour",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Division of labour breaks production into specialised tasks, so each worker repeats one task and gains skill and speed. The result is higher output per worker, though work can become monotonous and workers may depend on one another.",
+      "id": "waec-economics-050",
+      "options": [
+        "it reduces the total output of workers",
+        "it increases the skill and productivity of workers",
+        "it makes workers less dependent on one another",
+        "it removes the need for machines",
+        "it increases the cost of production"
+      ],
+      "text": "One advantage of the division of labour is that",
+      "topic": "Population and Labour",
+      "year": "2025"
+    }
+  ],
+  "subject": "Economics",
+  "version": 1
+}
