@@ -1,0 +1,606 @@
+{
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "Write 32 as a power of 2: 32 = 2^5. Equating exponents gives x + 1 = 5, so x = 4.",
+      "id": "waec-further-mathematics-001",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "text": "If 2^(x + 1) = 32, find the value of x.",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Since 2³ = 8, log₂ 8 = 3, and since 2² = 4, log₂ 4 = 2. Adding gives 3 + 2 = 5.",
+      "id": "waec-further-mathematics-002",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "3",
+        "7"
+      ],
+      "text": "Evaluate log₂ 8 + log₂ 4.",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "√50 = √(25 × 2) = 5√2 and √18 = √(9 × 2) = 3√2. Adding the like surds gives 5√2 + 3√2 = 8√2.",
+      "id": "waec-further-mathematics-003",
+      "options": [
+        "9√2",
+        "7√2",
+        "5√2",
+        "8√2",
+        "6√2"
+      ],
+      "text": "Simplify √50 + √18, leaving the answer in surd form.",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "By the factor theorem, substituting x = 2 makes the polynomial zero: 8 − 12 + 2a − 4 = 0, which simplifies to 2a − 8 = 0, so a = 4.",
+      "id": "waec-further-mathematics-004",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2",
+        "6"
+      ],
+      "text": "If (x − 2) is a factor of x³ − 3x² + ax − 4, find the value of a.",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Write the fraction as a sum of two simpler fractions with unknown numerators p and q: 3x + 5 = p(x + 2) + q(x + 1). Setting x = −1 removes the second term and gives 2 = p, so the required numerator is 2.",
+      "id": "waec-further-mathematics-005",
+      "options": [
+        "2",
+        "-1",
+        "1",
+        "3",
+        "-2"
+      ],
+      "text": "Express (3x + 5) / ((x + 1)(x + 2)) in partial fractions. What is the numerator of the fraction with denominator (x + 1)?",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The cube root of 27 is 3, and squaring it gives 3² = 9. Equivalently, 27^(2/3) = (3³)^(2/3) = 3² = 9.",
+      "id": "waec-further-mathematics-006",
+      "options": [
+        "6",
+        "3",
+        "18",
+        "9",
+        "27"
+      ],
+      "text": "Evaluate 27^(2/3).",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Combining the logarithms gives log₁₀[x(x − 3)] = 1, so x(x − 3) = 10, giving x² − 3x − 10 = 0. This factorises as (x − 5)(x + 2) = 0. The value −2 is rejected because the logarithm of a negative number is undefined, leaving x = 5.",
+      "id": "waec-further-mathematics-007",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5",
+        "2"
+      ],
+      "text": "Solve the equation log₁₀ x + log₁₀ (x − 3) = 1.",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "By the remainder theorem, the remainder is the value of the polynomial at x = −3: (−3)³ + 2(−3)² − 5(−3) + 6 = −27 + 18 + 15 + 6 = 12.",
+      "id": "waec-further-mathematics-008",
+      "options": [
+        "12",
+        "6",
+        "-12",
+        "0",
+        "18"
+      ],
+      "text": "Find the remainder when x³ + 2x² − 5x + 6 is divided by (x + 3).",
+      "topic": "Algebra",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "From sin²θ + cos²θ = 1, cos²θ = 1 − 9/25 = 16/25, so cos θ = 4/5 for an acute angle. Hence tan θ = sin θ ÷ cos θ = (3/5) ÷ (4/5) = 3/4.",
+      "id": "waec-further-mathematics-009",
+      "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3",
+        "4/3"
+      ],
+      "text": "If sin θ = 3/5 and θ is acute, find tan θ.",
+      "topic": "Trigonometry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Using the double-angle identity cos 2θ = 1 − 2sin²θ gives 1 − 2(1/2)² = 1 − 2(1/4) = 1 − 1/2 = 1/2.",
+      "id": "waec-further-mathematics-010",
+      "options": [
+        "0",
+        "3/4",
+        "1/2",
+        "1/4",
+        "1"
+      ],
+      "text": "If sin θ = 1/2, find the value of cos 2θ.",
+      "topic": "Trigonometry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Write 75° as 45° + 30° and use the sine addition formula: sin 75° = sin 45° cos 30° + cos 45° sin 30° = (√2/2)(√3/2) + (√2/2)(1/2) = √6/4 + √2/4 = (√6 + √2)/4.",
+      "id": "waec-further-mathematics-011",
+      "options": [
+        "(√6 − √2)/4",
+        "(√2 + 1)/2",
+        "(√6 + √2)/4",
+        "√3/2",
+        "1/2"
+      ],
+      "text": "Find the exact value of sin 75°.",
+      "topic": "Trigonometry",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The equation gives cos θ = 1/2, whose solutions in the range 0° to 360° are θ = 60° and θ = 300°. Their sum is 60° + 300° = 360°.",
+      "id": "waec-further-mathematics-012",
+      "options": [
+        "120°",
+        "240°",
+        "300°",
+        "360°",
+        "180°"
+      ],
+      "text": "Solve 2 cos θ − 1 = 0 for 0° ≤ θ ≤ 360°. Find the sum of all the solutions.",
+      "topic": "Trigonometry",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The tangent addition formula gives tan(A + B) = (1/2 + 1/3) ÷ (1 − (1/2)(1/3)) = (5/6) ÷ (5/6) = 1.",
+      "id": "waec-further-mathematics-013",
+      "options": [
+        "1",
+        "1/6",
+        "2",
+        "6/5",
+        "5/6"
+      ],
+      "text": "If tan A = 1/2 and tan B = 1/3, find tan(A + B).",
+      "topic": "Trigonometry",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Differentiating gives dy/dx = 3x² − 4x + 5. At x = 2 this is 3(4) − 4(2) + 5 = 12 − 8 + 5 = 9.",
+      "id": "waec-further-mathematics-014",
+      "options": [
+        "13",
+        "11",
+        "7",
+        "9",
+        "5"
+      ],
+      "text": "Find the gradient of the curve y = x³ − 2x² + 5x at the point where x = 2.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The antiderivative of 2x + 3 is x² + 3x. Evaluating from 0 to 2 gives (4 + 6) − (0 + 0) = 10.",
+      "id": "waec-further-mathematics-015",
+      "options": [
+        "6",
+        "8",
+        "14",
+        "12",
+        "10"
+      ],
+      "text": "Evaluate the definite integral from 0 to 2 of (2x + 3) dx.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Setting dy/dx = 2x − 6 equal to zero gives x = 3. Substituting back, y = 9 − 18 + 5 = −4. The second derivative is 2, which is positive, confirming a minimum.",
+      "id": "waec-further-mathematics-016",
+      "options": [
+        "4",
+        "-4",
+        "3",
+        "5",
+        "-5"
+      ],
+      "text": "Find the minimum value of y = x² − 6x + 5.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "By the chain rule, the derivative of ln(2x + 1) is 2/(2x + 1). At x = 0 this equals 2/1 = 2.",
+      "id": "waec-further-mathematics-017",
+      "options": [
+        "1/2",
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "text": "Find the value of d/dx [ln(2x + 1)] when x = 0.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The antiderivative of x² is x³/3. Evaluating from 1 to 3 gives 27/3 − 1/3 = 26/3.",
+      "id": "waec-further-mathematics-018",
+      "options": [
+        "26/3",
+        "10",
+        "9",
+        "8",
+        "28/3"
+      ],
+      "text": "Evaluate the definite integral from 1 to 3 of x² dx.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Setting dy/dx = −2x + 4 equal to zero gives x = 2. Substituting back, y = −4 + 8 = 4. The second derivative is −2, which is negative, confirming a maximum.",
+      "id": "waec-further-mathematics-019",
+      "options": [
+        "16",
+        "8",
+        "2",
+        "6",
+        "4"
+      ],
+      "text": "Find the maximum value of y = −x² + 4x.",
+      "topic": "Calculus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The magnitude is √(3² + 4²) = √(9 + 16) = √25 = 5.",
+      "id": "waec-further-mathematics-020",
+      "options": [
+        "7",
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "text": "Find the magnitude of the vector 3i + 4j.",
+      "topic": "Vectors",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The scalar product is found by multiplying corresponding components and adding: (2 × 1) + (3 × −2) = 2 − 6 = −4.",
+      "id": "waec-further-mathematics-021",
+      "options": [
+        "-4",
+        "4",
+        "-2",
+        "2",
+        "0"
+      ],
+      "text": "Given the vectors a = 2i + 3j and b = i − 2j, find the scalar product a · b.",
+      "topic": "Vectors",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The magnitude of 6i − 8j is √(36 + 64) = √100 = 10. Dividing each component by 10 gives (6/10)i − (8/10)j, which simplifies to (3/5)i − (4/5)j.",
+      "id": "waec-further-mathematics-022",
+      "options": [
+        "(1/2)i − (1/2)j",
+        "(4/5)i − (3/5)j",
+        "(3/5)i + (4/5)j",
+        "(3/5)i − (4/5)j",
+        "(6/5)i − (8/5)j"
+      ],
+      "text": "Find the unit vector in the direction of 6i − 8j.",
+      "topic": "Vectors",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The scalar product is (1 × 1) + (1 × −1) = 0, and each vector has magnitude √2. Since the cosine of the angle between them equals the scalar product divided by the product of the magnitudes, it is 0, so the angle is 90°.",
+      "id": "waec-further-mathematics-023",
+      "options": [
+        "0°",
+        "180°",
+        "60°",
+        "45°",
+        "90°"
+      ],
+      "text": "Find the angle between the vectors i + j and i − j.",
+      "topic": "Vectors",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "For a 2 × 2 matrix the determinant is the product of the leading diagonal minus the product of the other diagonal: (2 × 4) − (3 × 1) = 8 − 3 = 5.",
+      "id": "waec-further-mathematics-024",
+      "options": [
+        "5",
+        "14",
+        "8",
+        "11",
+        "3"
+      ],
+      "text": "Find the determinant of the matrix [[2, 3], [1, 4]].",
+      "topic": "Matrices",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The entry in the second row and second column is the scalar product of the second row of the first matrix with the second column of the second matrix: (3 × 0) + (4 × 3) = 0 + 12 = 12.",
+      "id": "waec-further-mathematics-025",
+      "options": [
+        "16",
+        "14",
+        "12",
+        "10",
+        "6"
+      ],
+      "text": "Given P = [[1, 2], [3, 4]] and Q = [[2, 0], [1, 3]], find the entry in the second row and second column of the product PQ.",
+      "topic": "Matrices",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The determinant is (2 × 1) − (1 × 1) = 1. The inverse is formed by swapping the diagonal entries and negating the off-diagonal entries, all divided by the determinant, giving [[1, −1], [−1, 2]]. Its first-row first-column entry is 1.",
+      "id": "waec-further-mathematics-026",
+      "options": [
+        "3",
+        "1",
+        "-1",
+        "0",
+        "2"
+      ],
+      "text": "Find the entry in the first row and first column of the inverse of the matrix [[2, 1], [1, 1]].",
+      "topic": "Matrices",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "From the second equation, x = 7 − 2y. Substituting into the first gives 3(7 − 2y) + y = 11, so 21 − 5y = 11 and y = 2. Then x = 7 − 4 = 3, and x + y = 3 + 2 = 5.",
+      "id": "waec-further-mathematics-027",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "text": "Solve the simultaneous equations 3x + y = 11 and x + 2y = 7. Find x + y.",
+      "topic": "Matrices",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "There are 36 equally likely outcomes. The pairs summing to 7 are (1,6), (2,5), (3,4), (4,3), (5,2) and (6,1), a total of 6 favourable outcomes, so the probability is 6/36 = 1/6.",
+      "id": "waec-further-mathematics-028",
+      "options": [
+        "5/36",
+        "1/9",
+        "1/6",
+        "7/36",
+        "1/4"
+      ],
+      "text": "Two fair dice are thrown once. Find the probability that the sum of the scores is 7.",
+      "topic": "Probability",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The only outcome with no head is three tails in a row, which has probability (1/2)³ = 1/8. Subtracting from 1 gives 1 − 1/8 = 7/8.",
+      "id": "waec-further-mathematics-029",
+      "options": [
+        "3/4",
+        "7/8",
+        "5/8",
+        "1/2",
+        "1"
+      ],
+      "text": "A fair coin is tossed three times. Find the probability of obtaining at least one head.",
+      "topic": "Probability",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The probability that the first ball is red is 3/5. After removing one red ball, 2 red balls remain out of 4, so the probability that the second is red is 2/4. Multiplying gives (3/5) × (2/4) = 6/20 = 3/10.",
+      "id": "waec-further-mathematics-030",
+      "options": [
+        "1/2",
+        "1/5",
+        "2/5",
+        "3/5",
+        "3/10"
+      ],
+      "text": "A bag contains 3 red balls and 2 blue balls. Two balls are drawn at random without replacement. Find the probability that both balls are red.",
+      "topic": "Probability",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "For any two events, the probability of the union equals the sum of the separate probabilities minus the probability of the intersection: 0.4 + 0.5 − 0.2 = 0.7.",
+      "id": "waec-further-mathematics-031",
+      "options": [
+        "0.8",
+        "0.6",
+        "0.9",
+        "0.7",
+        "0.5"
+      ],
+      "text": "Given that P(A) = 0.4, P(B) = 0.5 and P(A ∩ B) = 0.2, find P(A ∪ B).",
+      "topic": "Probability",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The sum of the numbers is 2 + 4 + 6 + 8 + 10 = 30. Dividing by the 5 numbers gives a mean of 30 ÷ 5 = 6.",
+      "id": "waec-further-mathematics-032",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8",
+        "7"
+      ],
+      "text": "Find the mean of the numbers 2, 4, 6, 8 and 10.",
+      "topic": "Statistics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The mean is 3. The squared deviations from the mean are 4, 1, 0, 1 and 4, which sum to 10. Dividing by the 5 numbers gives a variance of 10 ÷ 5 = 2.",
+      "id": "waec-further-mathematics-033",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "text": "Find the variance of the numbers 1, 2, 3, 4 and 5.",
+      "topic": "Statistics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The binomial probability is C(5, 2) × (1/2)² × (1/2)³ = 10 × (1/32) = 10/32 = 5/16.",
+      "id": "waec-further-mathematics-034",
+      "options": [
+        "1/8",
+        "5/32",
+        "1/2",
+        "5/8",
+        "5/16"
+      ],
+      "text": "A random variable X follows a binomial distribution with n = 5 and p = 1/2. Find P(X = 2).",
+      "topic": "Statistics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The mean is 10. The squared deviations are 16, 4, 0, 4 and 16, which sum to 40, so the variance is 40 ÷ 5 = 8. The standard deviation is √8 = 2√2.",
+      "id": "waec-further-mathematics-035",
+      "options": [
+        "√2",
+        "8",
+        "2",
+        "4",
+        "2√2"
+      ],
+      "text": "Find the standard deviation of the numbers 6, 8, 10, 12 and 14.",
+      "topic": "Statistics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "By Newton's second law, force equals mass times acceleration: 5 × 3 = 15 N.",
+      "id": "waec-further-mathematics-036",
+      "options": [
+        "20 N",
+        "15 N",
+        "10 N",
+        "8 N",
+        "25 N"
+      ],
+      "text": "A force acts on a mass of 5 kg and produces an acceleration of 3 m/s². Find the magnitude of the force.",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Using v = u + at gives v = 10 + (2 × 5) = 10 + 10 = 20 m/s.",
+      "id": "waec-further-mathematics-037",
+      "options": [
+        "15 m/s",
+        "18 m/s",
+        "22 m/s",
+        "20 m/s",
+        "25 m/s"
+      ],
+      "text": "A particle starts with an initial velocity of 10 m/s and moves with a constant acceleration of 2 m/s². Find its velocity after 5 seconds.",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Using s = ut + ½at² with u = 0 gives s = 0 + ½ × 4 × 9 = 18 m.",
+      "id": "waec-further-mathematics-038",
+      "options": [
+        "36 m",
+        "24 m",
+        "12 m",
+        "54 m",
+        "18 m"
+      ],
+      "text": "A particle starts from rest and moves with a constant acceleration of 4 m/s². Find the distance it covers in 3 seconds.",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Because the forces are perpendicular, the resultant is the hypotenuse of a right-angled triangle with sides 6 N and 8 N: √(6² + 8²) = √(36 + 64) = √100 = 10 N.",
+      "id": "waec-further-mathematics-039",
+      "options": [
+        "14 N",
+        "7 N",
+        "16 N",
+        "12 N",
+        "10 N"
+      ],
+      "text": "Two perpendicular forces of 6 N and 8 N act on a particle. Find the magnitude of their resultant force.",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Work done equals force multiplied by distance moved in the direction of the force: 10 × 5 = 50 J.",
+      "id": "waec-further-mathematics-040",
+      "options": [
+        "50 J",
+        "25 J",
+        "150 J",
+        "15 J",
+        "100 J"
+      ],
+      "text": "Find the work done when a constant force of 10 N moves a body through a distance of 5 m in the direction of the force.",
+      "topic": "Mechanics",
+      "year": "2025"
+    }
+  ],
+  "subject": "Further Mathematics",
+  "version": 1
+}

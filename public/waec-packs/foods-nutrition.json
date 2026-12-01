@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 1,
+      "explanation": "Carbohydrates are broken down into glucose, which the body uses as its main and most readily available fuel. Protein is used mainly for growth and repair, while vitamins, minerals and water regulate body processes rather than supplying energy.",
+      "id": "waec-foods-nutrition-001",
+      "options": [
+        "Protein",
+        "Carbohydrate",
+        "Vitamin C",
+        "Calcium",
+        "Water"
+      ],
+      "text": "Which nutrient is the body's main source of energy for work and physical activity?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "These are the classic signs of kwashiorkor, a form of protein-energy malnutrition caused mainly by a diet very low in protein, especially after weaning. The swollen belly is due to fluid retention, while poor growth and hair changes reflect inadequate protein for tissue building.",
+      "id": "waec-foods-nutrition-002",
+      "options": [
+        "protein deficiency",
+        "excess fat intake",
+        "vitamin D deficiency",
+        "iodine deficiency",
+        "water deficiency"
+      ],
+      "text": "A child with a swollen belly, reddish hair, stunted growth and thin limbs is most likely suffering from",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Fats provide more than twice as much energy per gram as carbohydrates or protein, insulate the body against heat loss, protect organs, and carry the fat-soluble vitamins. Oxygen transport and haemoglobin formation depend on iron and red blood cells, not on fat.",
+      "id": "waec-foods-nutrition-003",
+      "options": [
+        "Carrying oxygen in the blood",
+        "Building red blood cells",
+        "Forming haemoglobin",
+        "Providing concentrated energy and carrying fat-soluble vitamins",
+        "Regulating blood sugar directly"
+      ],
+      "text": "Which of the following is a function of fats and oils in the body?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Vitamin A is needed to form the visual pigment in the retina, so a lack of it first causes poor vision in dim light, known as night blindness, and can progress to total blindness. Scurvy is caused by lack of vitamin C, rickets by lack of vitamin D, beriberi by lack of thiamine, and pellagra by lack of niacin.",
+      "id": "waec-foods-nutrition-004",
+      "options": [
+        "scurvy",
+        "rickets",
+        "night blindness",
+        "beriberi",
+        "pellagra"
+      ],
+      "text": "Deficiency of vitamin A in the diet can cause",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Vitamin C is needed to make collagen, the protein that holds gums, skin, blood vessels and other tissues together. Without enough of it, tissues weaken, gums bleed, teeth loosen and wounds heal slowly, a condition known as scurvy.",
+      "id": "waec-foods-nutrition-005",
+      "options": [
+        "vitamin D",
+        "vitamin B1",
+        "vitamin C",
+        "vitamin A",
+        "vitamin K"
+      ],
+      "text": "Bleeding gums, loose teeth and slow healing of wounds are signs of deficiency of",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Vitamin D enables the body to absorb calcium and phosphorus and to mineralise growing bones. When it is lacking, children's bones stay soft and bend under body weight, producing bowed legs. The adult form of the same deficiency is osteomalacia.",
+      "id": "waec-foods-nutrition-006",
+      "options": [
+        "vitamin A",
+        "vitamin D",
+        "vitamin B12",
+        "vitamin C",
+        "vitamin E"
+      ],
+      "text": "Rickets, in which a child's leg bones become soft and bowed, is caused by deficiency of",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Beriberi is caused by lack of thiamine, the first B vitamin, which is needed for the release of energy from carbohydrate and for normal nerve function. Diets based heavily on polished white rice without other foods were historically a common cause.",
+      "id": "waec-foods-nutrition-007",
+      "options": [
+        "thiamine",
+        "riboflavin",
+        "niacin",
+        "folate",
+        "biotin"
+      ],
+      "text": "Beriberi, characterised by weakness, loss of appetite and numbness in the legs, is caused by deficiency of",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Iron is an essential part of the haemoglobin molecule in red blood cells. Without enough iron the body makes too little haemoglobin, so less oxygen reaches the tissues and the person develops iron-deficiency anaemia, with tiredness and paleness.",
+      "id": "waec-foods-nutrition-008",
+      "options": [
+        "Calcium",
+        "Iron",
+        "Iodine",
+        "Zinc",
+        "Fluoride"
+      ],
+      "text": "Which mineral is needed for the formation of haemoglobin, the substance that carries oxygen in the blood?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Iodine is needed by the thyroid gland to make thyroid hormones, which control growth and metabolism. When iodine is lacking, the gland enlarges in an attempt to trap more iodine, producing the swelling known as goitre. Iodised salt is the usual preventive measure.",
+      "id": "waec-foods-nutrition-009",
+      "options": [
+        "iron",
+        "calcium",
+        "iodine",
+        "sodium",
+        "potassium"
+      ],
+      "text": "A swollen neck due to enlargement of the thyroid gland is a sign of deficiency of",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Calcium is the main mineral in bones and teeth, giving them hardness and strength, and calcium ions are also needed for blood clotting and for normal muscle contraction. Iron is needed for haemoglobin, iodine for thyroid hormones, and sodium mainly for fluid balance.",
+      "id": "waec-foods-nutrition-010",
+      "options": [
+        "Iron",
+        "Iodine",
+        "Calcium",
+        "Sodium",
+        "Fluoride"
+      ],
+      "text": "Which mineral is most important for building strong bones and teeth and for helping blood to clot?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Water is the medium in which nutrients are transported in blood, waste products are carried away, and body temperature is regulated through sweating. It supplies no energy and no vitamins, and it does not itself build muscle or produce hormones.",
+      "id": "waec-foods-nutrition-011",
+      "options": [
+        "Providing energy for work",
+        "Transporting nutrients and regulating body temperature",
+        "Building muscle fibre",
+        "Supplying vitamins",
+        "Producing hormones"
+      ],
+      "text": "Which of the following is a function of water in the body?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Egg protein is a complete protein because it contains all the essential amino acids the body cannot make, in proportions close to human needs. Yam and rice are mainly carbohydrate, orange supplies mainly vitamin C, and butter is mainly fat.",
+      "id": "waec-foods-nutrition-012",
+      "options": [
+        "Yam",
+        "Egg",
+        "Orange",
+        "Rice",
+        "Butter"
+      ],
+      "text": "Which of the following foods provides complete protein, containing all the essential amino acids in the right proportions?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Yam is a starchy root tuber and is rich in carbohydrate, the nutrient stored in roots and tubers as starch. Egg and fish are rich in protein, cabbage is a low-energy vegetable, and milk is rich in protein, calcium and lactose but not a concentrated carbohydrate food.",
+      "id": "waec-foods-nutrition-013",
+      "options": [
+        "Egg",
+        "Yam",
+        "Fish",
+        "Cabbage",
+        "Milk"
+      ],
+      "text": "Which of the following foods is richest in carbohydrate?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Groundnut oil is a vegetable oil rich in unsaturated fatty acids, so it stays liquid at room temperature. Butter, lard, beef fat and cocoa butter are rich in saturated fatty acids and are solid or semi-solid at room temperature.",
+      "id": "waec-foods-nutrition-014",
+      "options": [
+        "Butter",
+        "Lard",
+        "Groundnut oil",
+        "Beef fat",
+        "Cocoa butter"
+      ],
+      "text": "Which of the following fats is unsaturated and liquid at room temperature?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Pellagra is caused by lack of niacin, also called vitamin B3, which is needed for energy release and for healthy skin, gut and nerves. Its three classic signs are often remembered as the three Ds: dermatitis, diarrhoea and dementia.",
+      "id": "waec-foods-nutrition-015",
+      "options": [
+        "vitamin B1",
+        "vitamin B2",
+        "vitamin B6",
+        "vitamin B3",
+        "vitamin B12"
+      ],
+      "text": "Pellagra, characterised by dermatitis, diarrhoea and dementia, is caused by deficiency of",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Zinc is needed for cell division, protein synthesis, growth and the repair of damaged tissue, so a lack of it slows growth and delays wound healing. Iron deficiency causes anaemia, calcium deficiency weakens bones, and iodine deficiency causes goitre.",
+      "id": "waec-foods-nutrition-016",
+      "options": [
+        "Iron",
+        "Zinc",
+        "Calcium",
+        "Iodine",
+        "Magnesium"
+      ],
+      "text": "Deficiency of which mineral delays wound healing and slows growth in children?",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Fibre, or roughage, is not digested but adds bulk to food in the gut, stimulates the muscles of the bowel and helps waste move through, preventing constipation. It provides almost no energy and does not build bones or form haemoglobin.",
+      "id": "waec-foods-nutrition-017",
+      "options": [
+        "prevents constipation and aids bowel movement",
+        "provides a large amount of energy",
+        "builds strong bones",
+        "forms haemoglobin",
+        "supplies vitamin D"
+      ],
+      "text": "Dietary fibre, found in whole grains, vegetables and fruits, is important in the diet mainly because it",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Marasmus results from a severe lack of both energy and protein, so the child loses almost all body fat and muscle and looks severely wasted, but without the fluid swelling seen in kwashiorkor. Kwashiorkor is caused mainly by protein deficiency with enough energy, and its hallmark is oedema.",
+      "id": "waec-foods-nutrition-018",
+      "options": [
+        "severely wasted, with no swelling of the body",
+        "swollen all over the body",
+        "suffering from vitamin D deficiency",
+        "suffering from iodine deficiency",
+        "overweight from excess energy intake"
+      ],
+      "text": "Marasmus differs from kwashiorkor mainly in that the child with marasmus is",
+      "topic": "Nutrients",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Meat, fish, eggs, milk and beans are rich in protein, which the body uses to build and repair tissues, including muscles, skin and blood. Cereals and tubers are energy-giving foods, fruits and vegetables are protective foods, and fats and oils are energy-giving foods.",
+      "id": "waec-foods-nutrition-019",
+      "options": [
+        "Cereals and tubers",
+        "Fruits and vegetables",
+        "Meat, fish, eggs and beans",
+        "Fats and oils",
+        "Sugars and sweets"
+      ],
+      "text": "Which food group is known as the body-building group?",
+      "topic": "Food Groups",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Fruits and vegetables supply vitamins, minerals and fibre that help the body resist infection and keep its processes working normally, which is why they are called protective foods. They are low in energy and protein, so they are not the main energy-giving or body-building foods.",
+      "id": "waec-foods-nutrition-020",
+      "options": [
+        "supply most of the body's energy",
+        "are rich in vitamins and minerals that protect against disease",
+        "build and repair body tissues",
+        "contain large amounts of fat",
+        "are the cheapest foods in the market"
+      ],
+      "text": "Fruits and vegetables are called protective foods mainly because they",
+      "topic": "Food Groups",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Yam is a starchy tuber and palm oil is a fat, so both are energy-giving foods that supply fuel for work. Egg, fish and beans are body-building protein foods, while oranges, pawpaw, cabbage and carrots are protective foods rich in vitamins and minerals.",
+      "id": "waec-foods-nutrition-021",
+      "options": [
+        "Boiled egg and fish",
+        "Yam and palm oil",
+        "Orange and pawpaw",
+        "Beans and egg",
+        "Cabbage and carrot salad"
+      ],
+      "text": "Which of the following meals is made up mainly of energy-giving foods?",
+      "topic": "Food Groups",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A balanced diet provides carbohydrate, protein, fat, vitamins, minerals, fibre and water in the proportions the body needs, in amounts suited to the person's age, sex, activity and health. A diet rich in only one nutrient, however expensive or frequent, is not balanced.",
+      "id": "waec-foods-nutrition-022",
+      "options": [
+        "contains plenty of protein only",
+        "contains all the nutrients in the right proportions",
+        "is made up of expensive foods",
+        "contains a lot of fat and sugar",
+        "is eaten three times a day"
+      ],
+      "text": "A balanced diet is one that",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Iron is needed to make extra blood for the mother and the growing baby, and folate is needed for the baby's brain and spinal cord to form properly in early pregnancy. A lack of iron causes anaemia, while a lack of folate increases the risk of neural tube defects.",
+      "id": "waec-foods-nutrition-023",
+      "options": [
+        "prevent anaemia and defects in the baby's brain and spine",
+        "make her bones stronger",
+        "improve her eyesight",
+        "prevent tooth decay",
+        "increase her body fat"
+      ],
+      "text": "A pregnant woman needs extra iron and folate in her diet mainly to",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "At about six months a baby needs soft, smooth, easily digested foods in addition to breast milk, and pap enriched with milk and egg supplies energy and complete protein for growth. Fried, spicy or tough foods are hard to digest and can irritate a baby's gut.",
+      "id": "waec-foods-nutrition-024",
+      "options": [
+        "Fried plantain and beans",
+        "Fried yam and pepper soup",
+        "Soft pap enriched with milk and egg",
+        "Roasted meat and garri",
+        "Spicy jollof rice"
+      ],
+      "text": "Which of the following is the most suitable weaning food for a six-month-old baby?",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Beans are rich in fibre and are digested slowly, so they raise blood sugar gradually, while vegetables and fish add nutrients without added sugar. Sugary drinks, jam, cake and sweet tea contain free sugars that raise blood glucose quickly and are unsuitable for a diabetic diet.",
+      "id": "waec-foods-nutrition-025",
+      "options": [
+        "Sweetened cereal with sugary drink",
+        "White bread with jam",
+        "Beans with vegetables and fish",
+        "Fried dough with sweet tea",
+        "Cake with ice cream"
+      ],
+      "text": "Which of the following meals is most suitable for a person with diabetes?",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Older people often have weaker teeth, slower digestion and less active lifestyles, so their food should be soft and easy to chew and digest, low in fat and salt to protect the heart and blood pressure, and rich in calcium to help prevent bone loss.",
+      "id": "waec-foods-nutrition-026",
+      "options": [
+        "eaten only once a day",
+        "tough, fatty and highly salted",
+        "soft, easily digested, low in fat and salt, and rich in calcium",
+        "very spicy and served in large portions",
+        "rich in sugar and fried foods"
+      ],
+      "text": "Meals for elderly people should be",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Energy needs depend mainly on how much physical work the body does, so a person doing heavy manual labour burns far more energy than someone sitting at a desk. Age, income and place of residence do not by themselves determine energy needs in this way.",
+      "id": "waec-foods-nutrition-027",
+      "options": [
+        "he lives in a rural area",
+        "he earns more money",
+        "his work involves heavy physical activity",
+        "he is older",
+        "he eats more meals"
+      ],
+      "text": "A manual labourer, such as a bricklayer, needs more energy-giving food than an office worker mainly because",
+      "topic": "Meal Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Raw and undercooked poultry commonly carries Salmonella bacteria, which multiply in food kept at warm temperatures and cause vomiting, diarrhoea and fever when eaten. Thorough cooking kills these bacteria, while salt, speed of eating and cold water do not cause this type of food poisoning.",
+      "id": "waec-foods-nutrition-028",
+      "options": [
+        "eating too quickly",
+        "drinking cold water",
+        "vitamin deficiency",
+        "Salmonella bacteria",
+        "too much salt in the food"
+      ],
+      "text": "Food poisoning from eating undercooked chicken is most commonly caused by",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Germs from raw meat can be transferred to ready-to-eat salad on the same board or knife, a process called cross-contamination. The salad is eaten without further cooking, so the germs survive and can cause food poisoning.",
+      "id": "waec-foods-nutrition-029",
+      "options": [
+        "cross-contamination",
+        "food dehydration",
+        "food fermentation",
+        "vitamin loss",
+        "food colouring"
+      ],
+      "text": "Using the same chopping board for raw meat and for salad vegetables without washing it is dangerous because it causes",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Hands carry germs from toilets, money, raw food and other surfaces, and washing them thoroughly with soap and clean water removes those germs before they can reach food. Perfume, jewellery, gum and wristwatches do not clean the hands and can themselves contaminate food.",
+      "id": "waec-foods-nutrition-030",
+      "options": [
+        "Chewing gum",
+        "Wearing a wristwatch",
+        "Wearing perfume",
+        "Washing hands thoroughly with soap and clean water",
+        "Wearing jewellery"
+      ],
+      "text": "Which of the following is the most important personal hygiene practice before handling food?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Most food-poisoning bacteria grow rapidly between about 5 and 63 degrees Celsius, the danger zone, so a refrigerator must be kept at 0 to 5 degrees Celsius to slow their growth. Temperatures of 10 degrees and above allow bacteria to multiply quickly in stored food.",
+      "id": "waec-foods-nutrition-031",
+      "options": [
+        "0 to 5 degrees Celsius",
+        "10 to 15 degrees Celsius",
+        "20 to 25 degrees Celsius",
+        "30 to 35 degrees Celsius",
+        "40 to 45 degrees Celsius"
+      ],
+      "text": "Cooked food should be stored in a refrigerator at a temperature of",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Flies carry germs from refuse, faeces and other dirty surfaces to uncovered food, and dust can also carry dirt and germs, so covering food is a basic protection against contamination. A cover also helps keep food warm, but its main hygiene purpose is to keep germs out.",
+      "id": "waec-foods-nutrition-032",
+      "options": [
+        "reduce its flavour",
+        "make it cook faster",
+        "make it look attractive",
+        "prevent flies and dust from contaminating it",
+        "keep it hot for a long time"
+      ],
+      "text": "Cooked food should be covered mainly to",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Cholera and typhoid are caused by bacteria spread in the faeces of infected people, and they reach others mainly through drinking water or food contaminated with those bacteria. They are not spread by mosquitoes, cold weather, fatty food or lack of exercise.",
+      "id": "waec-foods-nutrition-033",
+      "options": [
+        "contaminated food and water",
+        "mosquito bites",
+        "cold weather",
+        "eating too much fat",
+        "lack of exercise"
+      ],
+      "text": "Cholera and typhoid fever are commonly spread through",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Micro-organisms need water to grow and multiply, so removing moisture by sun-drying or other drying methods stops most of them from growing and slows enzyme activity. Drying does not add vitamins or salt, and sweetness or colour change is not the reason it preserves food.",
+      "id": "waec-foods-nutrition-034",
+      "options": [
+        "changes the colour of the food",
+        "adds salt to the food",
+        "adds vitamins to the food",
+        "removes moisture that micro-organisms need to grow",
+        "makes the food sweeter"
+      ],
+      "text": "Drying preserves food mainly because it",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Salt draws water out of food and out of microbial cells by osmosis, leaving too little available water for most bacteria to grow. It does not add protein or vitamins, and it tends to firm rather than soften the food.",
+      "id": "waec-foods-nutrition-035",
+      "options": [
+        "drawing out water and creating conditions in which microbes cannot grow",
+        "adding protein to the food",
+        "making the food softer",
+        "increasing the vitamin content",
+        "changing the food into a liquid"
+      ],
+      "text": "Salting preserves fish and meat mainly by",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Cold temperatures in a refrigerator slow the growth of bacteria, yeasts and moulds and slow the enzymes that cause spoilage, but they do not kill all micro-organisms, so refrigerated food still spoils after a time. Refrigeration adds nothing to the food and does not remove its water.",
+      "id": "waec-foods-nutrition-036",
+      "options": [
+        "removing all the water from the food",
+        "cooking the food slowly",
+        "killing all micro-organisms in the food",
+        "slowing down the growth of micro-organisms and enzyme action",
+        "adding preservatives to the food"
+      ],
+      "text": "Refrigeration preserves food by",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In canning, food is heated to kill micro-organisms and destroy enzymes, then sealed in an airtight container so that no new germs can enter. The airtight seal is essential; an open container or soaking in cold water would allow contamination and spoilage.",
+      "id": "waec-foods-nutrition-037",
+      "options": [
+        "heated to destroy micro-organisms and then sealed airtight",
+        "dried in the sun for several weeks",
+        "soaked in cold water",
+        "kept in an open container",
+        "mixed with raw vegetables"
+      ],
+      "text": "Canning preserves food because the food is",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Smoking dries fish and meat and deposits chemicals from the smoke that inhibit bacteria, while the heat also helps to preserve them, so smoked fish and meat keep much longer than fresh ones. Milk, fruit juice, cooked rice and eggs in shell are not preserved by smoking.",
+      "id": "waec-foods-nutrition-038",
+      "options": [
+        "cooked rice",
+        "raw eggs in shell",
+        "fresh milk",
+        "fish and meat",
+        "fresh fruit juice"
+      ],
+      "text": "Smoking is a suitable method of preserving",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "During fermentation, lactic acid bacteria convert sugars in the food into lactic acid, which lowers the acidity level and creates conditions in which most harmful bacteria cannot grow. The acid also gives fermented foods their characteristic sour taste.",
+      "id": "waec-foods-nutrition-039",
+      "options": [
+        "extra water",
+        "fat",
+        "sugar",
+        "acid that inhibits harmful bacteria",
+        "vitamin D"
+      ],
+      "text": "Fermentation helps to preserve foods such as garri and ogi because the micro-organisms involved produce",
+      "topic": "Food Preservation and Storage",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "When energy intake from food regularly exceeds the energy the body spends on activity and body processes, the excess is stored as fat and body weight rises over time. Eating too little, drinking water and eating vegetables do not cause this energy surplus.",
+      "id": "waec-foods-nutrition-040",
+      "options": [
+        "drinking too much water",
+        "eating plenty of vegetables",
+        "taking in too little fat",
+        "eating too little food",
+        "taking in more energy than the body uses over a long period"
+      ],
+      "text": "Obesity is most commonly caused by",
+      "topic": "Diet and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Excess salt raises blood pressure by increasing fluid retention, and diets high in saturated fat raise blood cholesterol and increase the risk of heart disease. Fruits, vegetables, whole grains, water and lean fish are generally recommended as part of a diet to control blood pressure.",
+      "id": "waec-foods-nutrition-041",
+      "options": [
+        "fruits and vegetables",
+        "whole grains",
+        "water",
+        "lean fish",
+        "salt and saturated fat"
+      ],
+      "text": "A person with high blood pressure should reduce the intake of",
+      "topic": "Diet and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A diabetic person cannot control blood sugar normally, so free sugars that raise blood glucose quickly should be avoided, while high-fibre foods such as beans, whole grains and vegetables are digested slowly and help keep blood sugar steadier. Skipping meals and eating only fried foods worsen blood sugar control.",
+      "id": "waec-foods-nutrition-042",
+      "options": [
+        "Skip all meals",
+        "Drink sweetened soft drinks with meals",
+        "Eat only fried foods",
+        "Eat large amounts of refined sugar",
+        "Avoid sugary foods and drinks and eat high-fibre foods"
+      ],
+      "text": "Which dietary advice is most appropriate for a person with diabetes?",
+      "topic": "Diet and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Fibre adds bulk to the gut contents and water softens them, so a diet lacking both makes stools hard and difficult to pass, causing constipation. Anaemia is caused by lack of iron, rickets by lack of vitamin D, goitre by lack of iodine, and night blindness by lack of vitamin A.",
+      "id": "waec-foods-nutrition-043",
+      "options": [
+        "rickets",
+        "goitre",
+        "night blindness",
+        "anaemia",
+        "constipation"
+      ],
+      "text": "A diet low in fibre and low in water is most likely to cause",
+      "topic": "Diet and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Vitamin C changes iron in plant foods into a form the gut can absorb more easily, so eating foods such as oranges, pawpaw or tomatoes with beans, leafy vegetables or other iron-rich foods increases the amount of iron taken up. Vitamin C does not replace or destroy iron.",
+      "id": "waec-foods-nutrition-044",
+      "options": [
+        "replaces iron in the blood",
+        "prevents the body from using iron",
+        "turns iron into calcium",
+        "destroys iron in the body",
+        "helps the body absorb iron from food"
+      ],
+      "text": "A person with iron-deficiency anaemia should eat iron-rich foods together with foods rich in vitamin C because vitamin C",
+      "topic": "Diet and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The sink, cooker and refrigerator are the three main work centres in a kitchen, used for washing, cooking and storage. Placing them close together in a triangle shortens movement, saves time and energy, and makes work in the kitchen more efficient.",
+      "id": "waec-foods-nutrition-045",
+      "options": [
+        "dining area",
+        "storage room",
+        "washing line",
+        "food garden",
+        "work triangle"
+      ],
+      "text": "In a well-planned kitchen, the sink, the cooker and the refrigerator should be placed close together to form the",
+      "topic": "Kitchen Management",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Turning pot handles inward prevents them from being knocked by someone passing, which could spill hot food and cause burns. Knives hidden in soapy water, loose sleeves near flames, carrying a blade outward and wet cloths on hot plates are all recognised kitchen hazards.",
+      "id": "waec-foods-nutrition-046",
+      "options": [
+        "Leaving knives in a sink full of soapy water",
+        "Wearing loose sleeves near an open flame",
+        "Carrying a knife with the blade pointing outward",
+        "Placing a wet cloth on a hot electric plate",
+        "Turning pot handles inward over the cooker"
+      ],
+      "text": "Which of the following is a correct safety practice in the kitchen?",
+      "topic": "Kitchen Management",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Moisture left on metal equipment causes rust, which damages the metal and can contaminate food, while damp storage also encourages germs to grow. Cleaning removes food residues and drying removes the moisture that rust and germs need.",
+      "id": "waec-foods-nutrition-047",
+      "options": [
+        "change their colour",
+        "make them blunt",
+        "increase their size",
+        "make them heavier",
+        "prevent rusting and the growth of germs"
+      ],
+      "text": "Kitchen knives and other metal equipment should be cleaned and stored dry mainly to",
+      "topic": "Kitchen Management",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Water-soluble vitamins, especially vitamin C and the B vitamins, dissolve into cooking water and are lost when vegetables are boiled in plenty of water. Steaming cooks food in steam with little direct contact with water, so far less of these vitamins is lost.",
+      "id": "waec-foods-nutrition-048",
+      "options": [
+        "adds fat to the vegetables",
+        "takes much longer to cook",
+        "destroys all the vitamins",
+        "requires no heat",
+        "retains more water-soluble vitamins"
+      ],
+      "text": "Steaming vegetables is better than boiling them in a large amount of water because steaming",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In deep frying, food is completely immersed in hot oil, so it absorbs a large amount of fat, raising its energy content considerably. Boiling, steaming and poaching use water, and grilling allows fat to drip away from the food, so they add little or no fat.",
+      "id": "waec-foods-nutrition-049",
+      "options": [
+        "Boiling",
+        "Steaming",
+        "Grilling",
+        "Deep frying",
+        "Poaching"
+      ],
+      "text": "Which cooking method adds the most fat to food?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Blanching is a brief dip in boiling water followed by rapid cooling. The short heating destroys the enzymes that would otherwise continue to act during frozen storage and spoil the colour, flavour, texture and nutrients of the vegetables, even though freezing itself slows those enzymes.",
+      "id": "waec-foods-nutrition-050",
+      "options": [
+        "add salt to them",
+        "make them sweeter",
+        "remove all their water",
+        "cook them completely",
+        "destroy enzymes that cause loss of colour, flavour and nutrients during storage"
+      ],
+      "text": "Blanching vegetables before freezing them is done mainly to",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    }
+  ],
+  "subject": "Foods & Nutrition",
+  "version": 1
+}

@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 0,
+      "explanation": "Boiling cooks food by immersing it completely in a liquid, usually water or stock, that is kept at boiling point, which is 100°C at sea level. The liquid transfers heat evenly to the food.",
+      "id": "waec-catering-craft-001",
+      "options": [
+        "Boiling",
+        "Steaming",
+        "Roasting",
+        "Grilling",
+        "Baking"
+      ],
+      "text": "Which cooking method involves cooking food in boiling water or stock at 100°C?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In steaming, food cooks in the steam above boiling water and is not immersed in water, so fewer water-soluble vitamins such as vitamin C and the B vitamins leach out. Steaming also helps vegetables keep their colour, flavour and texture.",
+      "id": "waec-catering-craft-002",
+      "options": [
+        "It cooks vegetables much more slowly",
+        "It preserves more water-soluble vitamins because the food does not sit in water",
+        "It uses more water than boiling",
+        "It makes vegetables lose their colour",
+        "It requires no heat at all"
+      ],
+      "text": "Why is steaming generally preferred to boiling for cooking green vegetables?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Deep frying means lowering food completely into hot oil or fat, usually at about 175 to 190°C. The hot oil cooks the food quickly and gives it a crisp, golden-brown surface.",
+      "id": "waec-catering-craft-003",
+      "options": [
+        "Cooking food in a small amount of fat in a shallow pan",
+        "Cooking food slowly in a covered pot with a little liquid",
+        "Cooking food completely immersed in hot oil or fat",
+        "Cooking food in the steam above boiling water",
+        "Cooking food in a hot oven with dry heat"
+      ],
+      "text": "What is deep frying?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Roasting uses dry heat in an oven and is suited to large joints of meat. The dry heat browns the surface and develops flavour, while basting with the meat juices during cooking helps to keep the joint moist.",
+      "id": "waec-catering-craft-004",
+      "options": [
+        "Poaching",
+        "Steaming",
+        "Boiling",
+        "Roasting",
+        "Blanching"
+      ],
+      "text": "A caterer wants to cook a large joint of beef so that it develops a brown, flavourful crust while remaining moist inside. Which method is most suitable?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Grilling cooks food by radiant heat from a grill or barbecue, from above or below. It is quick and is best for small, tender cuts, because tougher cuts would become dry and tough before they cooked through.",
+      "id": "waec-catering-craft-005",
+      "options": [
+        "Stewing",
+        "Boiling",
+        "Braising",
+        "Baking",
+        "Grilling"
+      ],
+      "text": "Which cooking method uses radiant heat and is best suited to small, tender cuts of meat such as steaks and chops?",
+      "topic": "Food Preparation Methods",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "A bain-marie is a container of hot water into which smaller containers of food are placed. It keeps food and sauces hot at a gentle, even temperature and prevents delicate sauces from overheating, curdling or burning.",
+      "id": "waec-catering-craft-006",
+      "options": [
+        "Keeping cooked food and sauces hot gently without direct heat",
+        "Grilling meat under intense heat",
+        "Kneading large quantities of dough",
+        "Deep frying food in hot oil",
+        "Freezing food quickly"
+      ],
+      "text": "What is a bain-marie mainly used for in a kitchen?",
+      "topic": "Kitchen Equipment",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A convection oven has a fan that circulates hot air around the food. The moving air removes cool air from around the food, so cooking is faster and more even than in an ordinary oven, where hot air rises and can leave cool spots.",
+      "id": "waec-catering-craft-007",
+      "options": [
+        "It cooks only with steam",
+        "It has a fan that circulates hot air for even cooking",
+        "It has no thermostat",
+        "It cooks food by freezing it first",
+        "It uses cold air to cook food"
+      ],
+      "text": "How does a convection oven differ from an ordinary oven?",
+      "topic": "Kitchen Equipment",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The outside of a large roast can look cooked while the centre is still undercooked. A food probe thermometer inserted into the thickest part measures the internal temperature, confirming that the meat is cooked right through and safe to serve.",
+      "id": "waec-catering-craft-008",
+      "options": [
+        "To measure the weight of the roast",
+        "To time how long the roast has been in the oven",
+        "To check that the centre of the meat has reached a safe cooking temperature",
+        "To measure the amount of fat in the meat",
+        "To test the colour of the gravy"
+      ],
+      "text": "Why should a caterer use a food probe thermometer when cooking a large roast?",
+      "topic": "Kitchen Equipment",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The dough hook is a strong, hook-shaped attachment designed to stretch and fold heavy dough. It develops the gluten in bread dough, whereas the whisk is for beating air into eggs and cream and the flat beater is for mixing batters and soft mixtures.",
+      "id": "waec-catering-craft-009",
+      "options": [
+        "Wire whisk",
+        "Flat beater",
+        "Blender blade",
+        "Dough hook",
+        "Grater disc"
+      ],
+      "text": "Which attachment of a planetary food mixer is used for kneading bread dough?",
+      "topic": "Kitchen Equipment",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A sieve is a mesh strainer used to drain liquids from cooked food, to strain stocks and sauces, and to sift flour and other dry ingredients to remove lumps and give a smooth, even texture.",
+      "id": "waec-catering-craft-010",
+      "options": [
+        "Frying food in hot oil",
+        "Keeping food hot for service",
+        "Chopping vegetables finely",
+        "Measuring the temperature of an oven",
+        "Separating solids from liquids and removing lumps from dry ingredients"
+      ],
+      "text": "What is a sieve mainly used for in food preparation?",
+      "topic": "Kitchen Equipment",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Cross-contamination happens when harmful bacteria from raw food are transferred to ready-to-eat food, in this case by dripping juices. Raw meat should always be stored below ready-to-eat food, in a covered container, so that juices cannot drip onto it.",
+      "id": "waec-catering-craft-011",
+      "options": [
+        "Cross-contamination",
+        "Physical contamination",
+        "Chemical contamination",
+        "Food poisoning by a virus only",
+        "Overcooking"
+      ],
+      "text": "Raw chicken is stored on a shelf above a bowl of ready-to-eat salad in a refrigerator, and juices drip into the salad. What food safety hazard has occurred?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A food handler with diarrhoea or vomiting can spread harmful bacteria and viruses to food. Such a person must not handle food and should stay away from the kitchen until the symptoms have stopped, normally for at least 48 hours after the last episode, before returning to food handling.",
+      "id": "waec-catering-craft-012",
+      "options": [
+        "Continue working but wear gloves",
+        "Stay away from food handling until the symptoms have stopped and the required exclusion period has passed",
+        "Continue working only with cold food",
+        "Work only in the dining room",
+        "Take medicine and return to the kitchen immediately"
+      ],
+      "text": "A food handler has diarrhoea and vomiting. What is the correct action?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Hands should be washed with soap and warm running water, rubbing all surfaces including between the fingers, and then dried thoroughly with a clean towel or disposable paper towel. Soap and friction remove germs, and drying is important because germs spread more easily from wet hands.",
+      "id": "waec-catering-craft-013",
+      "options": [
+        "Rinse hands quickly in cold water only",
+        "Wipe hands on an apron",
+        "Wash with soap and warm running water, then dry with a clean towel or paper towel",
+        "Dip hands in a bowl of cold water",
+        "Wash hands only after handling food"
+      ],
+      "text": "Which is the correct way for a food handler to wash hands before preparing food?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Loose hair falling into food is a form of physical contamination and is unacceptable to customers. A clean hat or hair net keeps hair covered and contained, reducing the risk of hair reaching the food.",
+      "id": "waec-catering-craft-014",
+      "options": [
+        "To keep the head warm",
+        "To show their rank in the kitchen",
+        "To protect the hair from sunlight",
+        "To prevent hair falling into food and causing physical contamination",
+        "To make the uniform look complete"
+      ],
+      "text": "Why must food handlers wear a clean hat or hair net in the kitchen?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Water must never be poured on burning oil because it turns to steam, throws burning oil into the air and spreads the fire. Covering the pan with a lid or fire blanket cuts off the oxygen supply and smothers the flames, and switching off the heat stops further heating.",
+      "id": "waec-catering-craft-015",
+      "options": [
+        "Pour cold water onto the flames",
+        "Carry the burning pan outside",
+        "Blow hard on the flames",
+        "Add more oil to the pan",
+        "Cover the pan with a lid or fire blanket and switch off the heat"
+      ],
+      "text": "A pan of cooking oil catches fire on the stove. What is the safest immediate action?",
+      "topic": "Food Hygiene and Safety",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Menu planning aims to offer dishes that together provide a balanced diet, give variety in flavour, colour and texture, suit the customers and the occasion, and can be produced with the staff, equipment and money available.",
+      "id": "waec-catering-craft-016",
+      "options": [
+        "To provide a balanced, varied and attractive choice of dishes within the available budget",
+        "To use only one type of food each day",
+        "To serve the same dish to every customer",
+        "To avoid using seasonal foods",
+        "To make the menu as long as possible"
+      ],
+      "text": "What is the main purpose of menu planning in a catering establishment?",
+      "topic": "Menu Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In à la carte service, each dish on the menu is listed and priced separately. The customer chooses individual dishes and pays for each one chosen, rather than paying a single fixed price for a set meal.",
+      "id": "waec-catering-craft-017",
+      "options": [
+        "As a fixed set of courses at one price",
+        "As separate dishes, each priced individually, from which the customer chooses",
+        "As a buffet with no prices shown",
+        "As one dish of the day only",
+        "As a menu that repeats every week without change"
+      ],
+      "text": "In an à la carte menu, how are dishes offered to the customer?",
+      "topic": "Menu Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "A table d'hôte menu offers a complete meal of a set number of courses, usually with a small choice within each course, at one fixed price for the whole meal. It is common in hotels and restaurants for lunch and dinner.",
+      "id": "waec-catering-craft-018",
+      "options": [
+        "A menu in which each dish is priced separately",
+        "A menu written only in French",
+        "A set menu of a limited number of courses offered at a fixed price",
+        "A menu for takeaway food only",
+        "A menu with no main course"
+      ],
+      "text": "What is a table d'hôte menu?",
+      "topic": "Menu Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "People with diabetes need to control their blood sugar, so a suitable menu limits added sugar and sugary drinks and gives controlled portions of starchy foods, while still providing protein, vegetables and other nutrients in a balanced meal.",
+      "id": "waec-catering-craft-019",
+      "options": [
+        "Including many sugary desserts",
+        "Serving only fried foods",
+        "Removing all protein from the menu",
+        "Avoiding foods high in added sugar and providing balanced, controlled portions of starchy foods",
+        "Serving large portions of sweet drinks"
+      ],
+      "text": "When planning a menu for a group of diabetic customers, which consideration is most important?",
+      "topic": "Menu Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A cyclic menu is a set of daily menus arranged to repeat in rotation over a fixed period, for example a week or a month. It is widely used in schools, hospitals and other institutions because it gives variety while making ordering, costing and staffing easier to plan.",
+      "id": "waec-catering-craft-020",
+      "options": [
+        "A menu that is used once and never repeated",
+        "A menu with only one course",
+        "A menu written in a circle on the table",
+        "A menu that changes every hour",
+        "A series of menus that repeat in a fixed cycle over a set period, such as one week or one month"
+      ],
+      "text": "What is a cyclic menu?",
+      "topic": "Menu Planning",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "A cover is the complete place setting for one diner at a table. It includes the cutlery, plates, glasses, napkin and any other items that person needs for the meal.",
+      "id": "waec-catering-craft-021",
+      "options": [
+        "The place setting laid for one person, including cutlery, crockery and glassware",
+        "A tablecloth",
+        "A lid placed over a serving dish",
+        "A napkin folded on a chair",
+        "A menu card on the table"
+      ],
+      "text": "In table laying, what is meant by a cover?",
+      "topic": "Table Service and Laying",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In formal service, plated food is presented and served from the guest's left hand side, while drinks are served from the right. Serving consistently from the left helps the waiter avoid reaching across the guest.",
+      "id": "waec-catering-craft-022",
+      "options": [
+        "From the guest's right",
+        "From the guest's left",
+        "From behind the guest",
+        "From the front of the table only",
+        "From whichever side is nearest the kitchen"
+      ],
+      "text": "In formal table service, from which side of the guest is food normally served?",
+      "topic": "Table Service and Laying",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Cutlery is laid in the order in which the courses will be served, with the cutlery for the first course on the outside and the cutlery for later courses closer to the plate. The diner therefore uses the outermost pieces first and works inwards.",
+      "id": "waec-catering-craft-023",
+      "options": [
+        "The cutlery nearest the plate is used first",
+        "All cutlery is used at the same time",
+        "The outermost cutlery is used first, working inwards towards the plate",
+        "The largest pieces are used first",
+        "The cutlery on the left is used first regardless of position"
+      ],
+      "text": "When cutlery is laid for a meal with several courses, in which order should it be used?",
+      "topic": "Table Service and Laying",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The side plate, used for bread and rolls, is placed on the left side of the cover, to the left of the forks. The dinner knife and other cutlery for the right hand are placed on the right side of the plate.",
+      "id": "waec-catering-craft-024",
+      "options": [
+        "To the right of the dinner knife",
+        "Directly above the dinner plate",
+        "Behind the water glass",
+        "To the left of the forks",
+        "Under the dinner plate"
+      ],
+      "text": "Where is the side plate normally placed in a cover?",
+      "topic": "Table Service and Laying",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In silver service, the waiter carries the food in serving dishes to the table and serves portions onto each guest's plate using a service spoon and fork. It is a formal style of service used in hotels, restaurants and banquets.",
+      "id": "waec-catering-craft-025",
+      "options": [
+        "Serving food on silver plates only",
+        "Serving food in a silver-coloured takeaway box",
+        "Clearing tables with a silver tray",
+        "Serving drinks from a silver jug only",
+        "Serving food from a serving dish onto the guest's plate at the table, using a service spoon and fork"
+      ],
+      "text": "What is silver service?",
+      "topic": "Table Service and Laying",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Protein is needed for growth and for the building and repair of body tissues such as muscles, skin and blood. Good sources include meat, fish, eggs, milk, beans and lentils.",
+      "id": "waec-catering-craft-026",
+      "options": [
+        "To build and repair body tissues and support growth",
+        "To provide the main source of energy",
+        "To prevent constipation",
+        "To help the blood clot only",
+        "To provide fibre for digestion"
+      ],
+      "text": "What is the main function of protein in the diet?",
+      "topic": "Nutrition in Catering",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Vitamin C is found in fresh fruits and vegetables, especially citrus fruits such as oranges, lemons and grapefruit, as well as peppers, tomatoes and green leafy vegetables. It helps to keep gums and blood vessels healthy and aids the absorption of iron.",
+      "id": "waec-catering-craft-027",
+      "options": [
+        "White bread",
+        "Oranges and other citrus fruits",
+        "Butter",
+        "White rice",
+        "Sugar"
+      ],
+      "text": "A lack of vitamin C in the diet can cause scurvy. Which food is a rich source of vitamin C?",
+      "topic": "Nutrition in Catering",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Iron is needed to make haemoglobin, the substance in red blood cells that carries oxygen around the body. A shortage causes anaemia, with tiredness and paleness. Red meat, liver, eggs and dark green leafy vegetables are good sources of iron.",
+      "id": "waec-catering-craft-028",
+      "options": [
+        "White sugar",
+        "Cooking oil",
+        "Red meat and liver",
+        "White bread",
+        "Soft drinks"
+      ],
+      "text": "Iron deficiency in the diet can lead to anaemia. Which food is a good source of iron for a caterer to include on a menu?",
+      "topic": "Nutrition in Catering",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Calcium is needed for the formation and maintenance of strong bones and teeth, and it also helps muscles and nerves work properly. Milk, cheese, yoghurt and other milk products are the richest dietary sources of calcium.",
+      "id": "waec-catering-craft-029",
+      "options": [
+        "It prevents scurvy; citrus fruits are a rich source",
+        "It provides energy; sugar is a rich source",
+        "It prevents constipation; white rice is a rich source",
+        "It builds strong bones and teeth; milk and milk products are rich sources",
+        "It helps blood clotting only; cooking oil is a rich source"
+      ],
+      "text": "Why is calcium important in the diet, and which food is a rich source of it?",
+      "topic": "Nutrition in Catering",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Dietary fibre, also called roughage, adds bulk to food in the gut, helps food move through the digestive system and prevents constipation. It is found in plant foods such as whole grains, fruits, vegetables, beans and lentils.",
+      "id": "waec-catering-craft-030",
+      "options": [
+        "To build muscles; meat provides it",
+        "To provide vitamin D; fish oil provides it",
+        "To supply energy quickly; sugar provides it",
+        "To build bones; milk provides it",
+        "To prevent constipation and aid digestion; whole grains, fruits, vegetables and beans provide it"
+      ],
+      "text": "What is the main function of dietary fibre, and which foods provide it?",
+      "topic": "Nutrition in Catering",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Food cost percentage is calculated by dividing the cost of the food by the selling price and multiplying by 100. Here, 800 divided by 2000 is 0.4, and 0.4 multiplied by 100 gives 40 percent.",
+      "id": "waec-catering-craft-031",
+      "options": [
+        "40%",
+        "25%",
+        "30%",
+        "50%",
+        "60%"
+      ],
+      "text": "A dish costs ₦800 to prepare and is sold for ₦2,000. What is its food cost percentage?",
+      "topic": "Food Costing and Portion Control",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Standard portion control means serving the same measured amount every time. It keeps food costs predictable, prevents waste from over-portioning, keeps customers satisfied because they receive the same amount on each visit, and helps the caterer price dishes correctly.",
+      "id": "waec-catering-craft-032",
+      "options": [
+        "It makes every portion different in size",
+        "It ensures consistent portion sizes, controls food costs and gives customers fair value",
+        "It increases food waste",
+        "It removes the need for recipes",
+        "It allows the cook to guess quantities"
+      ],
+      "text": "Why is standard portion control important in a catering establishment?",
+      "topic": "Food Costing and Portion Control",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Gross profit is the selling price minus the cost of the food used. Here, 2500 minus 1000 equals 1500, so the gross profit on the meal is ₦1,500 before other expenses such as labour and overheads are taken away.",
+      "id": "waec-catering-craft-033",
+      "options": [
+        "₦500",
+        "₦1,000",
+        "₦1,500",
+        "₦2,000",
+        "₦3,500"
+      ],
+      "text": "A meal is sold for ₦2,500 and the food used to make it costs ₦1,000. What is the gross profit on the meal?",
+      "topic": "Food Costing and Portion Control",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "A standard recipe gives the exact ingredients, quantities, method of preparation, number of portions and cost for a dish. Using it means the dish tastes the same every time, portions stay consistent, and food costs can be calculated accurately.",
+      "id": "waec-catering-craft-034",
+      "options": [
+        "A recipe that changes every time it is used",
+        "A recipe with no measurements",
+        "A recipe used only for desserts",
+        "A recipe that lists exact ingredients, quantities, method, portion size and cost for a dish, so it can be produced consistently",
+        "A recipe that is kept secret from the kitchen staff"
+      ],
+      "text": "What is a standard recipe?",
+      "topic": "Food Costing and Portion Control",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A kitchen scale measures food by weight, which is far more accurate than judging by eye or by using a spoon of uncertain size. Weighing portions ensures that every customer receives the same amount and that food costs stay under control.",
+      "id": "waec-catering-craft-035",
+      "options": [
+        "A serving spoon of any size",
+        "A large cooking pot",
+        "A chopping board",
+        "A mixing bowl",
+        "A kitchen scale"
+      ],
+      "text": "A caterer wants to serve exactly the same amount of rice in every portion. Which tool is most suitable for accurate portion control?",
+      "topic": "Food Costing and Portion Control",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "FIFO stands for first in, first out. Stock that arrived first is placed at the front and used before newer deliveries, so that older food is used while it is still fresh and the risk of food passing its use-by date is reduced.",
+      "id": "waec-catering-craft-036",
+      "options": [
+        "First in, first out: older stock is used before newer stock",
+        "First in, last out: newer stock is used first",
+        "Food is stored in any order",
+        "Only frozen food is rotated",
+        "Stock is never checked"
+      ],
+      "text": "What does the stock rotation principle known as FIFO mean in a food store?",
+      "topic": "Food Storage and Preservation",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A refrigerator should be kept between 0°C and 5°C. At this low temperature, the growth of harmful bacteria in perishable foods such as meat, milk and cooked dishes is slowed down, keeping the food safe for longer.",
+      "id": "waec-catering-craft-037",
+      "options": [
+        "Between 10°C and 15°C",
+        "Between 0°C and 5°C",
+        "Between 20°C and 25°C",
+        "At 30°C",
+        "At freezing point only, below -30°C"
+      ],
+      "text": "At what temperature should perishable foods such as fresh meat and milk normally be stored in a refrigerator?",
+      "topic": "Food Storage and Preservation",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Freezing lowers the temperature of food to about -18°C. At that temperature, bacteria cannot grow and enzymes work very slowly, so the food keeps for months. Freezing does not kill all bacteria, so thawed food must still be handled safely and cooked properly.",
+      "id": "waec-catering-craft-038",
+      "options": [
+        "It kills all bacteria in the food",
+        "It removes all water from the food",
+        "It lowers the temperature to about -18°C, stopping the growth of bacteria and slowing chemical changes",
+        "It adds salt to the food",
+        "It cooks the food"
+      ],
+      "text": "How does freezing preserve food?",
+      "topic": "Food Storage and Preservation",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Bacteria, yeasts and moulds need moisture to grow. Drying removes most of the water from food, so micro-organisms cannot multiply and the food can be stored for a long time without refrigeration, provided it is kept dry.",
+      "id": "waec-catering-craft-039",
+      "options": [
+        "By adding water to the food",
+        "By cooking the food at high heat",
+        "By freezing the food",
+        "By removing moisture, so bacteria and moulds cannot grow",
+        "By adding sugar only"
+      ],
+      "text": "How does drying preserve foods such as grains, dried fish and dried pepper?",
+      "topic": "Food Storage and Preservation",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Dry foods stored on the floor can absorb damp, be reached by pests and rodents, and become contaminated by dirt and cleaning water. Storing them on shelves or pallets, off the floor in a cool, dry, ventilated place, protects them and allows the floor to be cleaned.",
+      "id": "waec-catering-craft-040",
+      "options": [
+        "To make them easier to spill",
+        "To keep them warm",
+        "To hide them from staff",
+        "To increase their moisture content",
+        "To protect them from damp, pests and contamination and to allow cleaning underneath"
+      ],
+      "text": "Why should dry foods such as flour and rice be stored off the floor in a cool, dry, ventilated store?",
+      "topic": "Food Storage and Preservation",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Cleaning is the removal of visible dirt, grease and food residues, usually with detergent and water. Sanitising follows cleaning and reduces the number of harmful micro-organisms on a surface to a safe level, using heat or a chemical sanitiser. A dirty surface cannot be sanitised properly.",
+      "id": "waec-catering-craft-041",
+      "options": [
+        "Cleaning removes visible dirt and grease, while sanitising reduces harmful germs to a safe level",
+        "They are exactly the same process",
+        "Cleaning kills germs and sanitising removes dirt",
+        "Cleaning is done only on floors and sanitising only on plates",
+        "Neither process uses water"
+      ],
+      "text": "What is the difference between cleaning and sanitising in a kitchen?",
+      "topic": "Cleaning and Sanitation",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A detergent is a cleaning agent that loosens and removes grease, dirt and food residues from surfaces when used with water. A disinfectant or sanitiser is used afterwards to kill germs, but it cannot clean a greasy surface on its own.",
+      "id": "waec-catering-craft-042",
+      "options": [
+        "A disinfectant only",
+        "A detergent",
+        "Plain cold water only",
+        "A pesticide",
+        "Cooking oil"
+      ],
+      "text": "Which substance is used to remove grease and dirt from kitchen surfaces and equipment?",
+      "topic": "Cleaning and Sanitation",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Dishes should be rinsed in clean hot water to remove soap and loosened dirt, then sanitised where required. They should be allowed to drain and air-dry, or dried with a clean cloth, because drying with a dirty cloth would transfer germs back onto clean dishes.",
+      "id": "waec-catering-craft-043",
+      "options": [
+        "Dry them with a dirty cloth",
+        "Leave them wet in a pile",
+        "Rinse them in clean hot water, sanitise if required, and allow them to air-dry or dry with a clean cloth",
+        "Put them away while still soapy",
+        "Wipe them with an apron"
+      ],
+      "text": "After washing dishes in hot soapy water, what is the correct next step before they are put away?",
+      "topic": "Cleaning and Sanitation",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Pests are attracted by food, water and shelter. Keeping food covered, disposing of waste promptly in lidded bins, cleaning up spills and sealing cracks and holes removes their food sources and entry points, making the premises far less attractive to them.",
+      "id": "waec-catering-craft-044",
+      "options": [
+        "Leaving food uncovered overnight",
+        "Storing food on the floor",
+        "Leaving bins without lids",
+        "Keeping food covered, removing waste regularly and sealing cracks and holes",
+        "Spilling food and leaving it on the floor"
+      ],
+      "text": "Which practice helps to prevent pests such as cockroaches and rats in a catering establishment?",
+      "topic": "Cleaning and Sanitation",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Waste left in the kitchen rots, gives off bad smells, attracts flies, cockroaches and rats, and provides a breeding ground for germs. Regular removal and covered bins keep the kitchen hygienic and reduce the risk of contamination.",
+      "id": "waec-catering-craft-045",
+      "options": [
+        "To attract pests",
+        "To make the kitchen look untidy",
+        "To save time on cleaning",
+        "To provide food for pests",
+        "To prevent bad smells, pest infestation and the spread of germs"
+      ],
+      "text": "Why should kitchen waste be removed regularly and kept in covered bins?",
+      "topic": "Cleaning and Sanitation",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Commercial catering is food and drink service provided with the aim of making a profit. Restaurants, cafes, hotels and fast-food outlets are examples, because customers pay for the food and service they receive.",
+      "id": "waec-catering-craft-046",
+      "options": [
+        "Catering run to make a profit, such as in restaurants and hotels",
+        "Catering provided free of charge in schools",
+        "Catering provided only in hospitals",
+        "Catering for staff in a factory canteen run at no profit",
+        "Catering that serves only one meal a day"
+      ],
+      "text": "What is commercial catering?",
+      "topic": "Types of Catering Establishments",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Institutional catering, also called welfare catering, provides food for people in institutions such as schools, hospitals, prisons and homes for the elderly. Its main aim is to feed large numbers of people adequately, rather than to make a profit.",
+      "id": "waec-catering-craft-047",
+      "options": [
+        "Commercial catering",
+        "Institutional catering",
+        "Transport catering",
+        "Outdoor catering",
+        "Fast-food catering"
+      ],
+      "text": "School and hospital catering are examples of which type of catering?",
+      "topic": "Types of Catering Establishments",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Fast-food establishments offer a small, standardised menu of items that can be prepared and served quickly, such as burgers, fried chicken, chips and soft drinks. Customers usually order at a counter and eat in or take the food away.",
+      "id": "waec-catering-craft-048",
+      "options": [
+        "Food is prepared slowly to order with full table service",
+        "A fixed multi-course menu at a high price",
+        "A limited menu of quickly prepared foods, served fast, often for takeaway",
+        "Food served only at weddings",
+        "No menu is offered at all"
+      ],
+      "text": "Which feature best describes a fast-food catering establishment?",
+      "topic": "Types of Catering Establishments",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Transport catering provides food and drink to people travelling by air, rail, road or sea. Airline meals are prepared in flight kitchens, packed to strict hygiene and safety standards, and served to passengers during the journey.",
+      "id": "waec-catering-craft-049",
+      "options": [
+        "Institutional catering",
+        "Outdoor catering",
+        "Contract catering",
+        "Transport catering",
+        "Residential catering"
+      ],
+      "text": "Meals served to passengers on an aeroplane are an example of which type of catering?",
+      "topic": "Types of Catering Establishments",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In contract catering, an organisation hires a specialist catering company under a contract to run its food service, for example a staff restaurant, a school dining hall or a hospital kitchen. The contractor provides the staff, food and management for an agreed fee.",
+      "id": "waec-catering-craft-050",
+      "options": [
+        "A caterer cooking only for family members",
+        "A caterer who works without any agreement",
+        "Catering provided only at weddings",
+        "Catering in which customers cook their own food",
+        "A catering company employed under an agreement to provide food service for an organisation, such as a staff canteen"
+      ],
+      "text": "What is contract catering?",
+      "topic": "Types of Catering Establishments",
+      "year": "2025"
+    }
+  ],
+  "subject": "Catering Craft",
+  "version": 1
+}

@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 4,
+      "explanation": "Genesis 1:3-5 records that God said, Let there be light, and there was light, on the first day, before the sun and the moon were made on the fourth day.",
+      "id": "waec-crs-001",
+      "options": [
+        "The fourth day",
+        "The second day",
+        "The sixth day",
+        "The third day",
+        "The first day"
+      ],
+      "text": "According to Genesis 1, on which day did God create light?",
+      "topic": "Creation and the Fall",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Genesis 2:7 says that God formed man from the dust of the ground and breathed into his nostrils the breath of life, and man became a living being.",
+      "id": "waec-crs-002",
+      "options": [
+        "The fire of the altar",
+        "The water of the river",
+        "The rib of Adam",
+        "The dust of the ground",
+        "The breath of the wind alone"
+      ],
+      "text": "According to Genesis 2:7, from what did God form man?",
+      "topic": "Creation and the Fall",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In Genesis 3:4-5 the serpent told Eve that she would not die but that her eyes would be opened and she would be like God, knowing good and evil.",
+      "id": "waec-crs-003",
+      "options": [
+        "She would live forever in Eden",
+        "She would be able to leave the garden freely",
+        "She would become like God, knowing good and evil",
+        "She would never feel pain in childbirth",
+        "She would rule over Adam"
+      ],
+      "text": "In Genesis 3, what did the serpent promise Eve would happen if she ate the forbidden fruit?",
+      "topic": "Creation and the Fall",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Genesis 11:31 and 12:1 show that Abraham was in Ur of the Chaldeans when God told him to leave his country and his father's household for the land God would show him.",
+      "id": "waec-crs-004",
+      "options": [
+        "Canaan",
+        "Egypt",
+        "Haran only, after he had already left Ur",
+        "Ur of the Chaldeans",
+        "Bethel"
+      ],
+      "text": "Where was Abraham living when God called him to leave his country for the land God would show him?",
+      "topic": "The Patriarchs",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Genesis 17:10-11 makes circumcision the sign of the covenant between God and Abraham and his descendants, to be carried out on every male child.",
+      "id": "waec-crs-005",
+      "options": [
+        "The offering of a ram",
+        "The Passover lamb",
+        "The Sabbath",
+        "The rainbow",
+        "Circumcision"
+      ],
+      "text": "What was the sign of the covenant God made with Abraham in Genesis 17?",
+      "topic": "The Patriarchs",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Genesis 32:24-28 records that Jacob wrestled with God at Peniel and was then named Israel, because he had struggled with God and with men and had overcome.",
+      "id": "waec-crs-006",
+      "options": [
+        "Wrestling with God at Peniel until daybreak",
+        "Meeting Rachel at the well",
+        "Dreaming of a ladder reaching to heaven at Bethel",
+        "Burying his father Isaac at Hebron",
+        "Reconciling with his brother Esau"
+      ],
+      "text": "Jacob received the name Israel after which experience?",
+      "topic": "The Patriarchs",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In Genesis 41:29-30 Joseph explained that the seven fat cows stood for seven years of great plenty in Egypt and the seven thin cows for seven years of famine that would follow.",
+      "id": "waec-crs-007",
+      "options": [
+        "Seven years of plenty followed by seven years of famine",
+        "Seven sons would be born to Pharaoh",
+        "Seven years of war followed by seven years of peace",
+        "Seven kings would rule Egypt in turn",
+        "Seven years of drought followed by seven years of rain"
+      ],
+      "text": "How did Joseph interpret Pharaoh's dream of seven fat cows and seven thin cows?",
+      "topic": "The Patriarchs",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Genesis 37:4 and 37:11 show that Joseph's brothers hated him because Jacob loved him more than them and because of his dreams, and their jealousy led them to sell him into slavery.",
+      "id": "waec-crs-008",
+      "options": [
+        "Pharaoh had ordered his arrest",
+        "They were jealous of their father's favour towards him and of his dreams",
+        "He had stolen their food in the field",
+        "He had refused to work as a shepherd",
+        "He had lost the family's flock"
+      ],
+      "text": "Why did Joseph's brothers sell him to traders going to Egypt?",
+      "topic": "The Patriarchs",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In Exodus 3:14 God answered Moses, I AM WHO I AM, and told him to say to the Israelites that I AM had sent him to them.",
+      "id": "waec-crs-009",
+      "options": [
+        "The Ancient of Days",
+        "The Lord of Hosts alone",
+        "I AM WHO I AM",
+        "The God of Bethel",
+        "El Shaddai"
+      ],
+      "text": "At the burning bush, what name did God give to Moses when Moses asked for God's name?",
+      "topic": "Exodus and the Law",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Exodus 12:29-31 records that after the death of the firstborn in every Egyptian household, Pharaoh summoned Moses and Aaron by night and told the Israelites to leave Egypt.",
+      "id": "waec-crs-010",
+      "options": [
+        "The turning of the Nile into blood",
+        "The plague of darkness",
+        "The plague of frogs",
+        "The death of the firstborn",
+        "The plague of hail"
+      ],
+      "text": "Which plague finally made Pharaoh let the Israelites leave Egypt?",
+      "topic": "Exodus and the Law",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Exodus 12:7 and 12:13 instruct the Israelites to put the blood of the Passover lamb on the doorposts, and God promised that when the blood was seen the plague would pass over those houses.",
+      "id": "waec-crs-011",
+      "options": [
+        "The names of the family written on the wall",
+        "Olive branches hung over the door",
+        "A white cloth tied to the roof",
+        "The blood of the Passover lamb on the doorposts",
+        "A lamp burning in the window"
+      ],
+      "text": "At the first Passover, what marked the houses that the destroying angel would pass over?",
+      "topic": "Exodus and the Law",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Exodus 19 and 20 record that God gave the Ten Commandments to Moses on Mount Sinai, and Exodus 31:18 says the tablets of stone were written by the finger of God.",
+      "id": "waec-crs-012",
+      "options": [
+        "Mount Hermon",
+        "Mount Nebo",
+        "Mount Carmel",
+        "Mount Sinai",
+        "Mount Gerizim"
+      ],
+      "text": "Where did Moses receive the Ten Commandments?",
+      "topic": "Exodus and the Law",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Exodus 16:15 and 16:31 record that God sent manna from heaven each morning for the Israelites to gather in the wilderness, and the people named it manna.",
+      "id": "waec-crs-013",
+      "options": [
+        "Fish from the Red Sea",
+        "Dates from the palm trees of Elim only",
+        "Manna",
+        "Bread baked in Egypt",
+        "Olives and figs from Canaan"
+      ],
+      "text": "What food did God provide for the Israelites in the wilderness when they complained of hunger?",
+      "topic": "Exodus and the Law",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In 1 Samuel 9 and 10 Samuel anointed Saul, son of Kish of the tribe of Benjamin, as king, and Saul became the first king to reign over Israel.",
+      "id": "waec-crs-014",
+      "options": [
+        "Saul",
+        "Rehoboam",
+        "David",
+        "Jeroboam",
+        "Solomon"
+      ],
+      "text": "Who was the first king of Israel?",
+      "topic": "Kingship in Israel",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In 1 Samuel 17:49-50 David put a stone in his sling, struck Goliath on the forehead, and the giant fell, so David defeated him without sword or spear.",
+      "id": "waec-crs-015",
+      "options": [
+        "A battle-axe",
+        "A bow and arrow",
+        "A sling and a stone",
+        "A spear and shield",
+        "A sword taken from Saul"
+      ],
+      "text": "With what weapon did David defeat Goliath?",
+      "topic": "Kingship in Israel",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In 1 Kings 3:9 Solomon asked God for a discerning heart to govern the people and to distinguish between right and wrong, and God was pleased with this request.",
+      "id": "waec-crs-016",
+      "options": [
+        "Long life and great riches",
+        "The throne of his father David forever for his sons only",
+        "A large army and strong walls",
+        "A discerning heart to govern God's people",
+        "Victory over all his enemies"
+      ],
+      "text": "When God appeared to Solomon at Gibeon and offered him anything he wanted, what did Solomon ask for?",
+      "topic": "Kingship in Israel",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In 1 Kings 6 to 8 Solomon built the temple of the Lord in Jerusalem, a permanent house for the ark of the covenant, replacing the movable tabernacle.",
+      "id": "waec-crs-017",
+      "options": [
+        "The tabernacle in the wilderness",
+        "The walls of Jericho",
+        "The temple of the Lord",
+        "The tower of Babel",
+        "The palace of Pharaoh"
+      ],
+      "text": "Which great building project is Solomon best remembered for in Jerusalem?",
+      "topic": "Kingship in Israel",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In 1 Kings 18:38 fire fell from heaven and burned up the sacrifice, the wood, the stones and the water, and the people fell down and said that the Lord is God.",
+      "id": "waec-crs-018",
+      "options": [
+        "A voice spoke from the cloud alone",
+        "The prophets of Baal confessed and left",
+        "Fire fell from heaven and consumed the sacrifice",
+        "An earthquake shook the mountain",
+        "Rain fell at once on the whole land"
+      ],
+      "text": "On Mount Carmel, how did God answer Elijah's prayer and prove that the Lord is God?",
+      "topic": "The Prophets",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Daniel 6:10-16 records that Daniel kept praying to God three times a day even after the decree forbidding prayer to anyone but the king, and for this he was thrown into the lions' den.",
+      "id": "waec-crs-019",
+      "options": [
+        "He continued to pray to God three times a day despite the king's decree",
+        "He had refused to eat the king's food",
+        "He had stolen food from the royal storehouse",
+        "He had insulted the king's advisers in court",
+        "He had refused to interpret the king's dream"
+      ],
+      "text": "Why was Daniel thrown into the den of lions?",
+      "topic": "The Prophets",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Isaiah 7:14 says that the virgin will conceive and give birth to a son and will call him Immanuel, meaning God with us, a prophecy Christians understand as pointing to Jesus.",
+      "id": "waec-crs-020",
+      "options": [
+        "The virgin would conceive and bear a son called Immanuel",
+        "A star would appear over Bethlehem",
+        "The temple would be rebuilt in three days",
+        "The Assyrian army would be destroyed by hail",
+        "A new king would be born in Egypt"
+      ],
+      "text": "According to Isaiah 7:14, what sign did God promise to give King Ahaz?",
+      "topic": "The Prophets",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Matthew 2:1 and Luke 2:4-7 record that Jesus was born in Bethlehem, the town of David, and was laid in a manger because there was no room for them in the inn.",
+      "id": "waec-crs-021",
+      "options": [
+        "Jericho",
+        "Nazareth",
+        "Jerusalem",
+        "Bethlehem",
+        "Capernaum"
+      ],
+      "text": "In which town was Jesus born?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Matthew 3:16-17 records that as Jesus came up out of the water the heavens opened, the Spirit of God descended like a dove, and a voice from heaven said that Jesus is the beloved Son.",
+      "id": "waec-crs-022",
+      "options": [
+        "The river parted and the people crossed on dry ground",
+        "Jesus was anointed king by the priests in Jerusalem",
+        "The heavens opened, the Spirit descended like a dove, and a voice called Jesus the beloved Son",
+        "A star appeared and led the wise men to the river",
+        "John handed his ministry over to the Pharisees"
+      ],
+      "text": "What happened when John baptised Jesus in the River Jordan?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 4:2 and Luke 4:2 record that Jesus fasted for forty days and forty nights in the wilderness before the devil came to tempt him.",
+      "id": "waec-crs-023",
+      "options": [
+        "Twelve days",
+        "Forty days",
+        "One hundred days",
+        "Seven days",
+        "Three days"
+      ],
+      "text": "For how long was Jesus in the wilderness, fasting, before he was tempted by the devil?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 5:5 says, Blessed are the meek, for they shall inherit the earth, as part of the Sermon on the Mount.",
+      "id": "waec-crs-024",
+      "options": [
+        "Those who mourn",
+        "The meek",
+        "The pure in heart",
+        "Those who hunger for righteousness",
+        "The poor in spirit"
+      ],
+      "text": "According to the Beatitudes in Matthew 5:5, who shall inherit the earth?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In Matthew 22:37-38 Jesus said the first and greatest commandment is to love the Lord your God with all your heart, with all your soul and with all your mind.",
+      "id": "waec-crs-025",
+      "options": [
+        "Remember the Sabbath day",
+        "Do not steal",
+        "Honour your father and mother",
+        "Love the Lord your God with all your heart, soul and mind",
+        "Do not bear false witness"
+      ],
+      "text": "When Jesus was asked which is the greatest commandment, what did he name first?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 6:12 teaches the disciples to pray, Forgive us our debts, as we also have forgiven our debtors, linking God's forgiveness of them with their forgiveness of others.",
+      "id": "waec-crs-026",
+      "options": [
+        "To record them for the day of judgement",
+        "To forgive them as they forgive those who sin against them",
+        "To transfer them to their enemies",
+        "To forget them completely",
+        "To punish those who owe them"
+      ],
+      "text": "In the Lord's Prayer, what do the disciples ask God to do about their debts, or sins, in the same way they do for others?",
+      "topic": "Life and Teachings of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Luke 10:33-37 tells how the Samaritan bandaged the wounded man, took him to an inn and paid for his care, and Jesus said the neighbour was the one who showed mercy.",
+      "id": "waec-crs-027",
+      "options": [
+        "The innkeeper who took his money",
+        "The traveller's own kinsman who arrived later",
+        "The priest who passed by on the other side",
+        "The Samaritan who showed him mercy",
+        "The Levite who looked and passed by"
+      ],
+      "text": "In the parable of the Good Samaritan, who proved to be a neighbour to the wounded traveller?",
+      "topic": "Parables of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Luke 15:20-24 records that the father saw his son while he was still a long way off, ran to him, threw his arms around him, and ordered a feast because his son who was lost had been found.",
+      "id": "waec-crs-028",
+      "options": [
+        "He made him work as a hired servant for a year",
+        "He divided the remaining property between his two sons",
+        "He waited until the son had paid back the money",
+        "He sent servants to drive him away",
+        "He ran to him, embraced him and ordered a feast"
+      ],
+      "text": "In the parable of the Prodigal Son, what did the father do when he saw his returning son a long way off?",
+      "topic": "Parables of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 13:23 explains that the seed on good soil stands for those who hear the word and understand it, and they produce a crop, some a hundredfold, some sixty and some thirty.",
+      "id": "waec-crs-029",
+      "options": [
+        "Those who never hear the word at all",
+        "Those who hear the word and understand it and bear fruit",
+        "Those who receive the word with joy but fall away in trouble",
+        "Those who hear the word but are choked by worries and riches",
+        "Those who hear the word but the devil snatches it away"
+      ],
+      "text": "In the parable of the Sower, what does the seed sown on good soil represent?",
+      "topic": "Parables of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Matthew 25:26-30 calls the servant wicked and lazy for hiding his talent, takes the talent from him and gives it to the servant who had ten, and casts him into outer darkness.",
+      "id": "waec-crs-030",
+      "options": [
+        "He was given a second talent as a reward",
+        "He was made steward over the whole household",
+        "His talent was taken from him and given to the faithful servant, and he was cast out",
+        "He was allowed to keep the talent and rest",
+        "He was praised for keeping it safe"
+      ],
+      "text": "In the parable of the Talents, what happened to the servant who buried his one talent in the ground?",
+      "topic": "Parables of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "John 2:1-11 records that Jesus turned water into wine at a wedding in Cana in Galilee, and John calls this the first of the signs by which Jesus revealed his glory.",
+      "id": "waec-crs-031",
+      "options": [
+        "Cana in Galilee",
+        "Bethany",
+        "Nazareth",
+        "Capernaum",
+        "Jerusalem"
+      ],
+      "text": "Where did Jesus perform his first miracle, turning water into wine?",
+      "topic": "Miracles of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 14:17 and John 6:9 record that the disciples had five barley loaves and two small fish, and Jesus used them to feed about five thousand men besides women and children.",
+      "id": "waec-crs-032",
+      "options": [
+        "Seven loaves and three fish",
+        "Five loaves and two fish",
+        "One loaf and one fish",
+        "Two loaves and five fish",
+        "Twelve loaves and seven fish"
+      ],
+      "text": "In the feeding of the five thousand, how many loaves and fish did the disciples bring to Jesus?",
+      "topic": "Miracles of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Matthew 8:26-27 records that Jesus rebuked the winds and the waves, the storm became completely calm, and the disciples asked what kind of man this is, that even the winds and the sea obey him.",
+      "id": "waec-crs-033",
+      "options": [
+        "Why have you brought us to this lake?",
+        "What kind of man is this, that even the winds and the sea obey him?",
+        "Why did you sleep while we were in danger?",
+        "Shall we go back to the shore at once?",
+        "Who will row the boat to land?"
+      ],
+      "text": "When Jesus calmed the storm on the lake, what did the disciples ask in amazement?",
+      "topic": "Miracles of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "John 11:17 says that when Jesus arrived, Lazarus had already been in the tomb for four days, and Martha said that by then there would be a bad odour.",
+      "id": "waec-crs-034",
+      "options": [
+        "Two days",
+        "Seven days",
+        "Three days",
+        "One day",
+        "Four days"
+      ],
+      "text": "According to John 11, for how many days had Lazarus been in the tomb when Jesus arrived at Bethany?",
+      "topic": "Miracles of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In 1 Corinthians 15:4 Paul states that Christ was buried and raised on the third day according to the Scriptures, and the Gospels record the empty tomb on the first day of the week.",
+      "id": "waec-crs-035",
+      "options": [
+        "The second day",
+        "The same day he was crucified",
+        "The fortieth day",
+        "The seventh day",
+        "The third day"
+      ],
+      "text": "On which day, according to the Gospels and 1 Corinthians 15:4, was Jesus raised from the dead?",
+      "topic": "Death and Resurrection of Jesus",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Acts 2:41 records that those who accepted Peter's message were baptised, and about three thousand were added to their number that day.",
+      "id": "waec-crs-036",
+      "options": [
+        "About 120",
+        "About 3,000",
+        "About 500",
+        "About 5,000",
+        "About 1,000"
+      ],
+      "text": "On the day of Pentecost, about how many people were baptised after Peter preached?",
+      "topic": "The Early Church",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Acts 7:55-60 records that Stephen, full of the Holy Spirit, saw the glory of God and Jesus standing at the right hand of God, and was then stoned to death while praying for his killers.",
+      "id": "waec-crs-037",
+      "options": [
+        "Paul",
+        "Stephen",
+        "Philip",
+        "James, the brother of John",
+        "Barnabas"
+      ],
+      "text": "Who was the first Christian martyr, stoned to death after seeing heaven open?",
+      "topic": "The Early Church",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Acts 9:3-6 records that as Saul neared Damascus, a light from heaven flashed around him, he fell to the ground and heard the voice of Jesus asking why he persecuted him.",
+      "id": "waec-crs-038",
+      "options": [
+        "Jerusalem",
+        "Corinth",
+        "Antioch",
+        "Rome",
+        "Damascus"
+      ],
+      "text": "On the road to which city was Saul converted when a light from heaven flashed around him?",
+      "topic": "Paul's Missionary Journeys and Epistles",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Acts 13:2-4 records that the Holy Spirit set apart Barnabas and Saul for the work, and they sailed from Antioch to Cyprus, with John Mark as their helper.",
+      "id": "waec-crs-039",
+      "options": [
+        "Silas",
+        "Timothy",
+        "Barnabas",
+        "Peter",
+        "Luke"
+      ],
+      "text": "Who accompanied Paul on his first missionary journey, when they set sail from Antioch to Cyprus?",
+      "topic": "Paul's Missionary Journeys and Epistles",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Romans 3:28 states that a person is justified by faith apart from works of the law, and Romans 5:1 adds that since we have been justified through faith, we have peace with God.",
+      "id": "waec-crs-040",
+      "options": [
+        "By faith, apart from works of the law",
+        "By keeping the whole law of Moses perfectly",
+        "By giving alms to the poor",
+        "By being born into the family of Abraham",
+        "By offering sacrifices in the temple"
+      ],
+      "text": "In his letter to the Romans, what does Paul teach about how a person is justified before God?",
+      "topic": "Paul's Missionary Journeys and Epistles",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Hebrews 11:1 defines faith as the assurance of things hoped for and the conviction of things not seen, and the chapter then gives examples such as Abraham and Moses.",
+      "id": "waec-crs-041",
+      "options": [
+        "Faith is a gift given only to the apostles",
+        "Faith is the fear of God in times of danger",
+        "Faith is the same as sight and proof",
+        "Faith is the assurance of things hoped for and the conviction of things not seen",
+        "Faith is the reward given to those who keep the law"
+      ],
+      "text": "How does Hebrews 11:1 define faith?",
+      "topic": "Faith",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Genesis 15:6 says that Abraham believed the Lord, and it was counted to him as righteousness, a verse Paul quotes in Romans 4:3 to show that justification comes by faith.",
+      "id": "waec-crs-042",
+      "options": [
+        "His journey from Ur to Canaan",
+        "His belief in the Lord",
+        "His offering of Isaac on the altar",
+        "His circumcision of his household",
+        "His wealth and many servants"
+      ],
+      "text": "According to Genesis 15:6, what was counted to Abraham as righteousness?",
+      "topic": "Faith",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In 1 Corinthians 13:13 Paul says that faith, hope and love remain, but the greatest of these is love, after describing love as patient, kind and enduring.",
+      "id": "waec-crs-043",
+      "options": [
+        "Love",
+        "Hope",
+        "Faith",
+        "Faith and hope together",
+        "All three are equal in rank"
+      ],
+      "text": "In 1 Corinthians 13:13, which of faith, hope and love does Paul call the greatest?",
+      "topic": "Love",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "John 3:16 says that God so loved the world that he gave his one and only Son, so that whoever believes in him shall not perish but have eternal life.",
+      "id": "waec-crs-044",
+      "options": [
+        "The temple in Jerusalem",
+        "The law on Mount Sinai",
+        "Manna in the wilderness",
+        "The land of Canaan to Israel",
+        "His one and only Son"
+      ],
+      "text": "According to John 3:16, what did God give because he so loved the world?",
+      "topic": "Love",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Matthew 18:22 records Jesus telling Peter to forgive not seven times but seventy times seven, teaching that forgiveness should have no fixed limit.",
+      "id": "waec-crs-045",
+      "options": [
+        "Seventy times seven",
+        "As many times as the brother apologises in public",
+        "Three times only",
+        "Once, and then no more",
+        "Seven times"
+      ],
+      "text": "When Peter asked how many times he should forgive his brother, what answer did Jesus give in Matthew 18:22?",
+      "topic": "Forgiveness",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Luke 23:34 records Jesus praying, Father, forgive them, for they do not know what they are doing, even while he was being crucified.",
+      "id": "waec-crs-046",
+      "options": [
+        "Father, judge them for their sins",
+        "Father, remember them only if they repent first",
+        "Father, forgive them, for they do not know what they are doing",
+        "Father, take vengeance on my enemies",
+        "Father, leave them to their own fate"
+      ],
+      "text": "What did Jesus say on the cross about those who crucified him, as recorded in Luke 23:34?",
+      "topic": "Forgiveness",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Micah 6:8 says that the Lord requires a person to act justly, to love mercy and to walk humbly with God, rather than relying on costly sacrifices alone.",
+      "id": "waec-crs-047",
+      "options": [
+        "To fast twice every week",
+        "To build a great temple in Jerusalem",
+        "To offer burnt sacrifices every day",
+        "To separate from all foreigners",
+        "To act justly, to love mercy and to walk humbly with God"
+      ],
+      "text": "According to Micah 6:8, what does the Lord require of a person?",
+      "topic": "Justice",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Amos 5:24 says, Let justice roll on like a river, and righteousness like a never-failing stream, condemning worship that is not matched by just living.",
+      "id": "waec-crs-048",
+      "options": [
+        "Wealth and prosperity",
+        "The offerings brought to the temple",
+        "The armies of Israel",
+        "The waters of the Jordan",
+        "Justice, and righteousness like a never-failing stream"
+      ],
+      "text": "In Amos 5:24, what does the prophet say should roll on like a river?",
+      "topic": "Justice",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Genesis 2:15 says that God took the man and put him in the Garden of Eden to work it and take care of it, showing that stewardship means caring for what God has entrusted to us.",
+      "id": "waec-crs-049",
+      "options": [
+        "To work the garden and take care of it",
+        "To eat from every tree without limit",
+        "To name the animals only",
+        "To build a city in the garden",
+        "To guard the garden from the angels"
+      ],
+      "text": "According to Genesis 2:15, what task did God give the man in the Garden of Eden?",
+      "topic": "Stewardship",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "John 13:5 and 13:14-15 record that Jesus washed his disciples' feet and told them that, as their Lord and Teacher had done this, they should also wash one another's feet, following his example of humble service.",
+      "id": "waec-crs-050",
+      "options": [
+        "He gave them gold coins as a sign of authority",
+        "He told them to seek places of honour",
+        "He appointed one disciple to rule over the rest",
+        "He seated himself at the head of the table alone",
+        "He washed his disciples' feet"
+      ],
+      "text": "At the Last Supper, what did Jesus do to teach his disciples about servant leadership?",
+      "topic": "Leadership",
+      "year": "2025"
+    }
+  ],
+  "subject": "CRS",
+  "version": 1
+}

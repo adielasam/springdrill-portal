@@ -12,7 +12,21 @@ export type PackSubject =
   | "chemistry"
   | "physics"
   | "economics"
-  | "government";
+  | "government"
+  | "further-mathematics"
+  | "literature"
+  | "geography"
+  | "commerce"
+  | "accounting"
+  | "agricultural-science"
+  | "crs"
+  | "marketing"
+  | "foods-nutrition"
+  | "health-education"
+  | "technical-drawing"
+  | "citizenship-heritage"
+  | "catering-craft"
+  | "digital-technology";
 
 export interface PackQuestion {
   id: string;
@@ -52,6 +66,20 @@ export const PACK_SUBJECTS: { slug: PackSubject; label: string }[] = [
   { slug: "physics", label: "Physics" },
   { slug: "economics", label: "Economics" },
   { slug: "government", label: "Government" },
+  { slug: "further-mathematics", label: "Further Mathematics" },
+  { slug: "literature", label: "Literature in English" },
+  { slug: "geography", label: "Geography" },
+  { slug: "commerce", label: "Commerce" },
+  { slug: "accounting", label: "Financial Accounting" },
+  { slug: "agricultural-science", label: "Agricultural Science" },
+  { slug: "crs", label: "CRS" },
+  { slug: "marketing", label: "Marketing" },
+  { slug: "foods-nutrition", label: "Foods & Nutrition" },
+  { slug: "health-education", label: "Health Education" },
+  { slug: "technical-drawing", label: "Technical Drawing" },
+  { slug: "citizenship-heritage", label: "Citizenship & Heritage Studies" },
+  { slug: "catering-craft", label: "Catering Craft" },
+  { slug: "digital-technology", label: "Digital Technology" },
 ];
 
 export const PACK_YEARS = ["2025"];

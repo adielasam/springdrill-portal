@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "The inner core lies at the centre of the Earth and is made mainly of solid iron and nickel, held solid by immense pressure despite very high temperatures.",
+      "id": "waec-geography-001",
+      "options": [
+        "The outer core",
+        "The asthenosphere",
+        "The inner core",
+        "The upper mantle",
+        "The crust"
+      ],
+      "text": "Which layer forms the innermost part of the Earth?",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The Mohorovicic discontinuity marks the change in seismic wave velocity between the crust above and the denser mantle below.",
+      "id": "waec-geography-002",
+      "options": [
+        "The Gutenberg discontinuity",
+        "The Lehmann discontinuity",
+        "The Mohorovicic discontinuity",
+        "The Benioff zone",
+        "The Conrad discontinuity"
+      ],
+      "text": "Which boundary separates the crust from the mantle?",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Granite forms when molten magma cools and solidifies slowly beneath the surface, producing large visible crystals.",
+      "id": "waec-geography-003",
+      "options": [
+        "is formed by evaporation of water",
+        "is formed by the cooling and solidification of magma",
+        "is formed from compressed sediments",
+        "contains fossils",
+        "is changed by heat and pressure"
+      ],
+      "text": "Granite is classified as an igneous rock because it",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Marble is a metamorphic rock produced when limestone is recrystallised by heat and pressure inside the crust.",
+      "id": "waec-geography-004",
+      "options": [
+        "deposition in shallow seas",
+        "intense heat and pressure",
+        "cementation by groundwater only",
+        "volcanic eruption",
+        "weathering and erosion"
+      ],
+      "text": "Marble is formed when limestone is subjected to",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "High temperatures and abundant moisture in the humid tropics speed up chemical reactions such as hydrolysis and oxidation, which break down rock minerals.",
+      "id": "waec-geography-005",
+      "options": [
+        "Chemical weathering",
+        "Exfoliation",
+        "Abrasion by wind",
+        "Freeze-thaw action",
+        "Salt crystallisation"
+      ],
+      "text": "Which type of weathering is most effective in the hot, humid tropics?",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Repeated heating by day and cooling by night makes the outer layers of a rock expand and contract at different rates, so thin sheets peel away from the surface.",
+      "id": "waec-geography-006",
+      "options": [
+        "pressure release after erosion",
+        "dissolution by rainwater",
+        "action of plant roots",
+        "freezing of water in cracks",
+        "repeated heating and cooling of rock surfaces"
+      ],
+      "text": "Onion-skin weathering, or exfoliation, is mainly caused by",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Minerals and clay washed down from the topsoil collect in the middle horizon of the profile, a process known as illuviation.",
+      "id": "waec-geography-007",
+      "options": [
+        "topsoil horizon",
+        "parent material horizon",
+        "subsoil horizon of accumulation",
+        "bedrock horizon",
+        "organic litter horizon"
+      ],
+      "text": "In a soil profile, the horizon in which minerals leached from above accumulate is the",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Heavy rainfall washes soluble silica out of the soil while iron and aluminium oxides remain, forming hard reddish laterite when the soil dries.",
+      "id": "waec-geography-008",
+      "options": [
+        "intense leaching that removes silica and leaves iron and aluminium oxides",
+        "deposition of wind-blown sand",
+        "accumulation of peat in waterlogged ground",
+        "volcanic ash falling on the surface",
+        "freezing and thawing of the soil"
+      ],
+      "text": "Laterisation in humid tropical soils is mainly the result of",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "When the convergence zone moves north, moist south-westerly winds bring rain, and when it retreats south, dry north-easterly winds bring the dry season.",
+      "id": "waec-geography-009",
+      "options": [
+        "the occurrence of earthquakes in West Africa",
+        "the growth of mangrove forests in the north",
+        "the wet and dry seasons in Nigeria",
+        "the direction of ocean currents off Lagos",
+        "the formation of the Jos Plateau"
+      ],
+      "text": "The seasonal movement of the Inter-Tropical Convergence Zone is the main cause of",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The Harmattan is the dry north-easterly trade wind that blows from the Sahara across West Africa, bringing dust, low humidity and cooler mornings in the dry season.",
+      "id": "waec-geography-010",
+      "options": [
+        "a local wind that brings heavy rain to the coast",
+        "a cold, dry, dusty wind from the Sahara",
+        "a wind caused by the sea breeze",
+        "a wind that blows only at night",
+        "a moist wind from the Atlantic Ocean"
+      ],
+      "text": "The Harmattan in Nigeria is best described as",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Moist air pushed up a mountain slope cools as it rises, water vapour condenses, and rain falls mainly on the windward side.",
+      "id": "waec-geography-011",
+      "options": [
+        "air sinks and warms over a desert",
+        "cold air flows over a warm sea",
+        "hot air rises over a heated land surface",
+        "moist air is forced to rise over high ground and cools",
+        "two air masses of different temperatures meet"
+      ],
+      "text": "Relief rainfall occurs when",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The normal lapse rate is about 6.5 degrees Celsius for every 1000 metres of height, which is why highland areas such as the Jos Plateau are cooler than the surrounding lowlands.",
+      "id": "waec-geography-012",
+      "options": [
+        "10 degrees Celsius per 1000 metres",
+        "1 degree Celsius per 1000 metres",
+        "6.5 degrees Celsius per 1000 metres",
+        "3 degrees Celsius per 1000 metres",
+        "15 degrees Celsius per 1000 metres"
+      ],
+      "text": "Temperature generally decreases with increasing altitude at an average rate of about",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Where rock resistance is uniform, tributaries join the main river at acute angles in a branching, tree-like pattern with no strong structural control.",
+      "id": "waec-geography-013",
+      "options": [
+        "rivers radiate from a central dome",
+        "the underlying rock is uniform in resistance",
+        "rivers are controlled by major faults",
+        "rivers flow over folded rocks of alternating hardness",
+        "rivers flow around a volcanic cone"
+      ],
+      "text": "A dendritic drainage pattern develops mainly where",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Continued erosion on the outer bank and deposition on the inner bank narrow the neck of a meander until the river cuts through it, leaving the old loop as a crescent-shaped lake.",
+      "id": "waec-geography-014",
+      "options": [
+        "a meander loop is cut off from the main channel",
+        "a dam is built across a river",
+        "a glacier melts in a valley",
+        "a river dries up in the dry season",
+        "a river deposits silt at its mouth"
+      ],
+      "text": "An oxbow lake is formed when",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The watershed is the high ground or divide from which water drains into one river system on one side and a different river system on the other side.",
+      "id": "waec-geography-015",
+      "options": [
+        "delta",
+        "tributary",
+        "flood plain",
+        "watershed",
+        "estuary"
+      ],
+      "text": "The line that separates the catchment areas of two neighbouring river systems is called a",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Mangroves are adapted to salty, tidal, waterlogged mud with stilt roots and breathing roots, conditions found in the coastal creeks and lagoons of the south.",
+      "id": "waec-geography-016",
+      "options": [
+        "the rocky hills of the north-east",
+        "the dry plains of Sokoto",
+        "the Jos Plateau",
+        "the saline, waterlogged coastal creeks of the Niger Delta",
+        "the Guinea savanna of the Middle Belt"
+      ],
+      "text": "Mangrove vegetation in Nigeria is found mainly in",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The Guinea savanna has a longer wet season than the Sudan savanna, supporting tall grasses and scattered fire-resistant trees.",
+      "id": "waec-geography-017",
+      "options": [
+        "dense evergreen forest with no dry season",
+        "tall grasses with scattered trees and a distinct dry season",
+        "short grasses and thorny shrubs with very low rainfall",
+        "treeless tundra vegetation",
+        "floating vegetation on permanent lakes"
+      ],
+      "text": "The Guinea savanna of Nigeria is characterised mainly by",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Compressional forces bend rock strata into upward arches called anticlines and downward troughs called synclines.",
+      "id": "waec-geography-018",
+      "options": [
+        "volcanic cones",
+        "joints and dykes",
+        "anticlines and synclines",
+        "sand dunes",
+        "fault scarps only"
+      ],
+      "text": "Folding of rock layers produces",
+      "topic": "Physical Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Population density expresses how crowded an area is as the number of people per unit of land area, usually per square kilometre.",
+      "id": "waec-geography-019",
+      "options": [
+        "total births by total deaths",
+        "land area by total population",
+        "total population by number of households",
+        "total population by total land area",
+        "urban population by rural population"
+      ],
+      "text": "Population density is calculated by dividing",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The broad base shows that many children are born each year, while the pyramid narrows quickly with age because fewer people survive to old age.",
+      "id": "waec-geography-020",
+      "options": [
+        "high birth rate with many young people",
+        "low birth rate and low death rate",
+        "high birth rate and high death rate among older people",
+        "an ageing population",
+        "a population declining rapidly"
+      ],
+      "text": "A population pyramid with a very broad base and a narrow top indicates",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Improvements in food supply, sanitation and medicine reduce deaths while births remain high, so the population grows rapidly.",
+      "id": "waec-geography-021",
+      "options": [
+        "low birth rate and low death rate",
+        "zero population growth",
+        "high birth rate and high death rate",
+        "falling birth rate and rising death rate",
+        "high birth rate and falling death rate, causing rapid population growth"
+      ],
+      "text": "Stage two of the demographic transition is characterised by",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Push factors drive people away from rural areas, and limited jobs, poor roads, water and health services are among the strongest of these in Nigeria.",
+      "id": "waec-geography-022",
+      "options": [
+        "Better schools in the city",
+        "Lack of employment and social amenities in the village",
+        "Electricity supply in the city",
+        "Availability of jobs in the city",
+        "Presence of relatives in the city"
+      ],
+      "text": "Which of the following is a push factor in rural-urban migration in Nigeria?",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In a nucleated settlement dwellings cluster around a market, water source, church or palace, often for security, defence or shared services.",
+      "id": "waec-geography-023",
+      "options": [
+        "arranged in a straight line along a road",
+        "built only on hilltops",
+        "spread along a river bank in a single row",
+        "clustered closely together around a central feature",
+        "scattered widely across farmland"
+      ],
+      "text": "A nucleated settlement is one in which houses are",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Houses are built in a line to take advantage of access to the transport route or water source running through the settlement.",
+      "id": "waec-geography-024",
+      "options": [
+        "on a flat plain with no transport route",
+        "around a central market square",
+        "around a defensive hilltop",
+        "in the centre of a large forest",
+        "along a road, river or railway line"
+      ],
+      "text": "A linear settlement pattern is most likely to develop",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The fallow period allows natural vegetation to regrow and soil fertility to recover before the plot is farmed again.",
+      "id": "waec-geography-025",
+      "options": [
+        "growing the same crop on the same plot every year",
+        "keeping livestock on fenced ranches",
+        "growing crops under irrigation all year round",
+        "planting trees to replace food crops permanently",
+        "clearing a plot, farming it for a few years, then leaving it fallow while a new plot is cleared"
+      ],
+      "text": "Shifting cultivation involves",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Plantations cover large areas, use hired labour and modern methods, and grow one crop such as rubber, cocoa or oil palm mainly for sale abroad.",
+      "id": "waec-geography-026",
+      "options": [
+        "mixed farming of crops and livestock on a small farm",
+        "small-scale subsistence farming of food crops",
+        "farming without the use of hired labour",
+        "large-scale farming of a single cash crop mainly for export",
+        "farming carried out only in the dry season"
+      ],
+      "text": "Plantation agriculture is best described as",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Northern Nigeria has a long dry season with little rain, so water from rivers and dams is used to grow crops such as tomatoes, onions and wheat when rain-fed farming is impossible.",
+      "id": "waec-geography-027",
+      "options": [
+        "prevents soil erosion in the forest zone",
+        "increases rainfall in the south",
+        "allows crops to be grown during the long dry season",
+        "replaces the need for fertiliser",
+        "makes the Harmattan stronger"
+      ],
+      "text": "Irrigation farming is especially important in northern Nigeria because it",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Footloose industries such as electronics assembly use small, light materials and skilled labour, so transport costs do not tie them to a particular raw material source.",
+      "id": "waec-geography-028",
+      "options": [
+        "can only operate in rural areas",
+        "must be located near a coalfield",
+        "can be located almost anywhere because it uses light, cheap inputs",
+        "must be located near its raw material",
+        "must be located near a port"
+      ],
+      "text": "A footloose industry is one that",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Pipelines move liquid crude oil continuously in bulk at low cost per unit, with less risk of road accidents and congestion than tankers.",
+      "id": "waec-geography-029",
+      "options": [
+        "river boat",
+        "railway",
+        "pipeline",
+        "road tanker",
+        "aircraft"
+      ],
+      "text": "The most suitable means of transporting crude oil in large quantities over long distances on land is by",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The balance of trade compares the value of visible goods sold abroad with the value of goods bought from abroad over a given period.",
+      "id": "waec-geography-030",
+      "options": [
+        "total births and total deaths",
+        "government revenue and government spending",
+        "urban population and rural population",
+        "total population and total land area",
+        "total exports and total imports of goods"
+      ],
+      "text": "The balance of trade of a country is the difference between",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The community was formed to encourage trade, cooperation and free movement within West Africa so that member economies grow together.",
+      "id": "waec-geography-031",
+      "options": [
+        "stop all trade with countries outside Africa",
+        "create a single military force for West Africa",
+        "replace national currencies with the dollar",
+        "fix the price of cocoa in world markets",
+        "promote economic integration and free movement of goods and people among member states"
+      ],
+      "text": "One of the main aims of the Economic Community of West African States is to",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "As a city grows, housing and other development spread outward over farmland and villages at its edge, often without planned services.",
+      "id": "waec-geography-032",
+      "options": [
+        "the building of skyscrapers in a city centre",
+        "the movement of people from towns to villages",
+        "the growth of slums only in the city centre",
+        "the uncontrolled outward expansion of a town into surrounding rural land",
+        "the decline of a city population"
+      ],
+      "text": "Urban sprawl refers to",
+      "topic": "Human Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The confluence of the Niger and its largest tributary, the Benue, is at Lokoja in Kogi State.",
+      "id": "waec-geography-033",
+      "options": [
+        "Baro",
+        "Onitsha",
+        "Yola",
+        "Lokoja",
+        "Makurdi"
+      ],
+      "text": "The Rivers Niger and Benue meet at",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The Jos Plateau rises above 1200 metres, giving it a cooler climate, and its granitic rocks have long been mined for tin and columbite.",
+      "id": "waec-geography-034",
+      "options": [
+        "groundnut pyramids only",
+        "cocoa farming",
+        "mangrove swamps",
+        "crude oil production",
+        "tin mining and a cool climate"
+      ],
+      "text": "The Jos Plateau is known for",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Cocoa needs warm temperatures, well-distributed rainfall of about 1250 to 2500 millimetres a year and deep fertile soils, conditions found in the rainforest zone of the south-west.",
+      "id": "waec-geography-035",
+      "options": [
+        "a long dry season of nine months",
+        "deep, well-drained forest soils and high rainfall",
+        "saline coastal soils",
+        "very low rainfall and sandy soils",
+        "frost in the harmattan season"
+      ],
+      "text": "Cocoa is a major cash crop of south-western Nigeria mainly because the area has",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Groundnut thrives in the well-drained sandy soils and distinct wet and dry seasons of the Sudan savanna, especially in Kano, Kaduna and Katsina areas.",
+      "id": "waec-geography-036",
+      "options": [
+        "coastal lagoons of Lagos",
+        "mangrove swamp zone",
+        "rainforest of the south-east",
+        "Jos Plateau highlands only",
+        "Sudan savanna of the north"
+      ],
+      "text": "Groundnut production in Nigeria is concentrated mainly in the",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Several major West African rivers rise in the Fouta Djallon, including the Niger, Senegal and Gambia, which flow in different directions from the highlands.",
+      "id": "waec-geography-037",
+      "options": [
+        "River Zambezi and River Orange",
+        "River Volta and River Cross",
+        "River Ogun and River Osun",
+        "River Nile and River Congo",
+        "Rivers Niger, Senegal and Gambia"
+      ],
+      "text": "The Fouta Djallon highlands in Guinea are geographically important because they are the source of the",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The dam creates Lake Volta and its turbines generate hydroelectricity, which supplies much of Ghana and the aluminium smelter at Tema.",
+      "id": "waec-geography-038",
+      "options": [
+        "hydroelectric power",
+        "water for gold mining",
+        "flood water for fishing",
+        "drinking water for Accra only",
+        "irrigation water only"
+      ],
+      "text": "The Akosombo Dam in Ghana was built across the River Volta mainly to generate",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The delta holds large onshore and offshore petroleum reserves, while its tidal creeks and low-lying land support extensive mangrove swamps and fishing.",
+      "id": "waec-geography-039",
+      "options": [
+        "tea plantations",
+        "cotton growing",
+        "crude oil production and mangrove vegetation",
+        "iron and steel production",
+        "tin mining and temperate farming"
+      ],
+      "text": "The Niger Delta region of Nigeria is best known for",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Lagos combines the Apapa and Tin Can ports, Murtala Muhammed International Airport, a large market and the greatest industrial concentration in the country.",
+      "id": "waec-geography-040",
+      "options": [
+        "the largest area of farmland in Nigeria",
+        "the only university in Nigeria",
+        "the source of the River Niger",
+        "a major seaport, an international airport and the largest concentration of industries",
+        "the highest rainfall in West Africa"
+      ],
+      "text": "Lagos is the most important commercial city in Nigeria mainly because it has",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Removal of vegetation by overgrazing and fuelwood cutting, together with low and unreliable rainfall, exposes the soil and allows desert conditions to spread southwards.",
+      "id": "waec-geography-041",
+      "options": [
+        "overgrazing, deforestation and prolonged drought",
+        "heavy rainfall and flooding",
+        "sea-level rise along the coast",
+        "the growth of mangrove forests",
+        "volcanic eruptions"
+      ],
+      "text": "Desertification in the Sahel zone of West Africa is mainly caused by",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Lower rainfall in the catchment and heavy abstraction of water from the Chari and other feeder rivers for irrigation have reduced the lake to a fraction of its former size.",
+      "id": "waec-geography-042",
+      "options": [
+        "earthquakes in the Chad Basin",
+        "volcanic activity beneath the lake",
+        "the diversion of the River Niger into the Atlantic",
+        "reduced inflow from its feeder rivers and increased use of its water for irrigation",
+        "the building of a dam across its outlet to the sea"
+      ],
+      "text": "Lake Chad has shrunk considerably in recent decades mainly because of",
+      "topic": "Regional Geography",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The scale means one unit on the map equals 50000 units on the ground, so one centimetre represents 50000 centimetres, which is 500 metres or half a kilometre.",
+      "id": "waec-geography-043",
+      "options": [
+        "500 metres on the ground",
+        "50 metres on the ground",
+        "500 kilometres on the ground",
+        "5 kilometres on the ground",
+        "50 kilometres on the ground"
+      ],
+      "text": "On a map with a representative fraction of 1:50,000, a distance of 1 centimetre on the map represents",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Bearings are measured in degrees clockwise from north, from zero degrees through 360 degrees, so east is 90 degrees and south is 180 degrees.",
+      "id": "waec-geography-044",
+      "options": [
+        "clockwise from north",
+        "anticlockwise from south",
+        "anticlockwise from east",
+        "clockwise from south",
+        "from the nearest contour line"
+      ],
+      "text": "A bearing is measured",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Close contours mean height changes rapidly over a short horizontal distance, which is the definition of a steep slope.",
+      "id": "waec-geography-045",
+      "options": [
+        "a flat plain",
+        "a steep slope",
+        "a river valley",
+        "a depression with no outlet",
+        "a gentle slope"
+      ],
+      "text": "On a topographic map, contour lines that are very close together indicate",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The contour interval is the constant vertical spacing between neighbouring contour lines, so it allows the height of any point on a contour to be read.",
+      "id": "waec-geography-046",
+      "options": [
+        "difference between a spot height and a contour",
+        "vertical difference in height between two successive contour lines",
+        "number of contours on the map",
+        "total height of the highest point on the map",
+        "horizontal distance between two contours"
+      ],
+      "text": "The contour interval of a map is the",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Eastings are vertical grid lines running north to south, and their numbers increase eastwards, while northings run east to west and increase northwards.",
+      "id": "waec-geography-047",
+      "options": [
+        "mark the boundary of the map sheet",
+        "run north to south and increase in value towards the east",
+        "run east to west and increase in value towards the north",
+        "show the direction of river flow",
+        "join places of equal height"
+      ],
+      "text": "On a topographic map, eastings are lines that",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The first two figures of each half give the grid square and the third figure divides it into tenths, giving a location within a 100-metre square.",
+      "id": "waec-geography-048",
+      "options": [
+        "100 metres",
+        "1 kilometre",
+        "10 metres",
+        "1 metre",
+        "10 kilometres"
+      ],
+      "text": "A six-figure grid reference locates a place on a 1:50,000 map to an accuracy of about",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The system stores each theme as a separate layer in the same coordinate system, so layers can be combined to show relationships such as flood risk near rivers and roads.",
+      "id": "waec-geography-049",
+      "options": [
+        "separate layers that can be overlaid and analysed together",
+        "printed paper maps only",
+        "a list of place names with no location",
+        "a single photograph that cannot be changed",
+        "hand-drawn sketches only"
+      ],
+      "text": "In a Geographic Information System, data about different features such as roads, rivers and soils are stored as",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Fieldwork begins with a clear aim or hypothesis, because this decides what data to collect, where to collect it and which sampling method to use.",
+      "id": "waec-geography-050",
+      "options": [
+        "draw the final map before visiting the area",
+        "choose the largest possible study area",
+        "collect data without any plan",
+        "publish the results immediately",
+        "formulate a clear aim or hypothesis to test"
+      ],
+      "text": "The most important first step in geographical fieldwork is to",
+      "topic": "Map Work and GIS",
+      "year": "2025"
+    }
+  ],
+  "subject": "Geography",
+  "version": 1
+}
