@@ -1,0 +1,756 @@
+{
+  "subject": "Digital Technology",
+  "version": 1,
+  "questions": [
+    {
+      "id": "waec-digital-technology-001",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "Which of the following devices can be used both to enter data into a computer and to receive output from it?",
+      "options": [
+        "Scanner",
+        "Mouse",
+        "Keyboard",
+        "Monitor",
+        "Touchscreen"
+      ],
+      "answer": 4,
+      "explanation": "A touchscreen accepts finger or stylus touches as input and also displays text and images as output, so it works in both directions. A keyboard, mouse and scanner are input only, while a monitor is output only."
+    },
+    {
+      "id": "waec-digital-technology-002",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "What is the main function of the central processing unit (CPU) in a computer?",
+      "options": [
+        "To store files permanently",
+        "To display information on the screen",
+        "To cool the inside of the system unit",
+        "To execute instructions and process data",
+        "To connect the computer to the internet"
+      ],
+      "answer": 3,
+      "explanation": "The CPU is the brain of the computer: it fetches instructions from memory, decodes them and carries them out, performing arithmetic and logical operations on data. Permanent storage is done by disks, display by the monitor, and cooling by fans."
+    },
+    {
+      "id": "waec-digital-technology-003",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "Which of the following types of memory loses its contents when the computer is switched off?",
+      "options": [
+        "Hard disk drive",
+        "Solid state drive",
+        "Random Access Memory (RAM)",
+        "Read Only Memory (ROM)",
+        "Flash drive"
+      ],
+      "answer": 2,
+      "explanation": "RAM is volatile memory: it holds data and programs only while the computer is powered on, and everything in it is lost when power is removed. ROM, hard disks, solid state drives and flash drives all retain their contents without power."
+    },
+    {
+      "id": "waec-digital-technology-004",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "A school wants to replace its old hard disk drives with a storage device that has no moving parts, starts up faster and is more resistant to physical shock. Which device should it choose?",
+      "options": [
+        "Compact disc",
+        "Magnetic tape",
+        "Digital versatile disc",
+        "Solid state drive",
+        "Floppy disk"
+      ],
+      "answer": 3,
+      "explanation": "A solid state drive stores data in flash memory chips with no moving parts, so it reads and writes faster than a spinning hard disk and survives knocks better. Magnetic tape, discs and floppy disks all rely on moving parts or spinning media."
+    },
+    {
+      "id": "waec-digital-technology-005",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "Which of the following is an example of system software?",
+      "options": [
+        "Spreadsheet package",
+        "Word processor",
+        "Media player",
+        "Web browser",
+        "Operating system"
+      ],
+      "answer": 4,
+      "explanation": "System software manages the computer hardware and provides the platform on which other programs run; the operating system is the main example. Word processors, browsers, spreadsheets and media players are application software written for specific user tasks."
+    },
+    {
+      "id": "waec-digital-technology-006",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "Which input device is used to capture a printed photograph and turn it into a digital image stored in the computer?",
+      "options": [
+        "Scanner",
+        "Monitor",
+        "Speaker",
+        "Plotter",
+        "Printer"
+      ],
+      "answer": 0,
+      "explanation": "A scanner shines light across a printed page or photograph and converts the reflected image into digital data the computer can store and edit. Printers, plotters, speakers and monitors all produce output rather than capturing input."
+    },
+    {
+      "id": "waec-digital-technology-007",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "An architect needs to print large engineering drawings on A0-size paper with fine, accurate lines. Which output device is most suitable for this job?",
+      "options": [
+        "Plotter",
+        "Dot-matrix printer",
+        "Inkjet printer",
+        "Thermal printer",
+        "Laser printer"
+      ],
+      "answer": 0,
+      "explanation": "A plotter draws continuous lines with pens on very large sheets of paper, which makes it ideal for architectural plans and engineering drawings. Ordinary inkjet, laser, dot-matrix and thermal printers are built for standard page sizes and cannot handle A0 drawings well."
+    },
+    {
+      "id": "waec-digital-technology-008",
+      "year": "2025",
+      "topic": "Computer Fundamentals",
+      "text": "Which component inside the system unit converts mains electricity into the low-voltage direct current used by the computer parts?",
+      "options": [
+        "Central processing unit",
+        "Power supply unit",
+        "Motherboard",
+        "Graphics card",
+        "Heat sink"
+      ],
+      "answer": 1,
+      "explanation": "The power supply unit takes alternating current from the mains socket and converts it to the regulated low-voltage direct current that the motherboard, drives and other components need. The CPU processes data, the motherboard connects components, and the heat sink removes heat."
+    },
+    {
+      "id": "waec-digital-technology-009",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "What is the decimal equivalent of the binary number 1011?",
+      "options": [
+        "12",
+        "13",
+        "11",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Each binary digit is worth a power of two from the right: 1 times 8 plus 0 times 4 plus 1 times 2 plus 1 times 1 equals 8 + 0 + 2 + 1, which is 11 in decimal."
+    },
+    {
+      "id": "waec-digital-technology-010",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "What is the binary equivalent of the decimal number 25?",
+      "options": [
+        "10101",
+        "10011",
+        "11010",
+        "11001",
+        "11101"
+      ],
+      "answer": 3,
+      "explanation": "Break 25 into powers of two: 25 equals 16 + 8 + 1, so the 16, 8 and 1 places hold 1 and the 4 and 2 places hold 0, giving 11001 in binary."
+    },
+    {
+      "id": "waec-digital-technology-011",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "How many bits are contained in 4 bytes of data?",
+      "options": [
+        "4",
+        "64",
+        "16",
+        "32",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "One byte is made up of 8 bits, so 4 bytes contain 4 times 8, which is 32 bits."
+    },
+    {
+      "id": "waec-digital-technology-012",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "What is the decimal value of the hexadecimal number 2A?",
+      "options": [
+        "52",
+        "26",
+        "34",
+        "42",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "In hexadecimal, A stands for 10. The value is 2 times 16 plus 10 times 1, which is 32 + 10, equal to 42 in decimal."
+    },
+    {
+      "id": "waec-digital-technology-013",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "What is the result of adding the binary numbers 110 and 101?",
+      "options": [
+        "1101",
+        "1001",
+        "1011",
+        "1111",
+        "1010"
+      ],
+      "answer": 2,
+      "explanation": "Convert to decimal first: 110 in binary is 4 + 2, which is 6, and 101 in binary is 4 + 1, which is 5. Adding gives 11, and 11 in binary is 8 + 2 + 1, which is 1011."
+    },
+    {
+      "id": "waec-digital-technology-014",
+      "year": "2025",
+      "topic": "Data Representation",
+      "text": "A file has a size of 512 kilobytes. How many bytes does the file contain?",
+      "options": [
+        "524288",
+        "500000",
+        "1048576",
+        "512024",
+        "512000"
+      ],
+      "answer": 0,
+      "explanation": "One kilobyte is 1024 bytes, so 512 kilobytes is 512 times 1024, which equals 524288 bytes."
+    },
+    {
+      "id": "waec-digital-technology-015",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "Which of the following is the main responsibility of an operating system?",
+      "options": [
+        "To play music and video files",
+        "To create documents and letters",
+        "To manage hardware resources and provide an interface for users and programs",
+        "To design presentation slides",
+        "To browse the World Wide Web"
+      ],
+      "answer": 2,
+      "explanation": "The operating system controls the processor, memory, storage and input/output devices, and provides the interface through which users and applications communicate with the hardware. Creating documents, browsing and playing media are jobs for application programs running on top of it."
+    },
+    {
+      "id": "waec-digital-technology-016",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "Which of the following is NOT an operating system?",
+      "options": [
+        "Android",
+        "macOS",
+        "Linux",
+        "Microsoft Word",
+        "Windows"
+      ],
+      "answer": 3,
+      "explanation": "Microsoft Word is an application program for word processing; it runs on top of an operating system. Windows, Linux, macOS and Android are all operating systems that manage computer or phone hardware."
+    },
+    {
+      "id": "waec-digital-technology-017",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "A graphical user interface (GUI) is best described as an interface that",
+      "options": [
+        "accepts only typed commands with no pictures",
+        "works only on computers with no screen",
+        "uses icons, windows and menus that can be pointed at and clicked",
+        "requires the user to memorise every command",
+        "displays only plain text with no colour"
+      ],
+      "answer": 2,
+      "explanation": "A graphical user interface presents the user with pictures such as icons, windows and menus that are selected with a mouse or touch, instead of typed commands. This makes the computer easier to use than a text-only command-line interface."
+    },
+    {
+      "id": "waec-digital-technology-018",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "A student is typing an essay in a word processor while listening to music and downloading a file in the background. Which operating system feature makes this possible?",
+      "options": [
+        "Formatting",
+        "Booting",
+        "Multitasking",
+        "Compiling",
+        "Defragmenting"
+      ],
+      "answer": 2,
+      "explanation": "Multitasking is the ability of an operating system to run several programs at the same time, sharing the processor between them so the user can type, listen to music and download simultaneously. Booting starts the computer, formatting prepares a disk, and compiling translates program code."
+    },
+    {
+      "id": "waec-digital-technology-019",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "A file saved with the extension .docx is most likely to be a",
+      "options": [
+        "word processing document",
+        "database file",
+        "sound recording",
+        "spreadsheet workbook",
+        "digital photograph"
+      ],
+      "answer": 0,
+      "explanation": "The .docx extension is used by Microsoft Word and compatible word processors for text documents. Spreadsheet workbooks use extensions such as .xlsx, photographs use .jpg or .png, and sound recordings use .mp3 or .wav."
+    },
+    {
+      "id": "waec-digital-technology-020",
+      "year": "2025",
+      "topic": "Operating Systems and Applications",
+      "text": "Which application software would a teacher use to prepare a lesson made up of a series of slides with text, pictures and animations?",
+      "options": [
+        "Presentation package",
+        "Text editor",
+        "File compression tool",
+        "Database management system",
+        "Spreadsheet package"
+      ],
+      "answer": 0,
+      "explanation": "A presentation package is designed for creating slide shows with text, images, charts and animations. Spreadsheets handle numbers in tables, databases store records, and text editors handle plain text only."
+    },
+    {
+      "id": "waec-digital-technology-021",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "A local area network (LAN) is a network that",
+      "options": [
+        "works only without cables of any kind",
+        "covers a whole country",
+        "links computers across different continents",
+        "connects computers within a small area such as a school or office",
+        "connects only two computers in the world"
+      ],
+      "answer": 3,
+      "explanation": "A LAN links computers and devices over a small geographical area, such as a single building, school or office, usually at high speed. Networks covering a country or the world are wide area networks, and a city-wide network is a metropolitan area network."
+    },
+    {
+      "id": "waec-digital-technology-022",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "Which networking device forwards data packets between different networks and chooses the best path for them to travel?",
+      "options": [
+        "Modem",
+        "Switch",
+        "Router",
+        "Printer",
+        "Keyboard"
+      ],
+      "answer": 2,
+      "explanation": "A router connects separate networks, reads the destination address on each packet and forwards it along the best available route. A modem converts signals for a telephone or cable line, a switch connects devices within one network, and printers and keyboards are not networking devices."
+    },
+    {
+      "id": "waec-digital-technology-023",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "What is the main purpose of an Internet Protocol (IP) address?",
+      "options": [
+        "To increase the speed of the processor",
+        "To identify a device uniquely on a network so data can reach it",
+        "To protect a computer from viruses",
+        "To store a website on a server",
+        "To print documents over a network"
+      ],
+      "answer": 1,
+      "explanation": "An IP address is a unique number assigned to each device on a network, acting like a postal address so that data packets can be delivered to the correct device. Storing websites is the job of a web server, and virus protection is the job of antivirus software."
+    },
+    {
+      "id": "waec-digital-technology-024",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "Which of the following is a web browser?",
+      "options": [
+        "Gmail",
+        "Mozilla Firefox",
+        "Google Search",
+        "YouTube",
+        "Microsoft Windows"
+      ],
+      "answer": 1,
+      "explanation": "Mozilla Firefox is a web browser, a program used to request and display web pages. Google Search is a search engine, Windows is an operating system, Gmail is an email service, and YouTube is a video-sharing website."
+    },
+    {
+      "id": "waec-digital-technology-025",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "Which of the following is a correctly written email address?",
+      "options": [
+        "ada.example.com",
+        "@example.com",
+        "ada@.com",
+        "ada@example.com",
+        "ada@example"
+      ],
+      "answer": 3,
+      "explanation": "A valid email address has the form username, followed by the @ symbol, followed by a domain name that includes a dot, as in ada@example.com. The other forms are missing the username, the @ symbol or a complete domain name."
+    },
+    {
+      "id": "waec-digital-technology-026",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "A company has offices in Lagos, Abuja and Port Harcourt and wants all three offices connected into one network. Which type of network should it set up?",
+      "options": [
+        "Personal area network",
+        "Wide area network",
+        "Home network",
+        "Bluetooth network",
+        "Local area network"
+      ],
+      "answer": 1,
+      "explanation": "A wide area network spans a large geographical area, linking separate sites in different cities or countries, which is what the three distant offices need. A local area network covers only one small site, and a personal area network covers only a few metres around one person."
+    },
+    {
+      "id": "waec-digital-technology-027",
+      "year": "2025",
+      "topic": "Networks and the Internet",
+      "text": "Which protocol is used by a web browser to request and receive web pages from a server?",
+      "options": [
+        "File Transfer Protocol (FTP)",
+        "Post Office Protocol (POP3)",
+        "Internet Message Access Protocol (IMAP)",
+        "Hypertext Transfer Protocol (HTTP)",
+        "Simple Mail Transfer Protocol (SMTP)"
+      ],
+      "answer": 3,
+      "explanation": "HTTP is the protocol browsers use to ask a web server for a page and receive it in return; its secure version is HTTPS. FTP transfers files, while SMTP, POP3 and IMAP handle email rather than web pages."
+    },
+    {
+      "id": "waec-digital-technology-028",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "In a spreadsheet, how is the address of a cell identified?",
+      "options": [
+        "By the name of the worksheet only",
+        "By the row number only",
+        "By the colour of the cell",
+        "By the row number followed by the column letter",
+        "By the column letter followed by the row number"
+      ],
+      "answer": 4,
+      "explanation": "A cell address is written with its column letter first and then its row number, for example B3 means column B, row 3. This address is used in formulas to refer to the value stored in that cell."
+    },
+    {
+      "id": "waec-digital-technology-029",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "In a spreadsheet, cell A1 contains 5 and cell B1 contains 3. What is the result of the formula =A1*B1+2?",
+      "options": [
+        "32",
+        "17",
+        "10",
+        "30",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Multiplication is carried out before addition, so the formula first calculates 5 times 3, which is 15, and then adds 2, giving 17."
+    },
+    {
+      "id": "waec-digital-technology-030",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "Cells A1 to A4 in a spreadsheet contain the values 4, 6, 8 and 10. What is the result of the formula =SUM(A1:A4)?",
+      "options": [
+        "24",
+        "26",
+        "28",
+        "32",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "The SUM function adds all the values in the range A1 to A4: 4 + 6 + 8 + 10 equals 28."
+    },
+    {
+      "id": "waec-digital-technology-031",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "In a database table of students, each row holds all the details of one student, such as name, class and age. What is such a row called?",
+      "options": [
+        "Record",
+        "Key",
+        "Field",
+        "File",
+        "Cell"
+      ],
+      "answer": 0,
+      "explanation": "A record is one complete row in a database table, holding all the related fields for a single item, such as one student. A field is a single column, such as name or age, and a file is a collection of related records."
+    },
+    {
+      "id": "waec-digital-technology-032",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "In a school database, every student is given an admission number that no two students share. What is the role of this admission number?",
+      "options": [
+        "It is the name of the database",
+        "It is a primary key that uniquely identifies each student record",
+        "It is a password for the database",
+        "It is the name of the table",
+        "It is the total number of students"
+      ],
+      "answer": 1,
+      "explanation": "A primary key is a field whose value is unique for every record, so it can be used to identify one record without confusion. The admission number serves this purpose because no two students have the same one."
+    },
+    {
+      "id": "waec-digital-technology-033",
+      "year": "2025",
+      "topic": "Data Handling",
+      "text": "A teacher wants to find how many students scored at least 50 marks in a spreadsheet range. Which function should she use?",
+      "options": [
+        "AVERAGE",
+        "COUNTIF",
+        "MAX",
+        "SUM",
+        "MIN"
+      ],
+      "answer": 1,
+      "explanation": "COUNTIF counts only the cells in a range that meet a given condition, such as scoring at least 50. SUM adds values, AVERAGE finds the mean, and MAX and MIN return the largest and smallest values."
+    },
+    {
+      "id": "waec-digital-technology-034",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "What is an algorithm?",
+      "options": [
+        "A computer virus that damages files",
+        "An error message shown by a computer",
+        "A programming language",
+        "A type of computer hardware",
+        "A step-by-step procedure for solving a problem"
+      ],
+      "answer": 4,
+      "explanation": "An algorithm is a clear, ordered set of steps that, when followed, solves a particular problem or completes a task. It is written before coding so the programmer knows exactly what the program must do."
+    },
+    {
+      "id": "waec-digital-technology-035",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "In a flowchart, which shape is used to show a decision point where the flow can branch in two directions?",
+      "options": [
+        "Circle",
+        "Parallelogram",
+        "Oval",
+        "Rectangle",
+        "Diamond"
+      ],
+      "answer": 4,
+      "explanation": "A diamond represents a decision, such as a yes-or-no question, from which the flowchart branches along different paths. A rectangle shows a process, an oval shows start or stop, and a parallelogram shows input or output."
+    },
+    {
+      "id": "waec-digital-technology-036",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "In programming, what is a variable?",
+      "options": [
+        "A fixed value that never changes",
+        "A named storage location whose value can change while the program runs",
+        "A printed copy of the program",
+        "A type of computer monitor",
+        "An error in a program"
+      ],
+      "answer": 1,
+      "explanation": "A variable is a named place in memory that holds a value which the program can read and change as it runs, such as a score that increases during a game. A value that never changes is called a constant."
+    },
+    {
+      "id": "waec-digital-technology-037",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "Consider the loop: total = 0; FOR i = 1 TO 5; total = total + i; END FOR. What is the value of total after the loop finishes?",
+      "options": [
+        "10",
+        "15",
+        "25",
+        "12",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "The loop adds each value of i from 1 to 5 to total in turn: 0 + 1 = 1, then + 2 = 3, then + 3 = 6, then + 4 = 10, then + 5 = 15, so total ends at 15."
+    },
+    {
+      "id": "waec-digital-technology-038",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "A program contains this logic: IF age >= 18 THEN display Adult ELSE display Minor. If the user enters 16, what will the program display?",
+      "options": [
+        "Adult",
+        "16",
+        "Error",
+        "18",
+        "Minor"
+      ],
+      "answer": 4,
+      "explanation": "The condition age >= 18 is false when age is 16, because 16 is less than 18, so the program follows the ELSE branch and displays Minor."
+    },
+    {
+      "id": "waec-digital-technology-039",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "Study the pseudocode: X = 3; Y = X * 4; Y = Y - 2. What is the final value of Y?",
+      "options": [
+        "6",
+        "14",
+        "10",
+        "8",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "First X is set to 3, then Y becomes 3 times 4, which is 12, and finally 2 is subtracted from Y, giving 12 - 2, which is 10."
+    },
+    {
+      "id": "waec-digital-technology-040",
+      "year": "2025",
+      "topic": "Programming Concepts",
+      "text": "Which of the following is a programming language?",
+      "options": [
+        "Python",
+        "JPEG",
+        "USB",
+        "HTTP",
+        "HTML"
+      ],
+      "answer": 0,
+      "explanation": "Python is a general-purpose programming language used to write programs with variables, loops and conditions. HTML is a markup language for web pages, JPEG is an image format, HTTP is a web protocol, and USB is a hardware connection standard."
+    },
+    {
+      "id": "waec-digital-technology-041",
+      "year": "2025",
+      "topic": "Digital Safety and Security",
+      "text": "Which of the following is the strongest password?",
+      "options": [
+        "password123",
+        "qwerty",
+        "12345678",
+        "Tr@il#2025!Run",
+        "adiela1989"
+      ],
+      "answer": 3,
+      "explanation": "A strong password is long and mixes upper-case and lower-case letters with digits and symbols, making it hard to guess or crack by trial. The other passwords are short, common, or based on a name and birth year, all of which are easy to guess."
+    },
+    {
+      "id": "waec-digital-technology-042",
+      "year": "2025",
+      "topic": "Digital Safety and Security",
+      "text": "What is phishing?",
+      "options": [
+        "A way to speed up the internet",
+        "A fraudulent message that tricks people into revealing passwords or bank details",
+        "A type of computer hardware",
+        "A method of backing up files",
+        "Catching fish with a computer program"
+      ],
+      "answer": 1,
+      "explanation": "Phishing is a scam in which criminals send fake emails or messages pretending to be a trusted bank or company, hoping the victim will click a link and enter private details on a fake website."
+    },
+    {
+      "id": "waec-digital-technology-043",
+      "year": "2025",
+      "topic": "Digital Safety and Security",
+      "text": "Which type of malware locks a victim's files and demands payment before they can be opened again?",
+      "options": [
+        "Ransomware",
+        "Virus",
+        "Spyware",
+        "Worm",
+        "Adware"
+      ],
+      "answer": 0,
+      "explanation": "Ransomware encrypts the victim's files so they cannot be used and then demands a ransom payment for the key to unlock them. A virus attaches to files, a worm spreads by itself, spyware secretly watches the user, and adware shows unwanted adverts."
+    },
+    {
+      "id": "waec-digital-technology-044",
+      "year": "2025",
+      "topic": "Digital Safety and Security",
+      "text": "What is the main function of a firewall?",
+      "options": [
+        "To increase the size of the hard disk",
+        "To store backup copies of files",
+        "To remove dust from the computer",
+        "To print documents safely",
+        "To monitor and control incoming and outgoing network traffic"
+      ],
+      "answer": 4,
+      "explanation": "A firewall inspects network traffic against a set of rules and blocks connections that are not allowed, protecting the computer or network from unauthorised access. It does not store backups, clean hardware or add storage space."
+    },
+    {
+      "id": "waec-digital-technology-045",
+      "year": "2025",
+      "topic": "Digital Safety and Security",
+      "text": "Two-factor authentication protects an account by requiring",
+      "options": [
+        "a password plus a second proof of identity, such as a code sent to the user's phone",
+        "two email addresses for one account",
+        "the user to log in twice with the same password",
+        "two different usernames",
+        "two passwords of the same type"
+      ],
+      "answer": 0,
+      "explanation": "Two-factor authentication combines something the user knows, such as a password, with something the user has, such as a phone that receives a one-time code. An attacker who steals only the password still cannot log in without the second factor."
+    },
+    {
+      "id": "waec-digital-technology-046",
+      "year": "2025",
+      "topic": "Artificial Intelligence Basics",
+      "text": "What is artificial intelligence (AI)?",
+      "options": [
+        "A cable used to connect computers",
+        "A faster type of computer memory",
+        "Technology that enables machines to perform tasks that normally need human intelligence",
+        "A program that only stores files",
+        "A robot that can only repeat one fixed movement"
+      ],
+      "answer": 2,
+      "explanation": "Artificial intelligence is the branch of computing that builds systems able to do tasks normally requiring human intelligence, such as recognising speech, understanding language, seeing patterns in images and making decisions."
+    },
+    {
+      "id": "waec-digital-technology-047",
+      "year": "2025",
+      "topic": "Artificial Intelligence Basics",
+      "text": "In machine learning, how does a computer system improve its performance on a task?",
+      "options": [
+        "By being given a bigger screen",
+        "By having its power cable replaced",
+        "By deleting all its stored data",
+        "By running only one program at a time",
+        "By learning patterns from large amounts of data and examples"
+      ],
+      "answer": 4,
+      "explanation": "Machine learning systems are trained on large sets of data and examples, from which they detect patterns and adjust their behaviour, so their predictions get better as they see more data. They do not improve through hardware changes such as a bigger screen."
+    },
+    {
+      "id": "waec-digital-technology-048",
+      "year": "2025",
+      "topic": "Artificial Intelligence Basics",
+      "text": "A bank uses an AI system trained mostly on loan records from one town to decide loan applications nationwide. What is the main risk in this situation?",
+      "options": [
+        "The system will delete the bank's website",
+        "The system will run out of electricity",
+        "The system will print too many documents",
+        "The system will make the computers heavier",
+        "The system may make biased decisions against applicants from other towns"
+      ],
+      "answer": 4,
+      "explanation": "An AI system learns from its training data, so if that data represents only one town, the system can inherit that bias and treat applicants from elsewhere unfairly. This is why training data must be broad and representative, and AI decisions should be checked by people."
+    },
+    {
+      "id": "waec-digital-technology-049",
+      "year": "2025",
+      "topic": "Digital Citizenship",
+      "text": "What is meant by a digital footprint?",
+      "options": [
+        "The trail of data a person leaves behind when using the internet",
+        "A password written on paper",
+        "A mark left on a touchscreen by a finger",
+        "The size of a computer mouse",
+        "The weight of a laptop computer"
+      ],
+      "answer": 0,
+      "explanation": "A digital footprint is the record of a person's online activity, including posts, photos, comments, searches and purchases. Much of it stays online for a long time, so users should think carefully before sharing personal information."
+    },
+    {
+      "id": "waec-digital-technology-050",
+      "year": "2025",
+      "topic": "Digital Citizenship",
+      "text": "A student receives repeated cruel and insulting messages from a classmate on social media. What is the most responsible action for the student to take?",
+      "options": [
+        "Reply with insults of her own",
+        "Delete her account without telling anyone",
+        "Share the messages publicly to embarrass the sender",
+        "Send the messages to all her friends",
+        "Keep evidence of the messages, block the sender and report the behaviour to a trusted adult or the platform"
+      ],
+      "answer": 4,
+      "explanation": "The safe and responsible response to cyberbullying is to save the messages as evidence, block the sender, and report the behaviour to a trusted adult or to the platform so it can be dealt with. Replying with insults or spreading the messages only makes the situation worse."
+    }
+  ]
+}

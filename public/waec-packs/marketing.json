@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "Marketing begins with finding out what customers need and want, then creating and delivering value that satisfies those needs while the organisation earns a profit.",
+      "id": "waec-marketing-001",
+      "options": [
+        "producing goods in large quantities for sale",
+        "persuading customers to buy whatever is produced",
+        "identifying customer needs and satisfying them profitably",
+        "distributing goods through wholesalers only",
+        "advertising products on radio and television"
+      ],
+      "text": "Marketing is best described as the process of",
+      "topic": "Marketing Concepts",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The marketing concept starts from the customer and works backwards to the product, while the selling concept starts from the existing product and tries to persuade customers to buy it.",
+      "id": "waec-marketing-002",
+      "options": [
+        "focuses on pushing existing products to buyers",
+        "aims only at increasing short-term sales volume",
+        "starts with the needs of the customer rather than the product",
+        "relies mainly on aggressive personal selling",
+        "ignores profit in favour of production efficiency"
+      ],
+      "text": "The marketing concept differs from the selling concept mainly because it",
+      "topic": "Marketing Concepts",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The production concept holds that consumers favour products that are widely available and low in cost, so the firm concentrates on efficient production and wide distribution.",
+      "id": "waec-marketing-003",
+      "options": [
+        "societal marketing concept",
+        "production concept",
+        "marketing concept",
+        "product concept",
+        "holistic marketing concept"
+      ],
+      "text": "A firm that believes customers will buy whatever is available and cheap is practising the",
+      "topic": "Marketing Concepts",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The marketing mix consists of the four controllable tools a firm combines to serve its target market: product, price, place and promotion.",
+      "id": "waec-marketing-004",
+      "options": [
+        "Planning, organising, directing and controlling",
+        "Product, price, place and promotion",
+        "Buying, selling, storing and transporting",
+        "Research, finance, production and personnel",
+        "Segmentation, targeting, positioning and pricing"
+      ],
+      "text": "Which of the following is an element of the marketing mix?",
+      "topic": "Marketing Concepts",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Societal marketing adds a third consideration to customer wants and company profit, namely the long-term well-being of consumers and society, for example by avoiding harmful products and pollution.",
+      "id": "waec-marketing-005",
+      "options": [
+        "the welfare of society as a whole",
+        "the demands of its wholesalers alone",
+        "maximum advertising expenditure",
+        "the lowest possible production cost",
+        "the interests of competitors"
+      ],
+      "text": "The societal marketing concept requires a firm to balance customer satisfaction and profit with",
+      "topic": "Marketing Concepts",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Perception is psychological because it describes how a consumer selects, organises and interprets information to form a view of a product, unlike culture, family, income and occupation which are social, cultural or personal factors.",
+      "id": "waec-marketing-006",
+      "options": [
+        "Family size",
+        "Income level",
+        "Occupation",
+        "Culture",
+        "Perception"
+      ],
+      "text": "Which of the following is a psychological factor influencing consumer behaviour?",
+      "topic": "Consumer Behaviour",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Buying begins when the consumer recognises a gap between the present situation and a desired one, which creates the need that triggers the search for information and the evaluation of choices.",
+      "id": "waec-marketing-007",
+      "options": [
+        "evaluation of alternatives",
+        "purchase decision",
+        "need recognition",
+        "information search",
+        "post-purchase behaviour"
+      ],
+      "text": "The first stage in the consumer buying decision process is",
+      "topic": "Consumer Behaviour",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Reference groups are people whose opinions, values and behaviour influence a consumer, and consumers often copy the brands used by groups they belong to or admire.",
+      "id": "waec-marketing-008",
+      "options": [
+        "reference group",
+        "subculture",
+        "lifestyle",
+        "motive",
+        "personality trait"
+      ],
+      "text": "A consumer who buys a particular brand of toothpaste because friends and colleagues use it is most influenced by a",
+      "topic": "Consumer Behaviour",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Post-purchase dissonance is the doubt or regret a buyer feels after a purchase, especially for expensive or important items, when wondering whether another choice would have been better.",
+      "id": "waec-marketing-009",
+      "options": [
+        "searches for information before buying",
+        "compares prices before choosing a shop",
+        "feels doubt or regret after making a purchase",
+        "recognises a need for a product",
+        "recommends a product to friends"
+      ],
+      "text": "Post-purchase dissonance occurs when a buyer",
+      "topic": "Consumer Behaviour",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Physiological needs are the basic biological requirements for survival, including food, water, sleep and shelter, and they must be met before higher needs motivate behaviour.",
+      "id": "waec-marketing-010",
+      "options": [
+        "safety need",
+        "physiological need",
+        "social need",
+        "esteem need",
+        "self-actualisation need"
+      ],
+      "text": "According to Maslow's hierarchy of needs, the need for food, water and shelter is classified as a",
+      "topic": "Consumer Behaviour",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Demographic segmentation uses measurable population characteristics such as age, sex, income, occupation and education to divide a market into distinct groups.",
+      "id": "waec-marketing-011",
+      "options": [
+        "geographic segmentation",
+        "psychographic segmentation",
+        "behavioural segmentation",
+        "demographic segmentation",
+        "benefit segmentation"
+      ],
+      "text": "Dividing a market into groups based on age, gender, income and education is known as",
+      "topic": "Market Segmentation",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Geographic segmentation divides a market by location, such as region, climate, town or country, because tastes and needs often differ from one area to another.",
+      "id": "waec-marketing-012",
+      "options": [
+        "psychographic segmentation",
+        "demographic segmentation",
+        "geographic segmentation",
+        "behavioural segmentation",
+        "product segmentation"
+      ],
+      "text": "A soft-drink company that sells different flavours in the north and south of a country is using",
+      "topic": "Market Segmentation",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Psychographic segmentation groups buyers by lifestyle, personality, attitudes and values, which helps marketers appeal to how people live and what they believe.",
+      "id": "waec-marketing-013",
+      "options": [
+        "demographic segmentation",
+        "psychographic segmentation",
+        "geographic segmentation",
+        "behavioural segmentation",
+        "socio-economic segmentation"
+      ],
+      "text": "Segmenting consumers according to their lifestyles, values and personality is called",
+      "topic": "Market Segmentation",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Behavioural segmentation groups buyers by their knowledge, attitude, use or response to a product, and usage rate divides buyers into light, medium and heavy users.",
+      "id": "waec-marketing-014",
+      "options": [
+        "Rate of product usage",
+        "Religion of the buyer",
+        "Age of the buyer",
+        "Place of residence",
+        "Level of education"
+      ],
+      "text": "Which of the following is a behavioural basis for segmenting a market?",
+      "topic": "Market Segmentation",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Concentrated marketing, also called niche marketing, focuses all effort on one narrow segment, allowing a small firm to serve that segment better than larger competitors.",
+      "id": "waec-marketing-015",
+      "options": [
+        "serves the whole market with one marketing mix",
+        "targets several segments with different mixes",
+        "ignores differences between buyers",
+        "focuses on one segment with a single marketing mix",
+        "sells only through one channel"
+      ],
+      "text": "Concentrated marketing is a strategy in which a firm",
+      "topic": "Market Segmentation",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The marketing definition of a product is broad and covers tangible goods, intangible services, ideas, places and people offered to satisfy a need or want.",
+      "id": "waec-marketing-016",
+      "options": [
+        "physical goods only",
+        "durable goods only",
+        "branded goods only",
+        "goods, services, ideas and persons",
+        "goods sold in shops only"
+      ],
+      "text": "In marketing, a product is defined as anything offered to a market to satisfy a need or want, including",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Branding gives a product a name, sign or symbol that identifies its maker and sets it apart from competing products, helping buyers recognise and remember it.",
+      "id": "waec-marketing-017",
+      "options": [
+        "reduce the cost of production",
+        "identify a product and distinguish it from competitors",
+        "increase the weight of a product",
+        "replace advertising completely",
+        "make packaging unnecessary"
+      ],
+      "text": "The main purpose of branding is to",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "When a brand name or symbol is registered, it becomes a trade mark, giving the owner exclusive legal rights to its use and protection against imitation.",
+      "id": "waec-marketing-018",
+      "options": [
+        "label",
+        "brand mark",
+        "trade mark",
+        "patent",
+        "copyright"
+      ],
+      "text": "A brand name that is legally registered and protected by law is called a",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Packaging protects the product from damage, spoilage and contamination during storage and transport, and its design and labelling also attract buyers and communicate information.",
+      "id": "waec-marketing-019",
+      "options": [
+        "Increasing the price of competing goods",
+        "Eliminating the need for branding",
+        "Reducing the quantity in each pack",
+        "Protecting the product and promoting it",
+        "Replacing the middleman"
+      ],
+      "text": "Which of the following is a function of packaging?",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The product life cycle begins with introduction, when the new product is launched, sales are low, costs are high and promotion is needed to create awareness.",
+      "id": "waec-marketing-020",
+      "options": [
+        "introduction stage",
+        "maturity stage",
+        "decline stage",
+        "growth stage",
+        "saturation stage"
+      ],
+      "text": "The first stage of the product life cycle is the",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In the growth stage, buyers accept the product, sales climb quickly, profits improve and competitors begin to enter the market.",
+      "id": "waec-marketing-021",
+      "options": [
+        "fall rapidly",
+        "stay constant with no competition",
+        "remain at zero",
+        "decline because of heavy losses",
+        "rise rapidly as more buyers accept the product"
+      ],
+      "text": "During the growth stage of the product life cycle, sales and profits",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In decline, sales and profits fall, so a firm may harvest by cutting costs and support, or withdraw the product and replace it with a newer offering.",
+      "id": "waec-marketing-022",
+      "options": [
+        "increase production without limit",
+        "harvest or withdraw the product",
+        "raise advertising to launch levels",
+        "ignore falling sales completely",
+        "introduce the product as if it were new"
+      ],
+      "text": "An appropriate strategy for a product in the decline stage is to",
+      "topic": "Product",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Price is the amount of money a buyer pays to obtain a product, and it is the only element of the marketing mix that generates revenue.",
+      "id": "waec-marketing-023",
+      "options": [
+        "cost of producing it",
+        "discount given on it",
+        "profit made on it",
+        "amount of money charged for it",
+        "tax paid on it"
+      ],
+      "text": "The price of a product is the",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Penetration pricing sets a low opening price to encourage rapid adoption, build market share quickly and discourage competitors from entering.",
+      "id": "waec-marketing-024",
+      "options": [
+        "high initial price to recover costs quickly",
+        "price that changes every day",
+        "price equal to competitors at all times",
+        "price based only on production cost",
+        "low initial price to attract many buyers quickly"
+      ],
+      "text": "Penetration pricing involves setting a",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Skimming sets a high initial price to earn maximum revenue from buyers willing to pay more, which works when the product is distinctive, demand is strong and competition is limited.",
+      "id": "waec-marketing-025",
+      "options": [
+        "a basic necessity with many substitutes",
+        "priced below its production cost",
+        "sold only in rural markets",
+        "already in the decline stage",
+        "unique with few competitors and eager early buyers"
+      ],
+      "text": "Price skimming is most suitable when a new product is",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Cost-plus pricing adds a standard percentage or amount of profit to the total cost of making and selling the product to arrive at the selling price.",
+      "id": "waec-marketing-026",
+      "options": [
+        "setting price below cost to gain share",
+        "copying the price of the market leader",
+        "charging what buyers say they will pay",
+        "adding a mark-up to the cost of production",
+        "following government-fixed prices only"
+      ],
+      "text": "Under cost-plus pricing, the selling price is determined by",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Psychological pricing uses prices just below a round figure so buyers perceive the price as significantly lower, even though the difference is small.",
+      "id": "waec-marketing-027",
+      "options": [
+        "penetration pricing",
+        "cost-plus pricing",
+        "psychological pricing",
+        "competitive pricing",
+        "discriminatory pricing"
+      ],
+      "text": "Charging ₦999 instead of ₦1,000 for a product is an example of",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Trade discounts are granted to wholesalers and retailers to compensate them for performing functions such as buying in bulk, storing, transporting and selling to final buyers.",
+      "id": "waec-marketing-028",
+      "options": [
+        "final consumers who buy in small quantities",
+        "buyers who pay after six months",
+        "middlemen for performing distribution functions",
+        "customers who complain about quality",
+        "government agencies only"
+      ],
+      "text": "A trade discount is a reduction in price given to",
+      "topic": "Pricing",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The promotion mix consists of advertising, personal selling, sales promotion, public relations and direct marketing, while warehousing belongs to physical distribution.",
+      "id": "waec-marketing-029",
+      "options": [
+        "Advertising",
+        "Personal selling",
+        "Warehousing",
+        "Public relations",
+        "Sales promotion"
+      ],
+      "text": "Which of the following is NOT an element of the promotion mix?",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Advertising is paid communication by an identified sponsor, delivered through mass media such as television, radio and newspapers without direct personal contact with the buyer.",
+      "id": "waec-marketing-030",
+      "options": [
+        "unpaid publicity by journalists",
+        "free and presented face to face",
+        "limited to personal selling only",
+        "done only by salesmen in shops",
+        "paid, non-personal and presented through mass media"
+      ],
+      "text": "Advertising is a form of promotion that is",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "AIDA stands for attention, interest, desire and action, the sequence by which promotion first attracts the buyer, builds interest and desire, and finally leads to purchase.",
+      "id": "waec-marketing-031",
+      "options": [
+        "advertising, interest, demand and action",
+        "advertising, information, distribution and action",
+        "attention, information, decision and acceptance",
+        "awareness, information, distribution and adoption",
+        "awareness, interest, desire and action"
+      ],
+      "text": "The AIDA model describes the stages a buyer passes through as",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Personal selling allows a salesperson to explain features, demonstrate use and answer questions, which suits complex, high-value or made-to-order products.",
+      "id": "waec-marketing-032",
+      "options": [
+        "cheap, standardised and sold in large quantities",
+        "bought on impulse at supermarkets",
+        "sold only through vending machines",
+        "technical, expensive and requiring explanation",
+        "advertised widely on television"
+      ],
+      "text": "Personal selling is most appropriate for products that are",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Prospecting comes first because the salesperson must identify and qualify potential customers before approaching them, presenting the product and closing the sale.",
+      "id": "waec-marketing-033",
+      "options": [
+        "closing the sale",
+        "handling objections",
+        "demonstrating the product",
+        "prospecting for customers",
+        "following up after the sale"
+      ],
+      "text": "The first step in the personal selling process is",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Sales promotion covers short-term incentives designed to encourage quicker or larger purchases, including samples, coupons, discounts, premiums and contests.",
+      "id": "waec-marketing-034",
+      "options": [
+        "advertising",
+        "personal selling",
+        "public relations",
+        "direct marketing",
+        "sales promotion"
+      ],
+      "text": "Free samples, coupons, price-off packs and contests are examples of",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Public relations builds and maintains goodwill between the organisation and its publics, including customers, the press, government and the community, through favourable publicity and communication.",
+      "id": "waec-marketing-035",
+      "options": [
+        "selling directly to individual customers",
+        "building a favourable image of the firm with the public",
+        "giving price discounts to retailers",
+        "transporting goods to consumers",
+        "setting the price of products"
+      ],
+      "text": "Public relations in marketing is mainly concerned with",
+      "topic": "Promotion",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The channel is the path or chain of intermediaries, such as wholesalers, agents and retailers, through which ownership and physical goods pass from producer to final consumer.",
+      "id": "waec-marketing-036",
+      "options": [
+        "warehouse where goods are stored",
+        "place where goods are manufactured",
+        "method of advertising a product",
+        "process of fixing the price of goods",
+        "route through which goods move from producer to consumer"
+      ],
+      "text": "A distribution channel is the",
+      "topic": "Distribution",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Wholesalers buy in large quantities from producers and break bulk into smaller lots that retailers can afford to buy and stock.",
+      "id": "waec-marketing-037",
+      "options": [
+        "Selling in small quantities to final consumers",
+        "Consuming the product",
+        "Manufacturing the product",
+        "Fixing the retail price by law",
+        "Breaking bulk for retailers"
+      ],
+      "text": "Which of the following is a function of the wholesaler?",
+      "topic": "Distribution",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Retailers buy from wholesalers or producers and sell in small quantities directly to final consumers for personal or household use.",
+      "id": "waec-marketing-038",
+      "options": [
+        "directly to final consumers",
+        "in bulk to other traders",
+        "only to manufacturers",
+        "to wholesalers for resale",
+        "abroad for export"
+      ],
+      "text": "A retailer is a middleman who sells goods",
+      "topic": "Distribution",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Intensive distribution places a product, usually a convenience good, in every available outlet so buyers can find it with minimum effort.",
+      "id": "waec-marketing-039",
+      "options": [
+        "in only one exclusive outlet",
+        "in a few selected outlets",
+        "in as many outlets as possible",
+        "only through direct selling",
+        "only in the producer's own shop"
+      ],
+      "text": "Intensive distribution is a strategy in which a product is made available",
+      "topic": "Distribution",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Exclusive distribution grants one dealer the sole right to sell in an area, which suits high-value, prestige products where control over image and service matters.",
+      "id": "waec-marketing-040",
+      "options": [
+        "bread and soft drinks",
+        "newspapers and magazines",
+        "salt and matches",
+        "luxury cars and designer goods",
+        "common household soap"
+      ],
+      "text": "Exclusive distribution is most suitable for",
+      "topic": "Distribution",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Marketing research collects and analyses data about markets, customers and competitors so managers can make better marketing decisions and reduce uncertainty.",
+      "id": "waec-marketing-041",
+      "options": [
+        "solve marketing problems and aid decisions",
+        "increase production capacity only",
+        "replace the sales force",
+        "fix prices by law",
+        "reduce the number of products"
+      ],
+      "text": "Marketing research is the systematic gathering and analysis of information to",
+      "topic": "Marketing Research",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Primary data is original information gathered directly for the problem at hand, for example through surveys, interviews or observation, unlike secondary data already collected for another purpose.",
+      "id": "waec-marketing-042",
+      "options": [
+        "secondary data",
+        "historical data",
+        "internal data",
+        "primary data",
+        "published data"
+      ],
+      "text": "Data collected for the first time for a specific marketing problem is known as",
+      "topic": "Marketing Research",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Secondary data already exists in published form, such as government statistics, trade journals and company records, while questionnaires, interviews, observation and focus groups collect fresh primary data.",
+      "id": "waec-marketing-043",
+      "options": [
+        "A government statistical publication",
+        "An interview with retailers",
+        "A questionnaire administered to shoppers",
+        "An observation of buyers in a shop",
+        "A focus group discussion"
+      ],
+      "text": "Which of the following is a source of secondary data?",
+      "topic": "Marketing Research",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Research must start by clearly defining the problem and objectives, because the problem determines what data is needed and how it should be collected and analysed.",
+      "id": "waec-marketing-044",
+      "options": [
+        "define the research problem",
+        "analyse the data",
+        "collect the data",
+        "prepare the report",
+        "select the sample"
+      ],
+      "text": "The first step in the marketing research process is to",
+      "topic": "Marketing Research",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The sales manager plans sales activities, sets targets, recruits and trains the sales force, assigns territories and supervises performance to achieve sales objectives.",
+      "id": "waec-marketing-045",
+      "options": [
+        "manufacture the product",
+        "recruit, train and supervise salespeople",
+        "fix government taxes",
+        "audit the company accounts",
+        "design the factory layout"
+      ],
+      "text": "One of the main functions of a sales manager is to",
+      "topic": "Sales Management",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A sales territory is a specific area, group of customers or market segment allocated to a salesperson, so that coverage is organised and no customer is neglected or duplicated.",
+      "id": "waec-marketing-046",
+      "options": [
+        "the factory where goods are made",
+        "a defined geographical area assigned to a salesperson",
+        "the head office of a firm",
+        "a warehouse for finished goods",
+        "the market where goods are sold wholesale"
+      ],
+      "text": "A sales territory is",
+      "topic": "Sales Management",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The micro-environment consists of forces close to the firm that affect its ability to serve customers, namely suppliers, intermediaries, competitors, customers and the public.",
+      "id": "waec-marketing-047",
+      "options": [
+        "technology and culture",
+        "suppliers, competitors and customers",
+        "government policy and inflation",
+        "population and climate",
+        "laws and political stability"
+      ],
+      "text": "The micro-environment of a firm includes",
+      "topic": "Marketing Environment",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Inflation belongs to the economic environment because it affects income, purchasing power, costs and demand, and marketers must adjust pricing and product strategies in response.",
+      "id": "waec-marketing-048",
+      "options": [
+        "economic environment",
+        "technological environment",
+        "natural environment",
+        "cultural environment",
+        "political environment"
+      ],
+      "text": "A rise in the general price level that reduces consumers' purchasing power is an example of a factor in the",
+      "topic": "Marketing Environment",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Services are intangible because they have no physical form, so buyers cannot inspect or try them before purchase and must rely on reputation, evidence and trust.",
+      "id": "waec-marketing-049",
+      "options": [
+        "cannot be seen, touched or tasted before purchase",
+        "can be stored for future sale",
+        "are always produced before consumption",
+        "can be owned like goods",
+        "are identical each time they are provided"
+      ],
+      "text": "Intangibility of services means that services",
+      "topic": "Services Marketing",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Inseparability means production and consumption occur together, with the customer often present while the service is delivered, as in a haircut or a classroom lesson.",
+      "id": "waec-marketing-050",
+      "options": [
+        "returned to the seller if unsatisfactory",
+        "separated from the person providing it",
+        "stored in a warehouse before sale",
+        "identical regardless of who provides it",
+        "produced and consumed at the same time"
+      ],
+      "text": "Inseparability in services marketing means that a service is",
+      "topic": "Services Marketing",
+      "year": "2025"
+    }
+  ],
+  "subject": "Marketing",
+  "version": 1
+}

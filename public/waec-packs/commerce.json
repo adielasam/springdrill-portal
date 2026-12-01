@@ -1,0 +1,756 @@
+{
+  "subject": "Commerce",
+  "version": 1,
+  "questions": [
+    {
+      "id": "waec-commerce-001",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "Which of the following is classified as an aid to trade?",
+      "options": [
+        "Manufacturing",
+        "Farming",
+        "Advertising",
+        "Consumption",
+        "Production"
+      ],
+      "answer": 2,
+      "explanation": "Advertising is an aid to trade because it informs and persuades consumers about goods and services, helping producers to sell what they make. Manufacturing and farming are production activities, while consumption is the use of goods by final consumers."
+    },
+    {
+      "id": "waec-commerce-002",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "A trader who buys goods in large quantities from producers and sells them in smaller quantities to retailers is",
+      "options": [
+        "A retailer",
+        "A consumer",
+        "A hawker",
+        "A travelling agent",
+        "A wholesaler"
+      ],
+      "answer": 4,
+      "explanation": "A wholesaler buys goods in large quantities from producers, breaks the bulk into smaller quantities and sells them to retailers, who in turn sell to final consumers."
+    },
+    {
+      "id": "waec-commerce-003",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "Which retail outlet sells a wide variety of goods under one roof, with each type of goods sold in a separate department?",
+      "options": [
+        "A department store",
+        "A kiosk",
+        "A market stall",
+        "A hawker's tray",
+        "A supermarket"
+      ],
+      "answer": 0,
+      "explanation": "A department store is a large retail shop divided into departments, with each department selling a different type of goods under one roof and under one management."
+    },
+    {
+      "id": "waec-commerce-004",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "Which of the following is an example of visible trade?",
+      "options": [
+        "Banking services sold abroad",
+        "Insurance services sold abroad",
+        "Shipping services sold abroad",
+        "Export of cocoa beans",
+        "Tourism earnings"
+      ],
+      "answer": 3,
+      "explanation": "Visible trade is trade in tangible goods that can be seen and touched, such as cocoa beans. Banking, insurance, shipping and tourism are services, so trade in them is invisible trade."
+    },
+    {
+      "id": "waec-commerce-005",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "A country is said to have a favourable balance of trade when",
+      "options": [
+        "The value of its imports is greater than the value of its exports",
+        "The value of its exports is greater than the value of its imports",
+        "Its exports and imports are equal in value",
+        "It exports only manufactured goods",
+        "It imports only raw materials"
+      ],
+      "answer": 1,
+      "explanation": "A favourable balance of trade arises when the value of a country's visible exports exceeds the value of its visible imports over a given period."
+    },
+    {
+      "id": "waec-commerce-006",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "In home trade, the term breaking the bulk means",
+      "options": [
+        "Buying goods on credit and selling them for cash",
+        "Buying goods abroad and selling them at home",
+        "Buying goods from retailers and selling them to consumers",
+        "Buying goods in small quantities and selling them in bulk",
+        "Buying goods in bulk and selling them in small quantities"
+      ],
+      "answer": 4,
+      "explanation": "Breaking the bulk is a function of the wholesaler, who buys goods in large quantities from producers and sells them in smaller quantities that retailers can handle."
+    },
+    {
+      "id": "waec-commerce-007",
+      "year": "2025",
+      "topic": "Trade",
+      "text": "Which of the following is a major disadvantage of trade by barter?",
+      "options": [
+        "It requires a double coincidence of wants",
+        "It uses money as a medium of exchange",
+        "It allows goods to be stored easily",
+        "It makes the value of goods easy to measure",
+        "It encourages specialisation"
+      ],
+      "answer": 0,
+      "explanation": "Trade by barter requires a double coincidence of wants: each trader must have what the other wants, at the same time and in the right quantity, which makes exchange difficult."
+    },
+    {
+      "id": "waec-commerce-008",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "Which of the following is a feature of a sole proprietorship?",
+      "options": [
+        "Its shares are sold to the general public",
+        "Its liability is limited to the capital contributed",
+        "It is owned and controlled by one person",
+        "It must publish its accounts annually",
+        "It has a separate legal personality from its owner"
+      ],
+      "answer": 2,
+      "explanation": "A sole proprietorship is owned, controlled and managed by one person, who provides the capital, takes the decisions and bears all the risks of the business alone."
+    },
+    {
+      "id": "waec-commerce-009",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "What is the maximum number of partners allowed in an ordinary partnership?",
+      "options": [
+        "2",
+        "7",
+        "10",
+        "20",
+        "50"
+      ],
+      "answer": 3,
+      "explanation": "An ordinary partnership is limited by law to a maximum of twenty partners. A business association of more than twenty persons formed for profit must register as a company."
+    },
+    {
+      "id": "waec-commerce-010",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "Which document states the terms agreed upon by the partners in a partnership business?",
+      "options": [
+        "Memorandum of association",
+        "Partnership deed",
+        "Articles of association",
+        "Certificate of incorporation",
+        "Prospectus"
+      ],
+      "answer": 1,
+      "explanation": "The partnership deed is the written agreement among partners. It states the capital contributed by each partner, the profit-sharing ratio, the duties of each partner and the duration of the partnership."
+    },
+    {
+      "id": "waec-commerce-011",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "Which of the following is true of a private limited company?",
+      "options": [
+        "It cannot offer its shares to the general public",
+        "It can offer its shares to the general public",
+        "It must have at least fifty members",
+        "Its shares are freely transferable on the stock exchange",
+        "It must publish a prospectus before trading"
+      ],
+      "answer": 0,
+      "explanation": "A private limited company is restricted by law from inviting the general public to subscribe for its shares, and the transfer of its shares is also restricted."
+    },
+    {
+      "id": "waec-commerce-012",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "Which of the following is a feature of a public limited company?",
+      "options": [
+        "It restricts the transfer of its shares",
+        "It has a maximum of fifty members",
+        "It is managed by a sole proprietor",
+        "It cannot raise capital from the public",
+        "It can invite the public to subscribe for its shares"
+      ],
+      "answer": 4,
+      "explanation": "A public limited company can invite members of the general public to subscribe for its shares, usually by issuing a prospectus, and its shares may be traded on the stock exchange."
+    },
+    {
+      "id": "waec-commerce-013",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "How is voting conducted in a co-operative society?",
+      "options": [
+        "Voting by the amount of capital contributed",
+        "One share, one vote",
+        "One member, one vote",
+        "Voting by seniority of membership",
+        "Voting by the board of directors only"
+      ],
+      "answer": 2,
+      "explanation": "A co-operative society is controlled democratically, with each member having one vote regardless of the number of shares held or the amount of capital contributed."
+    },
+    {
+      "id": "waec-commerce-014",
+      "year": "2025",
+      "topic": "Business Organisation",
+      "text": "What does limited liability mean for the shareholders of a company?",
+      "options": [
+        "Shareholders are liable for all the debts of the company",
+        "The company cannot be sued in its own name",
+        "The directors are personally liable for company debts",
+        "Shareholders can lose only the amount they invested in the company",
+        "The company must pay its debts from the directors' private property"
+      ],
+      "answer": 3,
+      "explanation": "Limited liability means that a shareholder can lose no more than the amount invested in shares of the company; personal property cannot be taken to settle the debts of the company."
+    },
+    {
+      "id": "waec-commerce-015",
+      "year": "2025",
+      "topic": "Marketing",
+      "text": "Which of the following is an element of the marketing mix?",
+      "options": [
+        "Profit",
+        "Product",
+        "Personnel",
+        "Production",
+        "Procurement"
+      ],
+      "answer": 1,
+      "explanation": "The marketing mix consists of the four Ps: product, price, place and promotion. These are the controllable tools a firm uses to satisfy the needs of its target market."
+    },
+    {
+      "id": "waec-commerce-016",
+      "year": "2025",
+      "topic": "Marketing",
+      "text": "Market segmentation involves",
+      "options": [
+        "Selling the same product to every consumer",
+        "Fixing one price for all consumers",
+        "Producing goods without studying consumers",
+        "Advertising a product in all media",
+        "Dividing a market into groups of consumers with similar needs"
+      ],
+      "answer": 4,
+      "explanation": "Market segmentation is the division of a large market into smaller groups of consumers who share similar needs, tastes or buying habits, so that each group can be served more effectively."
+    },
+    {
+      "id": "waec-commerce-017",
+      "year": "2025",
+      "topic": "Marketing",
+      "text": "What is the main purpose of market research?",
+      "options": [
+        "To find out the needs and preferences of consumers",
+        "To fix the price of a product without consulting buyers",
+        "To reduce the quality of goods produced",
+        "To avoid advertising completely",
+        "To sell goods only to wholesalers"
+      ],
+      "answer": 0,
+      "explanation": "Market research is the systematic gathering of information about consumers, their needs, preferences and buying habits, so that a firm can produce and sell goods that satisfy them."
+    },
+    {
+      "id": "waec-commerce-018",
+      "year": "2025",
+      "topic": "Marketing",
+      "text": "What is the main purpose of branding a product?",
+      "options": [
+        "It increases the weight of the product",
+        "It reduces the cost of raw materials",
+        "It eliminates the need for advertising",
+        "It helps consumers to identify and distinguish a product from those of competitors",
+        "It makes the product perishable"
+      ],
+      "answer": 3,
+      "explanation": "Branding gives a product a name, sign or symbol that identifies it and distinguishes it from the products of competitors, helping consumers to recognise and choose it again."
+    },
+    {
+      "id": "waec-commerce-019",
+      "year": "2025",
+      "topic": "Marketing",
+      "text": "Which of the following is the longest channel of distribution?",
+      "options": [
+        "Producer to consumer",
+        "Producer to retailer to consumer",
+        "Producer to wholesaler to retailer to consumer",
+        "Producer to wholesaler to consumer",
+        "Producer to agent to consumer"
+      ],
+      "answer": 2,
+      "explanation": "The channel from producer to wholesaler to retailer to consumer is the longest because the goods pass through two middlemen before reaching the final consumer."
+    },
+    {
+      "id": "waec-commerce-020",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "Which of the following is a function of money?",
+      "options": [
+        "It is used only by banks",
+        "It cannot be used to settle debts",
+        "It loses all value when saved",
+        "It is acceptable only within one town",
+        "It serves as a store of value"
+      ],
+      "answer": 4,
+      "explanation": "Money serves as a store of value because it can be saved and kept for future use without losing its purchasing power quickly, unlike perishable goods."
+    },
+    {
+      "id": "waec-commerce-021",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "Which of the following is a function of a central bank?",
+      "options": [
+        "It accepts deposits from the general public",
+        "It issues currency",
+        "It grants loans to individual traders",
+        "It sells goods to consumers",
+        "It collects taxes for the government"
+      ],
+      "answer": 1,
+      "explanation": "The central bank is the sole authority allowed to issue currency notes and coins in a country. Commercial banks accept deposits from the public and grant loans."
+    },
+    {
+      "id": "waec-commerce-022",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "Which of the following is a major function of a commercial bank?",
+      "options": [
+        "Accepting deposits from the public",
+        "It issues currency notes",
+        "It controls the money supply",
+        "It acts as lender of last resort",
+        "It fixes the exchange rate"
+      ],
+      "answer": 0,
+      "explanation": "A major function of a commercial bank is to accept deposits from the public, which it keeps safe and uses as a basis for granting loans and overdrafts to customers."
+    },
+    {
+      "id": "waec-commerce-023",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "What is the effect of crossing a cheque?",
+      "options": [
+        "It can be cashed over the counter by the bearer",
+        "It is valid only for one day",
+        "It does not require the signature of the drawer",
+        "It must be paid into a bank account and cannot be cashed over the counter",
+        "It can be used without a bank account"
+      ],
+      "answer": 3,
+      "explanation": "Crossing a cheque with two parallel lines means that it cannot be cashed over the counter; it must be paid into the bank account of the payee, which makes it safer if it is lost or stolen."
+    },
+    {
+      "id": "waec-commerce-024",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "A bearer cheque is",
+      "options": [
+        "A cheque that must be paid into a named account only",
+        "A cheque that has expired",
+        "A cheque payable to whoever presents it for payment",
+        "A cheque drawn without sufficient funds",
+        "A cheque signed by the bank manager"
+      ],
+      "answer": 2,
+      "explanation": "A bearer cheque is payable to whoever presents it at the bank for payment, since it does not name a specific payee and can be transferred by mere delivery."
+    },
+    {
+      "id": "waec-commerce-025",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "Under a hire purchase agreement, ownership of the goods passes to the buyer",
+      "options": [
+        "As soon as the buyer takes delivery of the goods",
+        "After the buyer has paid the deposit only",
+        "Before the buyer signs the agreement",
+        "When the seller advertises the goods",
+        "After the buyer has paid the final instalment"
+      ],
+      "answer": 4,
+      "explanation": "Under hire purchase, the buyer takes possession of the goods and pays by instalments, but ownership remains with the seller until the final instalment is paid."
+    },
+    {
+      "id": "waec-commerce-026",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "A retailer buys goods listed at ₦10,000 and is allowed a trade discount of 10%. How much does he pay for the goods?",
+      "options": [
+        "₦1,000",
+        "₦9,000",
+        "₦10,000",
+        "₦11,000",
+        "₦9,500"
+      ],
+      "answer": 1,
+      "explanation": "The trade discount is 10% of ₦10,000, which is ₦1,000. The amount payable is therefore ₦10,000 less ₦1,000, giving ₦9,000."
+    },
+    {
+      "id": "waec-commerce-027",
+      "year": "2025",
+      "topic": "Finance and Banking",
+      "text": "A salesman is paid a commission of 5% on all sales. How much commission will he earn on sales of ₦200,000?",
+      "options": [
+        "₦10,000",
+        "₦2,000",
+        "₦5,000",
+        "₦20,000",
+        "₦40,000"
+      ],
+      "answer": 0,
+      "explanation": "The commission is 5% of ₦200,000. Five per cent of ₦200,000 is ₦10,000, so the salesman earns ₦10,000."
+    },
+    {
+      "id": "waec-commerce-028",
+      "year": "2025",
+      "topic": "Insurance",
+      "text": "The amount of money paid by the insured to the insurer in return for insurance cover is called",
+      "options": [
+        "Dividend",
+        "Commission",
+        "Interest",
+        "Premium",
+        "Bonus"
+      ],
+      "answer": 3,
+      "explanation": "The premium is the amount of money the insured pays to the insurer, usually at regular intervals, in exchange for the promise to pay compensation if the insured event occurs."
+    },
+    {
+      "id": "waec-commerce-029",
+      "year": "2025",
+      "topic": "Insurance",
+      "text": "The principle of indemnity in insurance states that",
+      "options": [
+        "The insured makes a profit from the loss suffered",
+        "The insurer pays more than the value of the loss",
+        "The insured is restored to the financial position he was in before the loss",
+        "The insured is paid double the value of the loss",
+        "The insurer keeps the premium and pays nothing"
+      ],
+      "answer": 2,
+      "explanation": "The principle of indemnity requires the insurer to restore the insured to the financial position occupied before the loss, without allowing any profit from the loss. It applies to general insurance rather than life assurance."
+    },
+    {
+      "id": "waec-commerce-030",
+      "year": "2025",
+      "topic": "Insurance",
+      "text": "What does insurable interest mean?",
+      "options": [
+        "The insurer must be a friend of the insured",
+        "The insured must be related to the insurer",
+        "The insured must pay the premium in advance every year",
+        "The insurer must own the property insured",
+        "The insured must stand to lose financially if the insured event occurs"
+      ],
+      "answer": 4,
+      "explanation": "Insurable interest means that the insured would suffer a financial loss if the property or life insured were lost or damaged, and would benefit financially from its continued safety."
+    },
+    {
+      "id": "waec-commerce-031",
+      "year": "2025",
+      "topic": "Insurance",
+      "text": "The principle of utmost good faith requires that",
+      "options": [
+        "The insurer may hide the terms of the policy",
+        "Both parties must disclose all material facts honestly",
+        "The insured may conceal facts about the risk",
+        "The insurer must pay claims without investigation",
+        "The insured need not disclose previous losses"
+      ],
+      "answer": 1,
+      "explanation": "Utmost good faith requires both the insured and the insurer to disclose all material facts about the risk honestly. Concealing an important fact can make the contract void."
+    },
+    {
+      "id": "waec-commerce-032",
+      "year": "2025",
+      "topic": "Insurance",
+      "text": "Marine insurance provides cover for",
+      "options": [
+        "Goods in transit by sea",
+        "Life of the insured",
+        "Buildings against fire",
+        "Motor vehicles against accidents",
+        "Crops against drought"
+      ],
+      "answer": 0,
+      "explanation": "Marine insurance covers goods and vessels against loss or damage while in transit by sea, including loss from sinking, collision and other perils of the sea."
+    },
+    {
+      "id": "waec-commerce-033",
+      "year": "2025",
+      "topic": "Transport",
+      "text": "Which of the following is an advantage of road transport over rail transport?",
+      "options": [
+        "It is the fastest means of transport",
+        "It can carry goods across oceans",
+        "It provides door-to-door delivery",
+        "It is the cheapest for heavy goods over long distances",
+        "It does not need roads"
+      ],
+      "answer": 2,
+      "explanation": "Road transport offers door-to-door delivery: goods can be collected from the seller and delivered directly to the buyer's premises without changing to another means of transport."
+    },
+    {
+      "id": "waec-commerce-034",
+      "year": "2025",
+      "topic": "Transport",
+      "text": "Rail transport is most suitable for carrying",
+      "options": [
+        "Perishable goods needing very fast delivery",
+        "Small parcels to scattered addresses",
+        "Goods crossing oceans",
+        "Light valuable goods",
+        "Heavy and bulky goods over long distances"
+      ],
+      "answer": 4,
+      "explanation": "Rail transport is economical for moving heavy and bulky goods over long distances, because a train can carry very large loads at a low cost per tonne."
+    },
+    {
+      "id": "waec-commerce-035",
+      "year": "2025",
+      "topic": "Transport",
+      "text": "Which of the following is an advantage of air transport?",
+      "options": [
+        "It is the cheapest means of transport",
+        "It is the fastest means of transport",
+        "It can carry heavy bulky goods cheaply",
+        "It delivers goods from door to door",
+        "It is not affected by weather"
+      ],
+      "answer": 1,
+      "explanation": "Air transport is the fastest means of transport, which makes it suitable for perishable goods and light, valuable items that must arrive quickly."
+    },
+    {
+      "id": "waec-commerce-036",
+      "year": "2025",
+      "topic": "Transport",
+      "text": "Which of the following is most suitably transported by pipeline?",
+      "options": [
+        "Timber",
+        "Motor cars",
+        "Fresh fish",
+        "Crude oil",
+        "Furniture"
+      ],
+      "answer": 3,
+      "explanation": "Pipelines are used to move liquids and gases over long distances. Crude oil is pumped through pipelines from oil fields to refineries and export terminals."
+    },
+    {
+      "id": "waec-commerce-037",
+      "year": "2025",
+      "topic": "Communication",
+      "text": "What is the main role of communication in trade?",
+      "options": [
+        "It enables buyers and sellers to exchange information about goods and prices",
+        "It stores goods until they are needed",
+        "It moves goods from one place to another",
+        "It provides cover against loss of goods",
+        "It grants credit to buyers"
+      ],
+      "answer": 0,
+      "explanation": "Communication links buyers and sellers by transmitting information about goods, prices and orders, enabling trade to take place between people in different places."
+    },
+    {
+      "id": "waec-commerce-038",
+      "year": "2025",
+      "topic": "Communication",
+      "text": "Which of the following is an advantage of electronic mail over postal mail?",
+      "options": [
+        "It transports physical goods",
+        "It stores goods in a warehouse",
+        "It delivers written messages almost instantly at low cost",
+        "It insures goods in transit",
+        "It provides door-to-door delivery"
+      ],
+      "answer": 2,
+      "explanation": "Electronic mail delivers written messages almost instantly and at very low cost, whereas postal mail takes days to arrive and charges postage for each letter."
+    },
+    {
+      "id": "waec-commerce-039",
+      "year": "2025",
+      "topic": "Communication",
+      "text": "What is the main advantage of sending a letter by registered post?",
+      "options": [
+        "It is delivered faster than a telegram",
+        "It carries goods of any weight free of charge",
+        "It does not require postage stamps",
+        "It can be sent without an address",
+        "It provides proof of posting and compensation if the item is lost"
+      ],
+      "answer": 4,
+      "explanation": "Registered post gives the sender proof of posting, and the postal service pays compensation if the letter is lost or damaged, because the item is recorded at every stage."
+    },
+    {
+      "id": "waec-commerce-040",
+      "year": "2025",
+      "topic": "Warehousing",
+      "text": "Which of the following is a function of warehousing?",
+      "options": [
+        "It manufactures goods for sale",
+        "It ensures a regular supply of goods by storing them until needed",
+        "It advertises goods to consumers",
+        "It transports goods to buyers",
+        "It fixes the prices of goods"
+      ],
+      "answer": 1,
+      "explanation": "Warehousing stores goods until they are needed, ensuring a regular supply to the market, preventing shortages and helping to stabilise prices."
+    },
+    {
+      "id": "waec-commerce-041",
+      "year": "2025",
+      "topic": "Warehousing",
+      "text": "What is a bonded warehouse used for?",
+      "options": [
+        "Goods are sold directly to consumers",
+        "Goods are manufactured for export",
+        "Perishable goods are frozen for sale",
+        "Imported goods are stored under customs control until duty is paid",
+        "Goods are insured free of charge"
+      ],
+      "answer": 3,
+      "explanation": "A bonded warehouse is licensed by the customs authorities for storing imported goods on which duty has not yet been paid. The duty is paid when the goods are removed for sale."
+    },
+    {
+      "id": "waec-commerce-042",
+      "year": "2025",
+      "topic": "Warehousing",
+      "text": "A warehouse fitted with refrigeration facilities for keeping perishable goods fresh is a",
+      "options": [
+        "Cold storage warehouse",
+        "Bonded warehouse",
+        "General warehouse",
+        "Wholesale warehouse",
+        "Open yard"
+      ],
+      "answer": 0,
+      "explanation": "A cold storage warehouse is fitted with refrigeration that keeps temperatures low, so perishable goods such as fish and meat remain fresh until they are sold."
+    },
+    {
+      "id": "waec-commerce-043",
+      "year": "2025",
+      "topic": "Advertising",
+      "text": "Advertising can best be defined as",
+      "options": [
+        "Free publicity given to a product in the news",
+        "Personal selling by a salesman to a customer",
+        "A paid form of non-personal presentation and promotion of goods",
+        "The display of goods in a shop window only",
+        "A discount offered to bulk buyers"
+      ],
+      "answer": 2,
+      "explanation": "Advertising is a paid, non-personal form of presenting and promoting goods, services or ideas through the mass media, such as television, radio and newspapers."
+    },
+    {
+      "id": "waec-commerce-044",
+      "year": "2025",
+      "topic": "Advertising",
+      "text": "What is the main purpose of advertising?",
+      "options": [
+        "To manufacture goods cheaply",
+        "To store goods until prices rise",
+        "To transport goods to retailers",
+        "To insure goods against loss",
+        "To inform and persuade consumers to buy a product"
+      ],
+      "answer": 4,
+      "explanation": "The main purpose of advertising is to inform consumers about a product and persuade them to buy it, thereby increasing sales for the producer."
+    },
+    {
+      "id": "waec-commerce-045",
+      "year": "2025",
+      "topic": "Advertising",
+      "text": "Which advertising medium combines sound, pictures and motion?",
+      "options": [
+        "Radio",
+        "Television",
+        "Newspaper",
+        "Billboard",
+        "Handbill"
+      ],
+      "answer": 1,
+      "explanation": "Television combines sound, moving pictures and colour, so it can demonstrate a product in use and appeal to both the eyes and the ears of the audience."
+    },
+    {
+      "id": "waec-commerce-046",
+      "year": "2025",
+      "topic": "Consumer Protection",
+      "text": "Which agency in Nigeria is responsible for controlling the quality of food and drugs?",
+      "options": [
+        "Standard Organisation of Nigeria",
+        "Federal Competition and Consumer Protection Commission",
+        "Nigeria Customs Service",
+        "National Agency for Food and Drug Administration and Control",
+        "Central Bank of Nigeria"
+      ],
+      "answer": 3,
+      "explanation": "The National Agency for Food and Drug Administration and Control regulates the manufacture, importation, distribution and sale of food, drugs, cosmetics and related products in Nigeria."
+    },
+    {
+      "id": "waec-commerce-047",
+      "year": "2025",
+      "topic": "Consumer Protection",
+      "text": "A consumer who buys a faulty electric iron is entitled to a refund or a replacement under",
+      "options": [
+        "The right to seek redress",
+        "The right to safety",
+        "The right to be informed",
+        "The right to choose",
+        "The right to be heard"
+      ],
+      "answer": 0,
+      "explanation": "The right to seek redress entitles a consumer to compensation, repair, replacement or refund when goods bought are faulty or services are unsatisfactory."
+    },
+    {
+      "id": "waec-commerce-048",
+      "year": "2025",
+      "topic": "Business Documents",
+      "text": "Which document is sent by a seller to a buyer stating the goods supplied, their prices and the total amount payable?",
+      "options": [
+        "A receipt",
+        "A cheque",
+        "An invoice",
+        "A credit note",
+        "An order form"
+      ],
+      "answer": 2,
+      "explanation": "An invoice is prepared by the seller and sent to the buyer. It lists the goods supplied, the price of each item and the total amount the buyer has to pay."
+    },
+    {
+      "id": "waec-commerce-049",
+      "year": "2025",
+      "topic": "Business Documents",
+      "text": "Which document acknowledges that payment has been received for goods supplied?",
+      "options": [
+        "An invoice",
+        "A debit note",
+        "A delivery note",
+        "A quotation",
+        "A receipt"
+      ],
+      "answer": 4,
+      "explanation": "A receipt is issued by the seller when payment is received. It acknowledges the amount paid and serves as proof of payment for the buyer."
+    },
+    {
+      "id": "waec-commerce-050",
+      "year": "2025",
+      "topic": "Business Documents",
+      "text": "A document issued by a seller to a buyer when goods are returned or the buyer has been overcharged is",
+      "options": [
+        "A debit note",
+        "A credit note",
+        "An invoice",
+        "A receipt",
+        "A cheque"
+      ],
+      "answer": 1,
+      "explanation": "A credit note is issued by a seller when goods are returned or the buyer was overcharged. It reduces the amount the buyer owes, whereas a debit note increases it."
+    }
+  ]
+}

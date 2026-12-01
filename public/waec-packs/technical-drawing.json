@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "The stock of the T-square slides against the edge of the drawing board while its blade guides the pencil, producing accurate horizontal lines and serving as a base for the set squares.",
+      "id": "waec-technical-drawing-001",
+      "options": [
+        "French curve",
+        "Divider",
+        "T-square",
+        "Protractor",
+        "Compass"
+      ],
+      "text": "Which instrument, used against the straight edge of a drawing board, is the standard tool for drawing horizontal lines?",
+      "topic": "Drawing Instruments",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The 45-degree set square is a right-angled isosceles triangle, so its angles are a right angle and two equal angles of 45 degrees each.",
+      "id": "waec-technical-drawing-002",
+      "options": [
+        "90 degrees, 60 degrees and 30 degrees",
+        "120 degrees, 30 degrees and 30 degrees",
+        "60 degrees, 60 degrees and 60 degrees",
+        "90 degrees, 45 degrees and 45 degrees",
+        "90 degrees, 50 degrees and 40 degrees"
+      ],
+      "text": "What are the three internal angles of a 45-degree set square?",
+      "topic": "Drawing Instruments",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The divider has two sharp steel points, so it can lift a distance from a rule, step it off along a line, and divide a line into equal parts without drawing any line itself.",
+      "id": "waec-technical-drawing-003",
+      "options": [
+        "Divider",
+        "Protractor",
+        "French curve",
+        "T-square",
+        "Compass"
+      ],
+      "text": "Which instrument is most suitable for transferring a measured distance from a scale rule to a drawing, and for dividing a line into equal parts?",
+      "topic": "Drawing Instruments",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The French curve is a template with many different curved edges, so the draughtsman selects the part of its edge that matches the plotted points and draws a smooth non-circular curve through them.",
+      "id": "waec-technical-drawing-004",
+      "options": [
+        "Compass",
+        "Set square",
+        "Divider",
+        "Protractor",
+        "French curve"
+      ],
+      "text": "Which instrument is used to draw a smooth irregular curve through a series of plotted points that do not lie on a circular arc?",
+      "topic": "Drawing Instruments",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The compass has one fixed point at the centre and a pencil or pen point that can be set to any chosen radius, so it draws circles and arcs of any size within its range.",
+      "id": "waec-technical-drawing-005",
+      "options": [
+        "Scale rule",
+        "T-square",
+        "Set square",
+        "Compass",
+        "Protractor"
+      ],
+      "text": "Which instrument is used to draw circles and arcs of different radii, and to mark off distances along an arc?",
+      "topic": "Drawing Instruments",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Hidden edges are shown with short, evenly spaced dashes in a thin line, so that the reader can see the internal shape of the object without mistaking the edges for visible outlines.",
+      "id": "waec-technical-drawing-006",
+      "options": [
+        "Short dashed line",
+        "Thin continuous line",
+        "Thick continuous line",
+        "Wavy line",
+        "Thin chain line"
+      ],
+      "text": "Which line type is used to show the edges of a part that are present but hidden behind the visible surfaces of an object?",
+      "topic": "Line Types",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The centre line is a thin long-and-short dash chain line drawn through the centre of a circular feature or along an axis of symmetry, marking the centre or axis that other features are measured from.",
+      "id": "waec-technical-drawing-007",
+      "options": [
+        "To indicate the axis of symmetry or the centre of a circle or cylinder",
+        "To give the size of a feature",
+        "To show a surface that has been broken away",
+        "To show the outline of a visible surface",
+        "To show where a section has been cut"
+      ],
+      "text": "What is the purpose of a centre line in a technical drawing?",
+      "topic": "Line Types",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Visible outlines and edges are drawn with a thick continuous line, which is heavier than all other lines on the drawing so that the shape of the object stands out clearly.",
+      "id": "waec-technical-drawing-008",
+      "options": [
+        "Thin line with arrowheads",
+        "Thick continuous line",
+        "Thin continuous line",
+        "Thin chain line",
+        "Short dashed line"
+      ],
+      "text": "Which line type shows the visible outline and the visible edges of an object?",
+      "topic": "Line Types",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Construction lines are very thin, light lines drawn during the working out of a construction; they guide the construction and are not part of the finished outline, so they are left faint or erased.",
+      "id": "waec-technical-drawing-009",
+      "options": [
+        "To show the final outline of the finished object",
+        "To form the light preliminary lines from which the required figure is built up",
+        "To give the dimension of a feature",
+        "To show a hidden edge inside the object",
+        "To indicate the material of the object"
+      ],
+      "text": "What is a construction line used for in geometric construction?",
+      "topic": "Line Types",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The cutting plane line is a thick long-and-short dash line with arrowheads at its ends; it marks where the imaginary cut is made and the arrows show the direction from which the section is viewed.",
+      "id": "waec-technical-drawing-010",
+      "options": [
+        "Extension line",
+        "Centre line",
+        "Dimension line",
+        "Cutting plane line",
+        "Leader line"
+      ],
+      "text": "Which line indicates the plane along which an object is imagined to be cut in order to show its internal features in a sectional view?",
+      "topic": "Line Types",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Arcs of equal radius centred on the two ends meet at two points that are each equally distant from both ends, so the line joining those points cuts the given line at its midpoint and at right angles to it.",
+      "id": "waec-technical-drawing-011",
+      "options": [
+        "The tangent to the given line",
+        "The perpendicular bisector of the given line",
+        "A circle with the given line as its diameter",
+        "A line parallel to the given line",
+        "A line at 30 degrees to the given line"
+      ],
+      "text": "To bisect a given straight line, arcs of equal radius are drawn from each end of the line. What do the two points where these arcs intersect define?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The interior angles of any polygon add up to 180 degrees multiplied by the number of sides minus two, so a hexagon has 720 degrees in total and each of its six equal interior angles is 120 degrees.",
+      "id": "waec-technical-drawing-012",
+      "options": [
+        "108 degrees",
+        "135 degrees",
+        "90 degrees",
+        "120 degrees",
+        "60 degrees"
+      ],
+      "text": "What is the interior angle of a regular hexagon?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The tangent touches a circle at one point only, and the radius to that point of contact is always at right angles to the tangent, which is the defining property used to construct tangents.",
+      "id": "waec-technical-drawing-013",
+      "options": [
+        "The line is equal in length to the radius",
+        "The line is perpendicular to the radius",
+        "The line is parallel to the radius",
+        "The line is at 45 degrees to the radius",
+        "The line passes through the centre of the circle"
+      ],
+      "text": "A straight line touches a circle at exactly one point. What is the relationship between this line and the radius drawn to the point of contact?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "An arc centred on the vertex cuts both arms at points equally distant from the vertex, and equal arcs centred on those two points meet on the bisector, so the line from the vertex through that meeting point divides the angle into two equal parts.",
+      "id": "waec-technical-drawing-014",
+      "options": [
+        "Joining the ends of the two arms of the angle",
+        "Drawing the perpendicular from the vertex to the opposite side",
+        "Drawing an arc from the vertex and then equal arcs from the two points where it cuts the arms, joined back to the vertex",
+        "Drawing a circle centred on the vertex with any radius",
+        "Drawing a line parallel to one arm of the angle"
+      ],
+      "text": "Which construction divides a given angle into two equal angles?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Every point at a fixed distance from a given point lies on the circumference of a circle centred on that point, with the fixed distance as the radius.",
+      "id": "waec-technical-drawing-015",
+      "options": [
+        "A circle",
+        "A parabola",
+        "A square",
+        "An ellipse",
+        "A straight line"
+      ],
+      "text": "The locus of a point that moves so that it is always the same distance from a fixed point is which figure?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Any point on the perpendicular bisector of the segment joining two fixed points is equally distant from both points, and every point equally distant from both points lies on that bisector.",
+      "id": "waec-technical-drawing-016",
+      "options": [
+        "The line joining the two points",
+        "The tangent to a circle through the two points",
+        "The perpendicular bisector of the line joining the two points",
+        "A line at 45 degrees to the line joining the two points",
+        "A line through one point parallel to the other"
+      ],
+      "text": "The locus of a point that is always equally distant from two fixed points is which line?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Stepping off the radius of a circle around its circumference divides it into six equal arcs, because each chord equal to the radius subtends 60 degrees at the centre and six times 60 degrees completes the circle.",
+      "id": "waec-technical-drawing-017",
+      "options": [
+        "Twice the radius of the circle",
+        "One third of the circumference",
+        "Half the radius of the circle",
+        "The radius of the circle",
+        "The diameter of the circle"
+      ],
+      "text": "A circle is to be divided into six equal parts using only a compass and a straight edge. What radius should be stepped off around the circumference?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Walking once around any polygon turns through one complete revolution, so the exterior angles of every polygon, regular or irregular, always add up to 360 degrees.",
+      "id": "waec-technical-drawing-018",
+      "options": [
+        "720 degrees",
+        "270 degrees",
+        "540 degrees",
+        "180 degrees",
+        "360 degrees"
+      ],
+      "text": "What is the sum of the exterior angles of any polygon, however many sides it has?",
+      "topic": "Geometric Construction",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In first-angle projection the object is imagined in the first quadrant and the view from above is projected downwards, so the plan appears below the front view on the drawing sheet.",
+      "id": "waec-technical-drawing-019",
+      "options": [
+        "Superimposed on the front view",
+        "Below the front view",
+        "To the left of the front view",
+        "To the right of the front view",
+        "Above the front view"
+      ],
+      "text": "In first-angle projection, where is the plan (top view) placed in relation to the front view?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In third-angle projection the view from above is projected onto a plane above the object and then unfolded upwards, so the plan appears above the front view on the drawing sheet.",
+      "id": "waec-technical-drawing-020",
+      "options": [
+        "Above the front view",
+        "Superimposed on the front view",
+        "To the left of the front view, below the side view",
+        "Below the front view",
+        "Behind the front view"
+      ],
+      "text": "In third-angle projection, where is the plan (top view) placed in relation to the front view?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The front elevation looks at the object square-on from the front, so the horizontal extent seen is the length and the vertical extent seen is the height, while the depth runs away from the viewer and is not shown.",
+      "id": "waec-technical-drawing-021",
+      "options": [
+        "Height and depth only",
+        "Breadth and height",
+        "Length and breadth",
+        "Breadth and thickness only",
+        "Length and height"
+      ],
+      "text": "Which two dimensions of an object are shown in its front elevation?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The plan looks down on the object from above, so it shows the horizontal length and the breadth from front to back, while the height is the vertical dimension that the plan cannot show.",
+      "id": "waec-technical-drawing-022",
+      "options": [
+        "Breadth and height",
+        "Length and breadth",
+        "Height and diameter",
+        "Height and breadth",
+        "Length and height"
+      ],
+      "text": "Which two dimensions of an object are shown in its plan view?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Orthographic projection uses parallel projectors that meet the plane of projection at right angles, which is why the projected view keeps the true shape of faces that are parallel to the plane.",
+      "id": "waec-technical-drawing-023",
+      "options": [
+        "45 degrees",
+        "60 degrees",
+        "30 degrees",
+        "90 degrees",
+        "120 degrees"
+      ],
+      "text": "In orthographic projection, the projectors from the object to the plane of projection are parallel to each other and at what angle to the plane?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Looking at the object from the side shows its breadth from front to back as the horizontal dimension and its height as the vertical dimension, while the length runs away from the viewer.",
+      "id": "waec-technical-drawing-024",
+      "options": [
+        "Length and diameter",
+        "Length and height",
+        "Breadth and length",
+        "Breadth and height",
+        "Length and breadth"
+      ],
+      "text": "A side (end) view of an object shows which two dimensions?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Dashed hidden lines record edges that are present inside or behind the object but are obscured from the viewing direction, allowing the reader to understand the complete shape from the outside views alone.",
+      "id": "waec-technical-drawing-025",
+      "options": [
+        "To indicate the material of the object",
+        "To show where the object should be cut",
+        "To show the dimensions of the object",
+        "To make the drawing look more detailed",
+        "To show edges that exist but cannot be seen from that direction, so the internal shape can be understood"
+      ],
+      "text": "Why are hidden details shown with dashed lines in an orthographic view, rather than being left out entirely?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In first-angle projection each view is placed on the opposite side from where it is seen, so the view from the left is projected through the object and appears on the right of the front view.",
+      "id": "waec-technical-drawing-026",
+      "options": [
+        "On the right of the front view",
+        "Below the front view",
+        "On the left of the front view",
+        "On top of the front view",
+        "Above the front view"
+      ],
+      "text": "In first-angle projection, the view seen from the left-hand side of the object is placed on which side of the front view?",
+      "topic": "Orthographic Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The three isometric axes are spaced evenly around a point, dividing the full 360 degrees into three equal parts, so each pair of axes meets at 120 degrees.",
+      "id": "waec-technical-drawing-027",
+      "options": [
+        "180 degrees",
+        "90 degrees",
+        "120 degrees",
+        "60 degrees",
+        "135 degrees"
+      ],
+      "text": "In an isometric drawing, what is the angle between any two of the three isometric axes?",
+      "topic": "Isometric Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The two receding isometric axes slope upwards from the horizontal at 30 degrees on each side, while the third axis is vertical, giving the characteristic three-dimensional appearance.",
+      "id": "waec-technical-drawing-028",
+      "options": [
+        "90 degrees",
+        "15 degrees",
+        "30 degrees",
+        "60 degrees",
+        "45 degrees"
+      ],
+      "text": "In an isometric drawing, at what angle are the two receding axes drawn to the horizontal?",
+      "topic": "Isometric Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The circle tilted away from the viewer in isometric projection is foreshortened unequally in different directions, so its outline becomes an ellipse whose axes lie along and across the isometric plane.",
+      "id": "waec-technical-drawing-029",
+      "options": [
+        "A straight line",
+        "A square",
+        "An ellipse",
+        "A circle of the same size",
+        "A triangle"
+      ],
+      "text": "A circle lying in a plane parallel to one of the isometric planes appears in an isometric view as which shape?",
+      "topic": "Isometric Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The true isometric projection shortens every edge to about 0.816 of its true length, while an isometric drawing keeps the true lengths along the isometric axes for convenience, making the drawing slightly larger than the projection.",
+      "id": "waec-technical-drawing-030",
+      "options": [
+        "There is no difference between them",
+        "The projection uses true lengths and the drawing uses foreshortened lengths",
+        "The projection is drawn at 45 degrees and the drawing at 30 degrees",
+        "The projection shows only one face and the drawing shows three faces",
+        "The projection uses foreshortened lengths and the drawing uses true lengths along the axes"
+      ],
+      "text": "What is the difference between an isometric projection and an isometric drawing of the same object?",
+      "topic": "Isometric Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "An isometric view looks at a corner of the block from above, so the top face and the two side faces meeting at that corner are all visible at the same time.",
+      "id": "waec-technical-drawing-031",
+      "options": [
+        "Four faces",
+        "Two faces",
+        "Six faces",
+        "One face",
+        "Three faces"
+      ],
+      "text": "How many faces of a rectangular block can be seen at once in a normal isometric view?",
+      "topic": "Isometric Projection",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The cutting plane line marks where the imaginary cut is made, and its end arrows point in the direction from which the remaining part is looked at to draw the sectional view.",
+      "id": "waec-technical-drawing-032",
+      "options": [
+        "The scale of the drawing",
+        "The thickness of the material",
+        "The direction in which the section is viewed",
+        "The type of material cut",
+        "The position of the centre line"
+      ],
+      "text": "What do the arrows at the ends of a cutting plane line show?",
+      "topic": "Sections and Sectioning",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Hatching consists of thin parallel lines, usually at 45 degrees, drawn across every surface that the cutting plane passes through, distinguishing cut solid material from empty space and uncut surfaces.",
+      "id": "waec-technical-drawing-033",
+      "options": [
+        "Hidden edges behind the cut surface",
+        "Centre lines of holes",
+        "Hatching, showing that the material has been cut through",
+        "Dimension lines",
+        "The outline of the part removed"
+      ],
+      "text": "In a sectional view, what do the thin diagonal lines drawn across the cut surfaces represent?",
+      "topic": "Sections and Sectioning",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The full section imagines the cutting plane passing completely through the object and the front half removed, so the whole of the internal detail along that plane is exposed in the sectional view.",
+      "id": "waec-technical-drawing-034",
+      "options": [
+        "Through one quarter of the object",
+        "Entirely through the object",
+        "Only through a single hole",
+        "Only through the outer surface",
+        "Halfway through the object"
+      ],
+      "text": "In a full section, how far does the cutting plane pass through the object?",
+      "topic": "Sections and Sectioning",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The half section is used for symmetrical objects: one half of the view is drawn in section to show the inside, while the other half is left as an external view to show the outside, divided along a centre line.",
+      "id": "waec-technical-drawing-035",
+      "options": [
+        "A section of the top half only, with the bottom half omitted",
+        "One half of the view in section and the other half as an ordinary external view",
+        "The whole object cut in half and both halves shown in section",
+        "Only the external view of the object",
+        "A section taken at an angle through the object"
+      ],
+      "text": "In a half section, what does the sectional view show?",
+      "topic": "Sections and Sectioning",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Adjacent cut parts are hatched in opposite directions, or with clearly different spacings, so the reader can tell where one separate part ends and the next begins even though both are cut by the same plane.",
+      "id": "waec-technical-drawing-036",
+      "options": [
+        "Only one part is hatched and the other is left blank",
+        "The hatching lines are drawn in opposite directions or at different spacings",
+        "Both parts are hatched with identical lines in the same direction",
+        "Both parts are left without hatching",
+        "The hatching is drawn vertically on both parts"
+      ],
+      "text": "When two adjacent parts are both shown cut in the same sectional view, how is their hatching normally distinguished?",
+      "topic": "Sections and Sectioning",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The scale of 1:2 is a reduction scale in which one unit on the drawing represents two units on the real object, so every drawn length is half the true length.",
+      "id": "waec-technical-drawing-037",
+      "options": [
+        "The drawing is the same as full size",
+        "The drawing is two times smaller than the scale rule",
+        "The drawing is one tenth of full size",
+        "The drawing is half full size",
+        "The drawing is twice full size"
+      ],
+      "text": "A drawing is made to a scale of 1:2. What does this mean?",
+      "topic": "Scales",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The scale of 2:1 is an enlargement scale in which two units on the drawing represent one unit on the object, so a 15 mm edge is drawn at twice its length, which is 30 mm.",
+      "id": "waec-technical-drawing-038",
+      "options": [
+        "7.5 mm long",
+        "45 mm long",
+        "30 mm long",
+        "15 mm long",
+        "150 mm long"
+      ],
+      "text": "A small component is drawn to a scale of 2:1. How does a 15 mm edge of the component appear on the drawing?",
+      "topic": "Scales",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Full size means the drawing is exactly the same size as the object, which is written as a ratio of one to one.",
+      "id": "waec-technical-drawing-039",
+      "options": [
+        "10:1",
+        "1:10",
+        "1:2",
+        "2:1",
+        "1:1"
+      ],
+      "text": "What is a full-size scale written as?",
+      "topic": "Scales",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "At a scale of 1:50, one unit on the drawing represents fifty units in reality, so 20 mm on the drawing represents 20 multiplied by 50, which is 1000 mm.",
+      "id": "waec-technical-drawing-040",
+      "options": [
+        "2000 mm",
+        "100 mm",
+        "250 mm",
+        "500 mm",
+        "1000 mm"
+      ],
+      "text": "A building plan is drawn to a scale of 1:50. A wall that measures 20 mm on the drawing has what true length?",
+      "topic": "Scales",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The dimension line is a thin line drawn between extension lines with an arrowhead at each end touching the extension lines, and the measurement figure is placed on or just above it.",
+      "id": "waec-technical-drawing-041",
+      "options": [
+        "Centre line",
+        "Cutting plane line",
+        "Dimension line",
+        "Extension line",
+        "Leader line"
+      ],
+      "text": "Which line carries the arrowheads and the measurement figure that give the size of a feature?",
+      "topic": "Dimensioning",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Extension lines are thin lines drawn from the feature outwards with a small gap from the outline, so that the dimension line and its arrowheads can be placed outside the view without obscuring the object.",
+      "id": "waec-technical-drawing-042",
+      "options": [
+        "To show the size of the feature being measured",
+        "To show a hidden edge",
+        "To indicate the centre of a circle",
+        "To join the title block to the drawing",
+        "To extend the outline of the feature outwards so the dimension line can be placed clear of the view"
+      ],
+      "text": "What is the purpose of an extension line in dimensioning?",
+      "topic": "Dimensioning",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In the aligned system each dimension figure is written along its dimension line, so figures on horizontal lines read from the bottom and figures on vertical lines read from the right-hand side of the sheet.",
+      "id": "waec-technical-drawing-043",
+      "options": [
+        "All figures are placed horizontally so they are read from the bottom of the sheet",
+        "All figures are placed vertically on the left of the sheet",
+        "All figures are placed inside the outline of the object",
+        "All figures are placed along the direction of their dimension lines so they are read from the bottom or the right-hand side of the sheet",
+        "All figures are placed in the title block"
+      ],
+      "text": "In the aligned system of dimensioning, how are dimension figures placed?",
+      "topic": "Dimensioning",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The diameter is the straight distance across a circle through its centre, so its dimension line passes through the centre with arrowheads at opposite points on the circumference, and the figure states the full width across the circle.",
+      "id": "waec-technical-drawing-044",
+      "options": [
+        "By measuring only half the circle",
+        "By a dimension line drawn through the centre with arrowheads touching opposite sides of the circle",
+        "By giving the circumference of the circle",
+        "By giving the radius from the centre to the circumference",
+        "By giving the area of the circle"
+      ],
+      "text": "How is the diameter of a circle normally dimensioned on a technical drawing?",
+      "topic": "Dimensioning",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Each dimension is given only once, in the view that shows the feature most clearly, because repeating a dimension in another view can cause confusion if the two figures ever disagree.",
+      "id": "waec-technical-drawing-045",
+      "options": [
+        "The size should be written only in the title block",
+        "The size should be given twice, once in the front view and once in the plan",
+        "The size should be left out and estimated by the reader",
+        "The size should be given in every view where the feature appears",
+        "The size should be given only once, in the view where it is clearest"
+      ],
+      "text": "Which dimensioning rule should be followed when the same size is shown in more than one view of an object?",
+      "topic": "Dimensioning",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Single-stroke upright capital letters are formed with one stroke per line, giving uniform, legible characters that remain clear when a drawing is reduced or reproduced.",
+      "id": "waec-technical-drawing-046",
+      "options": [
+        "Italic printed text",
+        "Lower-case joined handwriting",
+        "Cursive handwriting",
+        "Single-stroke upright capital letters",
+        "Ornamental Gothic script"
+      ],
+      "text": "Which style of lettering is recommended for notes and titles on technical drawings, because it is clear and easy to read?",
+      "topic": "Drawing Conventions and Lettering",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The title block is the ruled panel, usually at the bottom right of the sheet, that identifies the drawing with its title, scale, date, drawing number and the organisation responsible for it.",
+      "id": "waec-technical-drawing-047",
+      "options": [
+        "The title of the drawing, the scale, the date, the drawing number and the name of the firm or school",
+        "Only the dimensions of the object",
+        "The list of materials and their costs",
+        "The cutting plane and section symbols",
+        "Only the name of the draughtsman"
+      ],
+      "text": "What information is normally found in the title block of a technical drawing?",
+      "topic": "Drawing Conventions and Lettering",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Lower-case letters are drawn smaller than capitals, at about two-thirds of the capital height, with ascenders reaching the capital height and descenders dropping below the base line, which keeps mixed lettering balanced and readable.",
+      "id": "waec-technical-drawing-048",
+      "options": [
+        "Lower-case letters are about two-thirds the height of capital letters",
+        "Lower-case letters are the same height as capital letters",
+        "Lower-case letters are never used on technical drawings",
+        "Lower-case letters are twice the height of capital letters",
+        "Lower-case letters are one quarter the height of capital letters"
+      ],
+      "text": "In freehand lettering on a drawing, what is the usual height of lower-case letters compared with capital letters?",
+      "topic": "Drawing Conventions and Lettering",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The cube has six square faces, so its development is a flat pattern of six equal squares joined along their edges, most commonly drawn as a central square with one square on each of its four sides and one more attached to one of those.",
+      "id": "waec-technical-drawing-049",
+      "options": [
+        "Six squares joined edge to edge, commonly in a cross shape",
+        "Eight squares in two rows of four",
+        "Five squares in a cross",
+        "Twelve squares in a circle",
+        "Four squares in a row"
+      ],
+      "text": "The development (surface layout) of a cube consists of how many squares, and how are they arranged?",
+      "topic": "Developments of Solids",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Unrolling the curved surface of a cylinder gives a rectangle: one side is the height of the cylinder and the other side is the distance around the cylinder, which is its circumference.",
+      "id": "waec-technical-drawing-050",
+      "options": [
+        "A rectangle whose length equals the circumference of the cylinder and whose width equals its height",
+        "A triangle with base equal to the circumference",
+        "A sector of a circle with radius equal to the height",
+        "A square whose side equals the diameter",
+        "A circle with diameter equal to the cylinder height"
+      ],
+      "text": "The development of the curved surface of a right circular cylinder is which shape, and what is its length?",
+      "topic": "Developments of Solids",
+      "year": "2025"
+    }
+  ],
+  "subject": "Technical Drawing",
+  "version": 1
+}

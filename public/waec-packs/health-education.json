@@ -1,0 +1,756 @@
+{
+  "subject": "Health Education",
+  "version": 1,
+  "questions": [
+    {
+      "answer": 2,
+      "explanation": "The World Health Organization defines health broadly to include physical, mental and social well-being, so a person can be free of a diagnosed disease yet still be unhealthy if mental or social well-being is poor.",
+      "id": "waec-health-education-001",
+      "options": [
+        "freedom from pain and physical discomfort only",
+        "the ability to work for long hours without feeling tired",
+        "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity",
+        "being physically fit and able to take part in sports",
+        "the absence of disease or infirmity in the body"
+      ],
+      "text": "According to the World Health Organization, health is best defined as",
+      "topic": "Personal Health",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Faecal-oral diseases spread when germs from faeces reach the mouth, often through contaminated hands. Washing hands with soap after using the toilet and before handling food breaks this chain of transmission.",
+      "id": "waec-health-education-002",
+      "options": [
+        "Wearing clean clothes every day",
+        "Taking a bath twice daily with antiseptic soap",
+        "Washing hands with soap and clean water after using the toilet and before handling food",
+        "Combing the hair regularly to remove dirt",
+        "Brushing the teeth twice daily with fluoride toothpaste"
+      ],
+      "text": "Which of the following practices is most effective in preventing the spread of faecal-oral diseases such as cholera and typhoid fever?",
+      "topic": "Personal Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Brushing removes food particles and plaque from the teeth, while fluoride strengthens tooth enamel and makes it more resistant to acid attack by bacteria, thereby preventing tooth decay and gum disease.",
+      "id": "waec-health-education-003",
+      "options": [
+        "mouth ulcers caused by vitamin deficiency",
+        "bad breath only",
+        "toothache caused by cold drinks",
+        "staining of the teeth by food colouring",
+        "dental caries and gum disease"
+      ],
+      "text": "Regular brushing of the teeth with fluoride toothpaste helps mainly to prevent",
+      "topic": "Personal Health",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "During sleep the body releases growth hormone, repairs tissues and consolidates memory and learning. Adolescents who sleep too little show poor concentration, irritability and slower growth.",
+      "id": "waec-health-education-004",
+      "options": [
+        "allows growth, repair of body tissues and proper functioning of the brain",
+        "makes the adolescent taller than other adolescents",
+        "prevents all forms of communicable disease",
+        "prevents the adolescent from feeling hungry during the day",
+        "reduces the need for food and physical exercise"
+      ],
+      "text": "An adolescent requires about 8 to 10 hours of sleep each night mainly because adequate sleep",
+      "topic": "Personal Health",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Sweat, dirt and dead skin cells accumulate on the skin and provide a good environment for bacteria and fungi. Regular bathing removes them and so prevents body odour and skin infections such as ringworm and boils.",
+      "id": "waec-health-education-005",
+      "options": [
+        "To remove sweat, dirt and micro-organisms from the skin and prevent skin infections and body odour",
+        "To reduce the amount of water the body loses through sweating",
+        "To make the skin fairer and more attractive",
+        "To open the pores so that the body can absorb nutrients from soap",
+        "To prevent the body from feeling cold in hot weather"
+      ],
+      "text": "Which of the following is the most important reason for bathing regularly?",
+      "topic": "Personal Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "When most people in a community are immunized, the disease has few susceptible hosts to spread through, so unimmunized people are indirectly protected. This community-level protection is called herd immunity.",
+      "id": "waec-health-education-006",
+      "options": [
+        "active immunity",
+        "natural immunity",
+        "passive immunity",
+        "herd immunity",
+        "artificial immunity"
+      ],
+      "text": "Immunization of a large proportion of a community protects even those who are not immunized. This protection is known as",
+      "topic": "Community Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Primary health care is the first level of contact between individuals and the health system. It provides essential, affordable and community-based services such as immunization, health education, maternal care and treatment of common diseases.",
+      "id": "waec-health-education-007",
+      "options": [
+        "health care provided only to pregnant women and children under five years",
+        "specialist treatment given only in teaching hospitals",
+        "health care financed entirely by international donor agencies",
+        "emergency treatment given to accident victims on the road",
+        "essential health care made universally accessible to individuals and families in the community at a cost they can afford"
+      ],
+      "text": "Primary health care is best described as",
+      "topic": "Community Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Health education gives people accurate knowledge, changes attitudes and builds skills, so that they can choose healthy behaviours, use health services wisely and prevent disease for themselves and their families.",
+      "id": "waec-health-education-008",
+      "options": [
+        "provide free drugs to all members of the community",
+        "punish people who practise unhygienic habits",
+        "increase the number of hospitals in the community",
+        "replace the work of doctors and nurses in the community",
+        "enable people to make informed decisions and adopt practices that promote their health"
+      ],
+      "text": "The main purpose of health education in a community is to",
+      "topic": "Community Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Regular antenatal visits allow health workers to monitor blood pressure, blood level, foetal growth and other signs, so conditions such as anaemia, pre-eclampsia and infections can be detected and treated before they become dangerous.",
+      "id": "waec-health-education-009",
+      "options": [
+        "prevents the woman from feeling any pain during labour",
+        "guarantees that the baby will be born on the expected date of delivery",
+        "ensures that the baby will be of normal weight at birth",
+        "allows early detection and treatment of complications in the mother and the unborn baby",
+        "removes the need for the woman to eat a balanced diet during pregnancy"
+      ],
+      "text": "One major benefit of antenatal care for a pregnant woman is that it",
+      "topic": "Community Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Surveillance is the continuous collection and analysis of data on diseases. When an unusual rise in cases is noticed early, health authorities can investigate, warn the public and apply control measures before the outbreak spreads widely.",
+      "id": "waec-health-education-010",
+      "options": [
+        "provides free treatment to every sick person in the community",
+        "replaces the need for immunization programmes",
+        "records the names of all the people who fall sick each year",
+        "ensures that no disease ever occurs in the community",
+        "enables early detection of outbreaks so that control measures can be started quickly"
+      ],
+      "text": "Disease surveillance in a community is important mainly because it",
+      "topic": "Community Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Direct pressure compresses the blood vessels at the wound and helps a clot to form, which slows and then stops the bleeding. A clean cloth reduces the risk of introducing germs into the wound.",
+      "id": "waec-health-education-011",
+      "options": [
+        "Leaving the wound open to the air without covering it",
+        "Pouring hot water on the wound to wash out the blood",
+        "Sprinkling pepper or salt on the wound to stop the bleeding",
+        "Tying a tight tourniquet around the limb for several hours",
+        "Applying direct pressure on the wound with a clean cloth until the bleeding stops"
+      ],
+      "text": "What is the correct first aid for a minor bleeding wound?",
+      "topic": "First Aid",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Moving a broken limb can push the broken bone ends into muscles, blood vessels or nerves and cause more injury. Immobilizing the limb with a splint and supporting it in the position found keeps the fracture stable until medical help arrives.",
+      "id": "waec-health-education-012",
+      "options": [
+        "Immobilizing the injured limb with a splint and supporting it in the position in which it was found",
+        "Giving the casualty strong painkillers and sending the person home",
+        "Straightening the limb forcibly and massaging it to relieve pain",
+        "Applying hot water to the injured part to reduce swelling",
+        "Asking the casualty to move the limb to test whether it is really broken"
+      ],
+      "text": "A boy falls from a tree and is suspected to have fractured his forearm. The most appropriate first aid is to",
+      "topic": "First Aid",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Cool running water removes heat from the burnt skin, reduces pain and limits tissue damage. Ice can cause further injury to damaged skin, while butter, toothpaste and other substances trap heat and increase the risk of infection.",
+      "id": "waec-health-education-013",
+      "options": [
+        "Applying butter or toothpaste to the burnt area",
+        "Rubbing ice directly on the burnt skin",
+        "Cooling the burn with clean running water for about 10 to 20 minutes",
+        "Covering the burn tightly with cotton wool",
+        "Bursting any blisters that form on the burn"
+      ],
+      "text": "Which of the following is the correct first aid for a minor burn?",
+      "topic": "First Aid",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Back blows can dislodge an object from the airway, and abdominal thrusts raise pressure inside the chest and push air up the windpipe to expel the obstruction. Giving water or food does not clear a blocked airway.",
+      "id": "waec-health-education-014",
+      "options": [
+        "Encouraging the person to cough and giving back blows followed by abdominal thrusts if coughing fails",
+        "Hitting the person hard on the head to shock the food out",
+        "Giving the person water to drink so that the food goes down",
+        "Putting a finger deep into the throat to pull out the food",
+        "Asking the person to lie flat and keep quiet"
+      ],
+      "text": "An adult is choking on a piece of food and cannot speak or cough effectively. The correct first aid is to",
+      "topic": "First Aid",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "At a rate of 100 to 120 compressions per minute, chest compressions keep blood circulating to the brain and heart of a person whose heart has stopped. Compressing too slowly gives too little blood flow, while compressing too fast does not allow the chest to refill fully between compressions.",
+      "id": "waec-health-education-015",
+      "options": [
+        "Compressions only on the stomach, never on the chest",
+        "About 30 compressions per minute, with long pauses between them",
+        "About 100 to 120 compressions per minute, pushing the chest down 5 to 6 centimetres in an adult",
+        "About 200 compressions per minute, as fast as possible",
+        "One compression every ten seconds until the person wakes up"
+      ],
+      "text": "During cardiopulmonary resuscitation of an adult, chest compressions should be given at a rate of",
+      "topic": "First Aid",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Malaria is caused by Plasmodium parasites that develop in the female Anopheles mosquito and are injected into a person when the mosquito bites to take blood. Male mosquitoes do not bite humans, and the disease is not spread by drinking water or by sneezing.",
+      "id": "waec-health-education-016",
+      "options": [
+        "A worm that enters the body through the skin of bare feet",
+        "A fungus that grows in stagnant water",
+        "A virus carried by the housefly",
+        "A Plasmodium parasite transmitted by the bite of an infected female Anopheles mosquito",
+        "A bacterium spread through contaminated drinking water"
+      ],
+      "text": "Malaria is caused by",
+      "topic": "Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Insecticide-treated nets kill or repel mosquitoes that try to bite a sleeping person, giving protection through the night when Anopheles mosquitoes bite most. Clearing stagnant water also helps, but nets give direct personal protection during sleep.",
+      "id": "waec-health-education-017",
+      "options": [
+        "Sleeping under an insecticide-treated bed net",
+        "Drinking boiled water before going to bed",
+        "Eating foods rich in iron every day",
+        "Wearing light-coloured clothes during the day",
+        "Taking paracetamol every night"
+      ],
+      "text": "Which of the following is the most effective personal protection against malaria at night?",
+      "topic": "Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "HIV weakens the immune system by destroying the white blood cells that coordinate the body's defence against infection. As these cells fall, the person becomes vulnerable to infections that a healthy immune system would normally control.",
+      "id": "waec-health-education-018",
+      "options": [
+        "the nerve cells that carry messages to the brain",
+        "the muscle cells that move the limbs",
+        "the platelets that help blood to clot",
+        "the red blood cells that carry oxygen",
+        "the white blood cells that defend the body against infection"
+      ],
+      "text": "Human immunodeficiency virus causes acquired immune deficiency syndrome mainly by destroying",
+      "topic": "Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Tuberculosis spreads through the air when an infected person coughs, sneezes or talks, releasing droplets that carry Mycobacterium tuberculosis. It is not spread through food, water, mosquito bites or casual touch of objects.",
+      "id": "waec-health-education-019",
+      "options": [
+        "Being bitten by a female Anopheles mosquito",
+        "Eating food prepared by an infected person",
+        "Inhaling droplets from the cough or sneeze of an infected person",
+        "Drinking water contaminated with faeces",
+        "Shaking hands with an infected person"
+      ],
+      "text": "Tuberculosis is mainly spread from person to person through",
+      "topic": "Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Cholera causes profuse watery diarrhoea and vomiting, so the body loses large amounts of water and salts very quickly. The most dangerous consequence is severe dehydration and shock, which can kill within hours if fluids are not replaced.",
+      "id": "waec-health-education-020",
+      "options": [
+        "swelling of the liver and spleen",
+        "a high fever that damages the brain",
+        "severe dehydration and shock from rapid loss of body fluids",
+        "paralysis of the legs",
+        "bleeding from the nose and mouth"
+      ],
+      "text": "The most dangerous effect of cholera on the body is",
+      "topic": "Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Hypertension is persistently raised blood pressure, commonly defined as 140 over 90 millimetres of mercury or higher when measured on more than one occasion. It often has no symptoms, so regular measurement is the only reliable way to detect it.",
+      "id": "waec-health-education-021",
+      "options": [
+        "A sudden fall in blood pressure after eating a meal",
+        "Blood pressure that is high only when a person is asleep",
+        "Blood pressure that rises briefly during exercise and then returns to normal",
+        "A blood pressure reading below 120 over 80 millimetres of mercury",
+        "Blood pressure persistently at or above 140 over 90 millimetres of mercury"
+      ],
+      "text": "Hypertension is best described as",
+      "topic": "Non-Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "In type 2 diabetes the body still produces insulin but the cells respond poorly to it, so glucose builds up in the blood. Excess body weight, physical inactivity and a family history increase the risk, and regular exercise improves the body's response to insulin.",
+      "id": "waec-health-education-022",
+      "options": [
+        "The kidneys produce too much insulin after every meal",
+        "The liver stops storing glucose completely",
+        "The pancreas produces no insulin at all from childhood",
+        "The body becomes resistant to the action of insulin, so blood glucose rises",
+        "The body produces too many red blood cells"
+      ],
+      "text": "Type 2 diabetes mellitus develops mainly because",
+      "topic": "Non-Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Tobacco smoke contains tar, nicotine and many cancer-causing chemicals that damage the lining of the airways and lungs. Long-term smoking is the leading cause of lung cancer and a major cause of chronic bronchitis, emphysema and heart disease.",
+      "id": "waec-health-education-023",
+      "options": [
+        "It improves the supply of oxygen to the body",
+        "It has no effect on the lungs if the smoker is physically active",
+        "It prevents infections of the respiratory system",
+        "It damages the airways and lungs and greatly increases the risk of lung cancer and chronic lung disease",
+        "It makes the lungs stronger by exercising them"
+      ],
+      "text": "Which of the following is the most important harmful effect of cigarette smoking on the respiratory system?",
+      "topic": "Non-Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Asthma narrows the airways, so air cannot move freely in and out of the lungs. Wheezing, chest tightness, coughing and difficulty in breathing, especially at night or after exercise, are the characteristic features.",
+      "id": "waec-health-education-024",
+      "options": [
+        "Swelling of the legs and shortness of breath when lying flat",
+        "Sudden severe chest pain radiating to the left arm",
+        "Wheezing, chest tightness and difficulty in breathing caused by narrowing of the airways",
+        "A persistent cough lasting more than two weeks with blood-stained sputum",
+        "A high fever with a rash all over the body"
+      ],
+      "text": "Which of the following best describes the symptoms of asthma?",
+      "topic": "Non-Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Sickle cell disease is inherited when a child receives the sickle gene from both parents. The abnormal haemoglobin makes red blood cells sickle-shaped, so they break down easily and block small blood vessels, causing anaemia and painful crises.",
+      "id": "waec-health-education-025",
+      "options": [
+        "It is inherited when a child receives the sickle cell gene from both parents",
+        "It is caused by a lack of iron in the diet",
+        "It is spread from person to person through mosquito bites",
+        "It develops when a person eats too much sugar",
+        "It is caused by drinking contaminated water"
+      ],
+      "text": "Sickle cell disease is caused by the fact that",
+      "topic": "Non-Communicable Diseases",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "A balanced diet supplies carbohydrates for energy, proteins for growth and repair, fats for energy and warmth, vitamins and minerals for body regulation and protection, and water. No single food group can supply all the nutrients the body needs.",
+      "id": "waec-health-education-026",
+      "options": [
+        "Foods that contain plenty of protein and no carbohydrates",
+        "Foods that are eaten in very large quantities at each meal",
+        "Foods that contain only carbohydrates and fats",
+        "Foods that supply all the classes of nutrients in the right proportions",
+        "Foods that are expensive and imported from other countries"
+      ],
+      "text": "A balanced diet is best defined as a diet that contains",
+      "topic": "Nutrition and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Kwashiorkor results from a diet that is seriously low in protein while energy intake may be fairly adequate. The child develops oedema, a swollen belly, thin limbs, a reddish or pale hair colour and stunted growth.",
+      "id": "waec-health-education-027",
+      "options": [
+        "An excess of carbohydrates in the diet",
+        "A severe deficiency of protein in the diet",
+        "A deficiency of iron in the diet",
+        "A lack of iodine in drinking water",
+        "A lack of vitamin D and calcium in the diet"
+      ],
+      "text": "Kwashiorkor in children is caused mainly by",
+      "topic": "Nutrition and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Marasmus is severe energy deficiency: the child receives far too little food overall, so the body uses up its fat and muscle for energy. The result is severe wasting, a wrinkled face that looks like that of an old person, and very low body weight.",
+      "id": "waec-health-education-028",
+      "options": [
+        "A lack of vitamins in an otherwise adequate diet",
+        "An allergy to breast milk",
+        "An excess of fats in the diet",
+        "A lack of protein only, with enough energy from carbohydrates",
+        "A severe deficiency of energy and food intake, leading to wasting of muscle and fat"
+      ],
+      "text": "Marasmus in children is caused mainly by",
+      "topic": "Nutrition and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Iron is needed to make haemoglobin, the substance in red blood cells that carries oxygen. When iron is deficient, fewer red blood cells are made, the blood carries less oxygen, and the person feels tired and weak and looks pale.",
+      "id": "waec-health-education-029",
+      "options": [
+        "The blood becomes too thick and cannot flow through the vessels",
+        "The body cannot make enough haemoglobin because of a lack of iron, so the tissues receive too little oxygen",
+        "The body produces too many red blood cells",
+        "The white blood cells attack the red blood cells",
+        "The bone marrow stops producing platelets"
+      ],
+      "text": "Iron-deficiency anaemia develops because",
+      "topic": "Nutrition and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Iodine is needed by the thyroid gland to make thyroid hormones, which control growth and metabolism. When iodine is lacking, the thyroid enlarges in an attempt to trap more iodine, producing the swelling in the neck known as goitre.",
+      "id": "waec-health-education-030",
+      "options": [
+        "Drinking too much water each day",
+        "A lack of iodine in the diet, causing enlargement of the thyroid gland",
+        "A lack of iron in the diet",
+        "A lack of calcium in the diet",
+        "An excess of protein in the diet"
+      ],
+      "text": "Goitre is caused mainly by",
+      "topic": "Nutrition and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Boiling water to a rolling boil kills the bacteria, viruses and other germs that cause water-borne diseases such as cholera and typhoid fever. After boiling, the water must be kept in a clean covered container so that it is not contaminated again.",
+      "id": "waec-health-education-031",
+      "options": [
+        "Adding sugar to the water to kill the germs",
+        "Leaving the water in the sun for a few minutes",
+        "Adding salt to the water before drinking it",
+        "Boiling the water and storing it in a clean covered container",
+        "Filtering the water through a cloth only"
+      ],
+      "text": "Which of the following is the most reliable method of making drinking water safe at home?",
+      "topic": "Environmental Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Human faeces contain germs that cause cholera, typhoid fever, dysentery and worm infestations. A properly built and used latrine keeps faeces away from water, food and flies, breaking the chain of transmission.",
+      "id": "waec-health-education-032",
+      "options": [
+        "It provides manure for farming without any treatment",
+        "It makes the compound look neat and attractive",
+        "It prevents mosquitoes from breeding in the compound",
+        "It reduces the smell of the compound during the rainy season",
+        "It prevents faeces from contaminating water, food and the environment with disease-causing germs"
+      ],
+      "text": "The use of a sanitary latrine is important mainly because",
+      "topic": "Environmental Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Smoke from vehicles, generators, industries and open burning contains fine particles and gases that irritate and damage the lungs. Long-term exposure increases the risk of asthma, bronchitis, lung cancer and heart disease.",
+      "id": "waec-health-education-033",
+      "options": [
+        "It reduces the temperature of the environment",
+        "It prevents the spread of malaria",
+        "It makes the air smell pleasant",
+        "It irritates and damages the respiratory system and increases the risk of lung and heart disease",
+        "It increases the amount of oxygen in the air"
+      ],
+      "text": "Air pollution is harmful to health mainly because it",
+      "topic": "Environmental Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Open dumping leaves refuse exposed, where flies, rats and other pests breed and spread germs to food and water, and where rain washes waste into streams. A sanitary landfill buries refuse in layers with soil cover, reducing pests, smell and water contamination.",
+      "id": "waec-health-education-034",
+      "options": [
+        "Burying refuse in shallow pits inside the compound",
+        "Dumping refuse into a nearby stream so that it is washed away",
+        "Leaving refuse in heaps at the roadside for the rain to wash away",
+        "Disposing of refuse in a sanitary landfill where it is buried and covered with soil",
+        "Burning refuse in the open air every day"
+      ],
+      "text": "Which of the following is the most hygienic method of refuse disposal in a community?",
+      "topic": "Environmental Health",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Prolonged exposure to loud noise damages the hair cells in the inner ear, which do not regenerate. The result is permanent hearing loss, and loud noise also causes stress, disturbed sleep and difficulty in concentrating.",
+      "id": "waec-health-education-035",
+      "options": [
+        "It has no effect on health if the noise is musical",
+        "It can cause permanent hearing loss and stress-related health problems",
+        "It improves concentration and hearing ability",
+        "It prevents ear infections by killing germs in the ear",
+        "It strengthens the ear drums so that they can withstand louder sounds"
+      ],
+      "text": "Exposure to excessive noise in the environment is harmful mainly because it",
+      "topic": "Environmental Health",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Drug abuse is the use of a drug in a way that harms the user or others, including taking drugs without medical advice, taking larger doses than prescribed, or using drugs for pleasure rather than for treatment. Even a medicine can be abused when it is misused in this way.",
+      "id": "waec-health-education-036",
+      "options": [
+        "Using a drug only when a doctor has prescribed it for an illness",
+        "Buying drugs from a licensed pharmacy",
+        "Taking any drug prescribed by a doctor exactly as directed",
+        "Taking herbal medicine instead of drugs from a pharmacy",
+        "Using a drug without medical advice, in excessive doses, or for non-medical purposes in a way that harms health"
+      ],
+      "text": "Drug abuse is best defined as",
+      "topic": "Drug Abuse",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Alcohol damages liver cells, and heavy drinking over time causes the liver to become scarred, a condition called cirrhosis. The damaged liver can no longer carry out its functions of detoxifying the blood, making proteins and storing energy.",
+      "id": "waec-health-education-037",
+      "options": [
+        "It damages liver cells and can cause cirrhosis of the liver",
+        "It increases the production of red blood cells",
+        "It makes the liver larger and stronger",
+        "It prevents infections of the liver",
+        "It improves the digestion of fatty foods"
+      ],
+      "text": "Heavy and prolonged consumption of alcohol harms the body mainly because it",
+      "topic": "Drug Abuse",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Nicotine is the addictive substance in tobacco, while tar and other chemicals in the smoke damage the lungs. Dependence on nicotine makes it hard to stop smoking, and continued exposure to tar increases the risk of lung cancer and chronic lung disease.",
+      "id": "waec-health-education-038",
+      "options": [
+        "Tar, which causes addiction, and nicotine, which causes lung cancer",
+        "Nicotine, which improves memory, and tar, which cleans the airways",
+        "Carbon dioxide, which causes addiction, and oxygen, which damages the lungs",
+        "Nicotine, which causes addiction, and tar, which damages the lungs and can cause cancer",
+        "Tar, which is harmless, and nicotine, which prevents coughing"
+      ],
+      "text": "Which pair correctly identifies the addictive substance in tobacco smoke and the substance that mainly damages the lungs?",
+      "topic": "Drug Abuse",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Tramadol and codeine are opioid painkillers. When taken without medical advice or in large doses they produce dependence, so the user needs more and more to get the same effect, and stopping causes withdrawal symptoms. Overdose can depress breathing and cause death.",
+      "id": "waec-health-education-039",
+      "options": [
+        "They cure all forms of pain permanently without any side effects",
+        "They strengthen the immune system against infections",
+        "They can cause dependence, tolerance and life-threatening depression of breathing when misused",
+        "They have no effect on the brain or the nervous system",
+        "They can only be abused by adults, never by adolescents"
+      ],
+      "text": "Why is the misuse of tramadol and codeine dangerous?",
+      "topic": "Drug Abuse",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Adolescents who can refuse firmly, choose friends who do not use drugs, and spend time on sport, study and other healthy activities are less likely to start using drugs. Simply knowing the names of drugs, or avoiding all social contact, does not build the skills needed to resist pressure.",
+      "id": "waec-health-education-040",
+      "options": [
+        "Avoiding all contact with other young people",
+        "Memorizing the names of all illegal drugs",
+        "Learning to say no firmly, choosing healthy friends and engaging in positive activities",
+        "Keeping drug use secret from parents and teachers",
+        "Taking small doses of drugs to build resistance to them"
+      ],
+      "text": "Which of the following is the most effective way for an adolescent to resist peer pressure to use drugs?",
+      "topic": "Drug Abuse",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "A seat belt holds the occupant in the seat during a crash or sudden stop, spreading the force of impact over the strong bones of the chest and pelvis and preventing the person from being thrown against the dashboard or out of the vehicle.",
+      "id": "waec-health-education-041",
+      "options": [
+        "It holds the occupant in place and reduces injury during a crash or sudden stop",
+        "It makes the vehicle move faster",
+        "It prevents the vehicle from having an accident",
+        "It keeps the driver awake on long journeys",
+        "It replaces the need for brakes in the vehicle"
+      ],
+      "text": "Wearing a seat belt in a moving vehicle is important mainly because it",
+      "topic": "Safety Education",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Children are curious and may swallow medicines, kerosene, pesticides or cleaning chemicals stored within reach. Keeping such substances locked away and in their original labelled containers prevents accidental poisoning, which is a common cause of childhood emergencies.",
+      "id": "waec-health-education-042",
+      "options": [
+        "To prevent children from accidentally swallowing poisonous substances",
+        "To make the medicines last longer",
+        "To keep the house looking tidy",
+        "To prevent the medicines from smelling in the house",
+        "To prevent adults from using the medicines when they are ill"
+      ],
+      "text": "Medicines, kerosene and pesticides should be kept out of the reach of children mainly",
+      "topic": "Safety Education",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Never swim alone, never swim in deep or fast-flowing water without supervision, and never dive into water of unknown depth. A companion or lifeguard can raise the alarm and help, while shallow or supervised water reduces the risk of drowning.",
+      "id": "waec-health-education-043",
+      "options": [
+        "Swimming alone in deep water to practise bravery",
+        "Swimming only in safe, supervised water and never swimming alone",
+        "Swimming in fast-flowing water during the rainy season",
+        "Swimming immediately after a heavy meal",
+        "Diving into any river without checking its depth"
+      ],
+      "text": "Which of the following is the safest practice when swimming?",
+      "topic": "Safety Education",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Petrol and kerosene fires spread when water is thrown on them because the burning liquid floats on water and carries the flames further. A fire blanket, damp cloth or sand smothers the fire by cutting off its oxygen supply.",
+      "id": "waec-health-education-044",
+      "options": [
+        "Smothering the fire with a fire blanket, damp cloth or sand to cut off oxygen",
+        "Carrying the burning container outside with bare hands",
+        "Fanning the flames to blow them out",
+        "Pouring water on the burning liquid",
+        "Opening all the windows to let in more air"
+      ],
+      "text": "If kerosene catches fire in a container in the kitchen, the correct action is to",
+      "topic": "Safety Education",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Water conducts electricity, so touching a switch or appliance with wet hands allows electric current to pass through the body, causing electric shock, burns or death. Hands should be dry, and faulty appliances should be switched off and repaired by a qualified person.",
+      "id": "waec-health-education-045",
+      "options": [
+        "It makes the switch slippery and difficult to operate",
+        "Wet hands damage the paint on the switch",
+        "Water conducts electricity, so current can pass through the body and cause electric shock",
+        "Water makes the electricity flow faster through the wires",
+        "Wet hands prevent the appliance from working properly"
+      ],
+      "text": "Why should a person never touch an electrical switch with wet hands?",
+      "topic": "Safety Education",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The heart is a muscular pump that contracts regularly to push blood through the arteries to all parts of the body. Blood carries oxygen and nutrients to the tissues and removes carbon dioxide and other waste products.",
+      "id": "waec-health-education-046",
+      "options": [
+        "To filter waste products from the blood",
+        "To pump blood round the body, carrying oxygen and nutrients to the tissues and removing waste products",
+        "To produce red blood cells for the body",
+        "To digest food and absorb nutrients",
+        "To control the movement of the limbs"
+      ],
+      "text": "The main function of the heart in the circulatory system is",
+      "topic": "Human Body Systems and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The alveoli are tiny air sacs in the lungs with thin walls and a rich blood supply. Oxygen from inhaled air passes through their walls into the blood, while carbon dioxide passes from the blood into the alveoli to be breathed out.",
+      "id": "waec-health-education-047",
+      "options": [
+        "The diaphragm, which moves up and down during breathing",
+        "The alveoli, where oxygen and carbon dioxide are exchanged between air and blood",
+        "The trachea, where air is warmed and filtered",
+        "The nose, where air enters the body",
+        "The bronchi, where air is divided between the two lungs"
+      ],
+      "text": "In which part of the respiratory system does gaseous exchange take place?",
+      "topic": "Human Body Systems and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The small intestine is long and its inner wall is folded into millions of tiny finger-like villi, giving a very large surface area. Digested nutrients pass through the villi into the blood, which carries them to the rest of the body.",
+      "id": "waec-health-education-048",
+      "options": [
+        "The liver, where bile is produced to digest fats",
+        "The large intestine, where water is absorbed from undigested food",
+        "The small intestine, where digested food is absorbed into the blood through the villi",
+        "The stomach, where food is churned and mixed with acid",
+        "The mouth, where food is chewed and mixed with saliva"
+      ],
+      "text": "Most digested food is absorbed into the blood in the",
+      "topic": "Human Body Systems and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Bones give the body its shape and support its weight, protect delicate organs such as the brain, heart and lungs, and provide points of attachment for muscles so that movement is possible. Calcium and regular exercise keep bones strong.",
+      "id": "waec-health-education-049",
+      "options": [
+        "To support the body, protect delicate organs and allow movement by providing attachment for muscles",
+        "To produce hormones that control growth",
+        "To filter waste products from the blood",
+        "To digest food and store energy",
+        "To carry oxygen round the body"
+      ],
+      "text": "The main functions of the skeleton are",
+      "topic": "Human Body Systems and Health",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The kidneys filter the blood, removing urea, excess salts and excess water, which leave the body as urine. Without this filtration, waste products would accumulate in the blood and poison the body.",
+      "id": "waec-health-education-050",
+      "options": [
+        "To store glucose for use during exercise",
+        "To produce digestive juices for the stomach",
+        "To pump blood round the body",
+        "To filter waste products and excess water from the blood and remove them as urine",
+        "To produce white blood cells that fight infection"
+      ],
+      "text": "The main function of the kidneys in the excretory system is",
+      "topic": "Human Body Systems and Health",
+      "year": "2025"
+    }
+  ]
+}

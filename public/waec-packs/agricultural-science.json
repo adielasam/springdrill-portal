@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 1,
+      "explanation": "Maize is a cereal crop because it belongs to the grass family and is grown mainly for its starchy grain. Cassava, yam, cocoyam and sweet potato are root and tuber crops.",
+      "id": "waec-agricultural-science-001",
+      "options": [
+        "Cassava",
+        "Maize",
+        "Yam",
+        "Cocoyam",
+        "Sweet potato"
+      ],
+      "text": "Which of the following crops is a cereal?",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Yam is propagated vegetatively using small pieces of tuber known as setts or seed yam. Each sett carries buds that sprout to produce a new plant.",
+      "id": "waec-agricultural-science-002",
+      "options": [
+        "true seeds",
+        "tuber setts",
+        "stem cuttings",
+        "suckers",
+        "bulbs"
+      ],
+      "text": "Yam is most commonly propagated by planting",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Cassava is propagated vegetatively from stem cuttings of about 20 centimetres long, planted in the soil. The cuttings sprout and develop roots that later swell into tubers.",
+      "id": "waec-agricultural-science-003",
+      "options": [
+        "seeds",
+        "stem cuttings",
+        "root tubers",
+        "suckers",
+        "grafting"
+      ],
+      "text": "Cassava is usually propagated by using",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Rhizobium bacteria live in nodules on the roots of legumes such as cowpea and groundnut. They convert atmospheric nitrogen into forms the plant can use, enriching the soil.",
+      "id": "waec-agricultural-science-004",
+      "options": [
+        "Azotobacter",
+        "Nitrosomonas",
+        "Penicillium",
+        "Fusarium",
+        "Rhizobium"
+      ],
+      "text": "The organism that lives in the root nodules of legumes and fixes atmospheric nitrogen is",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Black pod disease of cocoa is caused by the fungus Phytophthora palmivora. It rots the pods, turning them black, and is favoured by high humidity and poor air circulation.",
+      "id": "waec-agricultural-science-005",
+      "options": [
+        "Phytophthora palmivora",
+        "Puccinia graminis",
+        "Xanthomonas campestris",
+        "Colletotrichum lindemuthianum",
+        "Fusarium oxysporum"
+      ],
+      "text": "Black pod disease of cocoa is caused by",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Busseola fusca is the African maize stem borer. Its larvae bore into maize stems, causing dead hearts, stunted growth and reduced grain yield.",
+      "id": "waec-agricultural-science-006",
+      "options": [
+        "Sitophilus zeamais",
+        "Busseola fusca",
+        "Maruca vitrata",
+        "Helicoverpa armigera",
+        "Bemisia tabaci"
+      ],
+      "text": "Which of the following is a serious stem-boring pest of maize in West Africa?",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Nitrogen is a mobile nutrient, so when it is scarce the plant moves it from older leaves to younger growing parts. The older lower leaves therefore turn yellow first.",
+      "id": "waec-agricultural-science-007",
+      "options": [
+        "nitrogen",
+        "iron",
+        "calcium",
+        "boron",
+        "manganese"
+      ],
+      "text": "A maize plant showing yellowing of the older, lower leaves first is most likely suffering from a deficiency of",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Transplanting healthy seedlings at regular spacing gives a uniform plant population, allows weak seedlings to be discarded, and makes weeding and water management easier in the field.",
+      "id": "waec-agricultural-science-008",
+      "options": [
+        "increases the seed rate",
+        "gives a uniform plant stand and makes weed control easier",
+        "eliminates the need for water",
+        "prevents all rice diseases",
+        "shortens maturity by half"
+      ],
+      "text": "The main advantage of transplanting rice seedlings from a nursery to the field is that it",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Sitophilus zeamais, the maize weevil, bores into stored maize grains and feeds on the endosperm. Heavy infestation causes weight loss, heating and poor germination of the grain.",
+      "id": "waec-agricultural-science-009",
+      "options": [
+        "Termites",
+        "Aphids",
+        "Grasshoppers",
+        "Sitophilus zeamais",
+        "Cutworms"
+      ],
+      "text": "Which of the following insects is the most destructive pest of stored maize grains?",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Growing different crops in succession on the same land interrupts the life cycles of pests and diseases that attack one crop, while legumes in the rotation add nitrogen and improve soil fertility.",
+      "id": "waec-agricultural-science-010",
+      "options": [
+        "increases the area of land",
+        "breaks pest and disease cycles and helps maintain soil fertility",
+        "removes the need for weeding",
+        "makes all crops mature on the same day",
+        "eliminates the need for rainfall"
+      ],
+      "text": "The main benefit of crop rotation on a farm is that it",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Young cocoa plants are sensitive to strong sunlight and drying winds, so shade trees protect them, reduce moisture loss and keep the plantation cool until the cocoa canopy closes.",
+      "id": "waec-agricultural-science-011",
+      "options": [
+        "To provide full sunlight from planting",
+        "To cause waterlogging",
+        "To make the soil very acidic",
+        "To protect young cocoa from strong sun and drying winds",
+        "To stop all weeding"
+      ],
+      "text": "Why are shade trees retained over young cocoa plants?",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In groundnut the fertilised flower produces a peg, or gynophore, that grows downward into the soil. The pod then forms and matures underground, which is why groundnut is harvested by uprooting the plant.",
+      "id": "waec-agricultural-science-012",
+      "options": [
+        "above the ground on the stem",
+        "on the leaves",
+        "inside the stem",
+        "on the roots above the soil",
+        "underground in the soil"
+      ],
+      "text": "After flowering in groundnut, the peg grows downward and the pod develops",
+      "topic": "Crop Production",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Cattle are ruminants because they have a four-chambered stomach and chew the cud, allowing them to digest fibrous grasses. Pigs and poultry have simple stomachs, and horses are non-ruminant herbivores.",
+      "id": "waec-agricultural-science-013",
+      "options": [
+        "Pig",
+        "Rabbit",
+        "Cattle",
+        "Horse",
+        "Chicken"
+      ],
+      "text": "Which of the following farm animals is a ruminant?",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Laying hens need large amounts of calcium to form strong eggshells. A shortage leads to thin-shelled or shell-less eggs and can cause the hen to draw calcium from its own bones.",
+      "id": "waec-agricultural-science-014",
+      "options": [
+        "to form strong eggshells",
+        "to increase body weight rapidly",
+        "to improve feather colour",
+        "to prevent heat stress",
+        "to increase broodiness"
+      ],
+      "text": "A high level of calcium is included in the ration of laying hens mainly",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Newcastle disease is a highly contagious viral disease of poultry. It causes respiratory distress, greenish diarrhoea, nervous signs and heavy mortality, and is controlled mainly by vaccination.",
+      "id": "waec-agricultural-science-015",
+      "options": [
+        "bacterial disease of cattle",
+        "fungal disease of sheep",
+        "protozoan disease of pigs",
+        "viral disease of poultry",
+        "nutritional disease of goats"
+      ],
+      "text": "Newcastle disease is best described as a",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Castration removes the testes of male animals, making them calmer and easier to manage, preventing unwanted breeding, and producing tender meat with less strong odour.",
+      "id": "waec-agricultural-science-016",
+      "options": [
+        "to increase milk yield",
+        "to increase egg production",
+        "to speed up the growth of horns",
+        "to prevent all diseases",
+        "to make the males docile and improve meat quality"
+      ],
+      "text": "Castration of male farm animals is usually carried out",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "The gestation period of a sow is about 114 days, often remembered as three months, three weeks and three days. After this period the sow farrows a litter of piglets.",
+      "id": "waec-agricultural-science-017",
+      "options": [
+        "60 days",
+        "84 days",
+        "114 days",
+        "150 days",
+        "210 days"
+      ],
+      "text": "The gestation period of a sow is approximately",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Trypanosomiasis is caused by Trypanosoma parasites transmitted by the bite of the tsetse fly. It causes fever, anaemia and wasting in cattle and is common in tsetse-infested areas.",
+      "id": "waec-agricultural-science-018",
+      "options": [
+        "mosquito",
+        "housefly",
+        "tsetse fly",
+        "tick",
+        "flea"
+      ],
+      "text": "Trypanosomiasis, a disease of cattle, is transmitted by the",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Hay is a roughage because it is a bulky, fibrous feed made from dried grass or legumes. Maize grain, fish meal and groundnut cake are concentrates, rich in energy or protein but low in fibre.",
+      "id": "waec-agricultural-science-019",
+      "options": [
+        "Maize grain",
+        "Hay",
+        "Fish meal",
+        "Bone meal",
+        "Groundnut cake"
+      ],
+      "text": "Which of the following feeds is a roughage?",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The Friesian, also known as Holstein-Friesian, is a dairy breed selected for very high milk yield. N'Dama and Muturu are hardy local breeds valued for trypanotolerance rather than high milk output.",
+      "id": "waec-agricultural-science-020",
+      "options": [
+        "N'Dama",
+        "White Fulani",
+        "Muturu",
+        "Sokoto Gudali",
+        "Friesian"
+      ],
+      "text": "Which breed of cattle is best known for high milk production?",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Foot-and-mouth disease is a highly contagious viral disease of cloven-hoofed animals such as cattle, sheep, goats and pigs. It causes blisters on the mouth and feet, lameness and loss of production.",
+      "id": "waec-agricultural-science-021",
+      "options": [
+        "is viral and affects cloven-hoofed animals",
+        "affects only poultry",
+        "is caused by worms",
+        "affects only fish",
+        "results from a nutritional deficiency"
+      ],
+      "text": "Foot-and-mouth disease is correctly described as a disease that",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Weaning is the separation of young animals from their mothers so that they stop suckling and begin to depend entirely on solid feed. It is done when the young can feed and grow without milk.",
+      "id": "waec-agricultural-science-022",
+      "options": [
+        "mating animals for the first time",
+        "vaccinating young animals",
+        "castrating young males",
+        "separating the young from the mother and stopping suckling",
+        "shearing wool from sheep"
+      ],
+      "text": "Weaning in farm animals refers to the process of",
+      "topic": "Animal Husbandry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Loam contains a balanced mixture of sand, silt and clay. It drains well yet holds enough water and nutrients, is easy to work, and supports good root growth for most crops.",
+      "id": "waec-agricultural-science-023",
+      "options": [
+        "Pure sand",
+        "Pure clay",
+        "Loam",
+        "Gravel",
+        "Peat only"
+      ],
+      "text": "Which soil type is generally considered best for growing most crops?",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The pH scale runs from 0 to 14, with values below 7 acidic and above 7 alkaline. A pH of 7 is neutral, meaning the soil is neither acidic nor alkaline.",
+      "id": "waec-agricultural-science-024",
+      "options": [
+        "strongly acidic",
+        "neutral",
+        "strongly alkaline",
+        "saline",
+        "waterlogged"
+      ],
+      "text": "A soil with a pH of 7 is described as",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Calcium carbonate, commonly called lime, is applied to acidic soils in a process known as liming. It raises the soil pH towards neutral and supplies calcium for plant growth.",
+      "id": "waec-agricultural-science-025",
+      "options": [
+        "sulphur",
+        "urea",
+        "water only",
+        "sand",
+        "calcium carbonate"
+      ],
+      "text": "Soil acidity is corrected on the farm mainly by applying",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Gully erosion is the most severe form of water erosion. Runoff cuts deep, wide channels into the soil that destroy farmland and cannot be removed by ordinary cultivation.",
+      "id": "waec-agricultural-science-026",
+      "options": [
+        "Sheet erosion",
+        "Rill erosion",
+        "Splash erosion",
+        "Gully erosion",
+        "Wind erosion"
+      ],
+      "text": "Which form of water erosion is the most severe and creates deep channels that are difficult to cross with farm machines?",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Contour ploughing follows the contour lines across a slope, so each furrow acts as a small barrier that slows runoff, gives water time to soak in, and reduces soil loss.",
+      "id": "waec-agricultural-science-027",
+      "options": [
+        "ploughing up and down a slope",
+        "ploughing only in the dry season",
+        "burning vegetation before ploughing",
+        "ploughing along contour lines across a slope",
+        "ploughing very deep every year"
+      ],
+      "text": "Contour ploughing as a soil conservation measure involves",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Humus is decomposed organic matter. It binds soil particles into crumbs, improves aeration and water retention, and releases plant nutrients slowly as it continues to decompose.",
+      "id": "waec-agricultural-science-028",
+      "options": [
+        "makes the soil hard and compact",
+        "increases soil acidity sharply",
+        "removes all soil organisms",
+        "prevents root growth",
+        "improves soil structure, water holding and nutrient supply"
+      ],
+      "text": "The addition of humus to soil is beneficial because it",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Leaching occurs when heavy rainfall washes soluble nutrients such as nitrogen and potassium downward through the soil, beyond the reach of plant roots, making the topsoil poorer.",
+      "id": "waec-agricultural-science-029",
+      "options": [
+        "accumulation of salts on the soil surface",
+        "loss of soil by wind",
+        "washing of plant nutrients down below the root zone by rain",
+        "compaction of soil by tractor wheels",
+        "burning of crop residues"
+      ],
+      "text": "Leaching in soil science refers to the",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The topsoil is the uppermost layer of the soil profile. It contains the most organic matter and soil organisms, and most plant roots feed in it, so it is the layer most important for crop production.",
+      "id": "waec-agricultural-science-030",
+      "options": [
+        "Topsoil",
+        "Subsoil",
+        "Parent material",
+        "Bedrock",
+        "Gravel layer"
+      ],
+      "text": "Which layer of the soil profile is richest in organic matter and is the main layer used for crop production?",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Sandy soil has large particles and large pore spaces, so water drains through it rapidly and soluble nutrients are easily leached away, leaving it with low water-holding capacity and low fertility.",
+      "id": "waec-agricultural-science-031",
+      "options": [
+        "holds water very well",
+        "is sticky when wet",
+        "has the highest clay content",
+        "drains quickly and has low fertility",
+        "never needs fertiliser"
+      ],
+      "text": "A sandy soil is characterised by the fact that it",
+      "topic": "Soil Science",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "An inventory record lists all the assets owned by the farm, such as land, buildings, machinery and livestock, together with their values at a given time. It helps the farmer know the worth of the farm business.",
+      "id": "waec-agricultural-science-032",
+      "options": [
+        "daily rainfall",
+        "prices in the market",
+        "names of workers only",
+        "farm assets and their values",
+        "crop yields only"
+      ],
+      "text": "An inventory record on a farm is a record of the",
+      "topic": "Farm Management",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "A farm budget is a financial plan that estimates the income expected from farm enterprises and the costs of running them over a stated period. It helps the farmer plan spending and judge whether an enterprise will be profitable.",
+      "id": "waec-agricultural-science-033",
+      "options": [
+        "list of farm tools",
+        "record of past rainfall",
+        "type of loan",
+        "marketing channel",
+        "estimate of expected income and expenditure over a period"
+      ],
+      "text": "A farm budget is best defined as an",
+      "topic": "Farm Management",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Depreciation is the gradual loss in value of a farm asset as it wears out, becomes old or becomes outdated through use. It is recorded as a cost in farm accounts so that replacement can be planned.",
+      "id": "waec-agricultural-science-034",
+      "options": [
+        "loss in value of the asset through wear, age or use",
+        "increase in the value of the asset",
+        "profit from the sale of farm produce",
+        "cost of buying seeds",
+        "interest paid on a loan"
+      ],
+      "text": "Depreciation of a farm asset such as a tractor refers to the",
+      "topic": "Farm Management",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Opportunity cost is the value of the next best alternative that is given up when a choice is made. Here the farmer sacrifices the income from cassava in order to grow maize.",
+      "id": "waec-agricultural-science-035",
+      "options": [
+        "total cost of all inputs",
+        "cost of hiring labour",
+        "opportunity cost",
+        "fixed cost of land",
+        "profit after tax"
+      ],
+      "text": "A farmer who uses a plot of land to grow maize instead of cassava gives up the income from cassava. In farm management, the income forgone is called the",
+      "topic": "Farm Management",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Gross margin is total revenue from an enterprise minus its total variable costs, such as seeds, fertiliser and casual labour. It shows how much the enterprise contributes towards fixed costs and profit.",
+      "id": "waec-agricultural-science-036",
+      "options": [
+        "total revenue minus total fixed costs",
+        "total costs minus profit",
+        "variable costs plus fixed costs",
+        "total revenue minus total variable costs",
+        "total revenue plus variable costs"
+      ],
+      "text": "The gross margin of a farm enterprise is calculated as",
+      "topic": "Farm Management",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "The law of demand states that, other things remaining equal, consumers buy less of a product when its price rises and more when its price falls. Price and quantity demanded move in opposite directions.",
+      "id": "waec-agricultural-science-037",
+      "options": [
+        "The quantity demanded rises",
+        "The quantity demanded never changes",
+        "Price and quantity demanded are unrelated",
+        "The quantity demanded falls when the price falls",
+        "The quantity demanded falls"
+      ],
+      "text": "According to the law of demand, when the price of a farm product rises, other things remaining equal, which of the following happens?",
+      "topic": "Agricultural Economics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The channel from producer directly to consumer has no middlemen, so it is the shortest marketing channel. Each additional middleman lengthens the channel and adds marketing costs.",
+      "id": "waec-agricultural-science-038",
+      "options": [
+        "Producer to consumer",
+        "Producer to wholesaler to retailer to consumer",
+        "Producer to retailer to wholesaler to consumer",
+        "Producer to agent to wholesaler to retailer to consumer",
+        "Producer to processor to wholesaler to consumer"
+      ],
+      "text": "Which of the following is the shortest marketing channel for farm produce?",
+      "topic": "Agricultural Economics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In a cooperative, farmers combine their resources to buy inputs in bulk at lower prices, obtain credit more easily, and market their produce together so they can bargain for better prices.",
+      "id": "waec-agricultural-science-039",
+      "options": [
+        "farm alone without help",
+        "allow government to own all farms",
+        "pool resources to buy inputs cheaply and sell produce at better prices",
+        "restrict membership to large farms only",
+        "let traders fix prices alone"
+      ],
+      "text": "A farmers' cooperative society helps its members mainly by enabling them to",
+      "topic": "Agricultural Economics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The Bank of Agriculture was established to provide loans and other financial services to farmers and agribusinesses, helping them buy inputs, equipment and land for production.",
+      "id": "waec-agricultural-science-040",
+      "options": [
+        "Nigerian Ports Authority",
+        "National Library",
+        "Federal Road Safety Corps",
+        "Bank of Agriculture",
+        "Nigerian Postal Service"
+      ],
+      "text": "Which institution in Nigeria was established mainly to provide credit facilities to farmers?",
+      "topic": "Agricultural Economics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "At harvest, many farmers bring yam to the market at the same time, so supply is far greater than demand and the price falls. Prices rise later in the season when yam becomes scarce.",
+      "id": "waec-agricultural-science-041",
+      "options": [
+        "demand is highest at that time",
+        "farmers store all their produce",
+        "transport costs rise sharply",
+        "yam is imported at that time",
+        "supply is abundant at harvest, so the price falls"
+      ],
+      "text": "The price of yam is usually lowest at harvest time because",
+      "topic": "Agricultural Economics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "An extension agent carries new research findings and improved farming practices to farmers, demonstrates them, and advises farmers so that they adopt practices that raise productivity and income.",
+      "id": "waec-agricultural-science-042",
+      "options": [
+        "collect taxes from farmers",
+        "buy all farm produce",
+        "link research findings to farmers and help them adopt improved practices",
+        "own farmland for farmers",
+        "repair farm machines only"
+      ],
+      "text": "The main role of an agricultural extension agent is to",
+      "topic": "Agricultural Extension",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In a method demonstration the extension agent shows farmers, step by step, how to perform a farming practice such as proper fertiliser application or vaccination, so they can copy it correctly.",
+      "id": "waec-agricultural-science-043",
+      "options": [
+        "showing farmers how to carry out a practice step by step",
+        "telling farmers the results of a trial only",
+        "giving farmers loans",
+        "writing reports for the government only",
+        "testing soil samples in a laboratory only"
+      ],
+      "text": "A method demonstration in agricultural extension involves",
+      "topic": "Agricultural Extension",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Adoption begins with awareness, when the farmer first learns that the innovation exists. Interest, evaluation and trial follow before the farmer finally adopts the practice.",
+      "id": "waec-agricultural-science-044",
+      "options": [
+        "Trial",
+        "Adoption",
+        "Evaluation",
+        "Interest",
+        "Awareness"
+      ],
+      "text": "Which of the following is the first stage in the adoption process of a new farm innovation?",
+      "topic": "Agricultural Extension",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The plough is a primary tillage implement. It cuts, lifts and turns over the soil, burying weeds and crop residues and loosening the ground for further seedbed preparation.",
+      "id": "waec-agricultural-science-045",
+      "options": [
+        "harvesting crops",
+        "spraying pesticides",
+        "threshing grain",
+        "turning over the soil in primary tillage",
+        "watering crops"
+      ],
+      "text": "The plough is used on the farm mainly for",
+      "topic": "Farm Tools and Machinery",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The harrow is a secondary tillage implement used after ploughing. It breaks up large soil clods, levels the surface and produces a fine seedbed suitable for sowing seeds.",
+      "id": "waec-agricultural-science-046",
+      "options": [
+        "break clods, level the soil and prepare a fine seedbed",
+        "turn over virgin soil",
+        "plant seeds in rows",
+        "harvest root crops",
+        "pump water for irrigation"
+      ],
+      "text": "The harrow is used after ploughing mainly to",
+      "topic": "Farm Tools and Machinery",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "A knapsack sprayer is carried on the operator's back and is used to spray liquid chemicals such as insecticides, fungicides and herbicides evenly over crops or weeds.",
+      "id": "waec-agricultural-science-047",
+      "options": [
+        "applying liquid pesticides and herbicides",
+        "ploughing the soil",
+        "harvesting maize",
+        "grinding grain",
+        "irrigating large fields"
+      ],
+      "text": "A knapsack sprayer is used on the farm for",
+      "topic": "Farm Tools and Machinery",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The power take-off shaft transfers rotary power from the tractor engine to implements such as mowers, threshers and pumps, so they can work while the tractor moves or stands still.",
+      "id": "waec-agricultural-science-048",
+      "options": [
+        "transfer power from the tractor engine to driven implements",
+        "store fuel for the tractor",
+        "steer the tractor",
+        "carry harvested produce",
+        "cool the tractor engine"
+      ],
+      "text": "The power take-off shaft of a tractor is used to",
+      "topic": "Farm Tools and Machinery",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Agroforestry deliberately combines trees with crops or livestock on the same piece of land. The trees provide shade, fodder, timber and soil protection while crops or animals give food and income.",
+      "id": "waec-agricultural-science-049",
+      "options": [
+        "only timber trees are grown",
+        "crops are grown without any trees",
+        "only livestock are kept",
+        "forest is cleared for farming",
+        "trees are grown together with crops or livestock on the same land"
+      ],
+      "text": "Agroforestry is best defined as a farming system in which",
+      "topic": "Agroforestry",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "In alley cropping, food crops are planted in the alleys between rows of trees or shrubs such as Leucaena. The trees are pruned regularly and their leaves are used as mulch or green manure to enrich the soil.",
+      "id": "waec-agricultural-science-050",
+      "options": [
+        "in a forest without clearing",
+        "after burning all trees",
+        "between rows of trees or shrubs",
+        "as a single crop alone",
+        "under water"
+      ],
+      "text": "Alley cropping is a form of agroforestry in which food crops are grown",
+      "topic": "Agroforestry",
+      "year": "2025"
+    }
+  ],
+  "subject": "Agricultural Science",
+  "version": 1
+}
