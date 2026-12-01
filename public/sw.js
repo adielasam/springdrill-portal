@@ -1,8 +1,8 @@
-/* SpringDrill service worker — OFFLINE JAMB PRACTICE ONLY.
+/* SpringDrill service worker — OFFLINE JAMB + WAEC PRACTICE ONLY.
  *
  * SAFETY: this worker must NEVER disturb the portal. It only ever handles:
- *   - the public /jamb-practice document (network-first, cache fallback),
- *   - the static question packs under /jamb-packs/*.json (cache-first),
+ *   - the public /jamb-practice and /waec-practice documents (network-first, cache fallback),
+ *   - the static question packs under /jamb-packs/*.json and /waec-packs/*.json (cache-first),
  *   - the PWA manifest, icons and logo images (cache-first),
  *   - hashed Next.js static assets under /_next/static/ (cache-first —
  *     content-hashed and immutable, so a cached copy can never be stale).
@@ -15,7 +15,7 @@
  * changes in a way that must reach devices that already cached it: old
  * caches are deleted on activate.
  */
-const CACHE_VERSION = "sd-pwa-v4";
+const CACHE_VERSION = "sd-pwa-v5";
 const PACK_CACHE = CACHE_VERSION + "-packs";
 const SHELL_CACHE = CACHE_VERSION + "-shell";
 
@@ -28,6 +28,7 @@ const PACK_URLS = [
   "/jamb-packs/chemistry.json",
   "/jamb-packs/economics.json",
   "/jamb-packs/government.json",
+  "/waec-packs/mathematics.json",
 ];
 
 const SHELL_URLS = [
@@ -105,7 +106,7 @@ async function networkFirstDocument(request) {
     const cached = await caches.match(request, { ignoreSearch: true });
     if (cached) return cached;
     return new Response(
-      "<!doctype html><title>SpringDrill — offline</title><main style=\"font-family:sans-serif;padding:2rem;max-width:34rem;margin:auto\"><h1>You are offline</h1><p>JAMB practice has not been saved on this device yet. Connect to the internet once and open the practice page — it will then work fully offline.</p><p><a href=\"/jamb-practice\">Try again</a></p></main>",
+      "<!doctype html><title>SpringDrill — offline</title><main style=\"font-family:sans-serif;padding:2rem;max-width:34rem;margin:auto\"><h1>You are offline</h1><p>JAMB or WAEC practice has not been saved on this device yet. Connect to the internet once and open the practice page — it will then work fully offline.</p><p><a href=\"/jamb-practice\">JAMB practice</a> · <a href=\"/waec-practice\">WAEC practice</a></p></main>",
       { status: 200, headers: { "Content-Type": "text/html" } },
     );
   }
@@ -130,6 +131,12 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // WAEC question packs: cache-first, same as the JAMB packs.
+  if (path.indexOf("/waec-packs/") === 0 && path.endsWith(".json")) {
+    event.respondWith(cacheFirst(request, PACK_CACHE));
+    return;
+  }
+
   // Manifest, icons, logo images: cache-first.
   if (
     path === "/manifest.webmanifest" ||
@@ -148,8 +155,12 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // The practice page document only: network-first, cache fallback.
-  if ((path === "/jamb-practice" || path === "/jamb-practice/") && request.mode === "navigate") {
+  // The practice page documents only: network-first, cache fallback.
+  if (
+    (path === "/jamb-practice" || path === "/jamb-practice/" ||
+      path === "/waec-practice" || path === "/waec-practice/") &&
+    request.mode === "navigate"
+  ) {
     event.respondWith(networkFirstDocument(request));
     return;
   }
