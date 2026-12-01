@@ -1,0 +1,726 @@
+{
+  "subject": "English Language",
+  "version": 1,
+  "questions": [
+    {
+      "id": "waec-english-001",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. He gave a CANDID account of what happened.",
+      "options": ["secretive", "frank", "rude", "hesitant", "cautious"],
+      "answer": 1,
+      "explanation": "Candid means truthful and straightforward, so frank is the nearest in meaning."
+    },
+    {
+      "id": "waec-english-002",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. Food was SCARCE during the drought.",
+      "options": ["rare", "costly", "limited", "abundant", "few"],
+      "answer": 3,
+      "explanation": "Scarce means in short supply; its opposite is abundant, meaning existing in large quantities."
+    },
+    {
+      "id": "waec-english-003",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. The meticulous teacher marked every script carefully.",
+      "options": ["thorough", "careless", "hasty", "lazy", "strict"],
+      "answer": 0,
+      "explanation": "Meticulous means showing great attention to detail, so thorough is the nearest in meaning."
+    },
+    {
+      "id": "waec-english-004",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. His answer was VAGUE.",
+      "options": ["unclear", "dim", "faint", "clear", "obscure"],
+      "answer": 3,
+      "explanation": "Vague means not clear or definite; its opposite is clear."
+    },
+    {
+      "id": "waec-english-005",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct meaning of the word in capital letters. The committee's decision was UNANIMOUS.",
+      "options": ["Most members agreed", "All members agreed", "The chairman decided alone", "Members voted in secret", "The decision was delayed"],
+      "answer": 1,
+      "explanation": "Unanimous means agreed by everyone involved, so all members agreed."
+    },
+    {
+      "id": "waec-english-006",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. Neither the teacher nor the students ___ present at the meeting.",
+      "options": ["was", "is", "has been", "is being", "were"],
+      "answer": 4,
+      "explanation": "With neither...nor, the verb agrees with the nearer subject, students, which is plural, so were is correct."
+    },
+    {
+      "id": "waec-english-007",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. Each of the boys ___ given a prize for good conduct.",
+      "options": ["have been", "are", "were", "has been", "have"],
+      "answer": 3,
+      "explanation": "Each is singular, so it takes the singular verb has been."
+    },
+    {
+      "id": "waec-english-008",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the option that contains the error in the sentence: 'The informations provided were very useful.'",
+      "options": ["provided", "were", "very useful", "No error", "The informations"],
+      "answer": 4,
+      "explanation": "Information is an uncountable noun and has no plural form, so informations is wrong."
+    },
+    {
+      "id": "waec-english-009",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the option that contains the error in the sentence: 'One of the boys have gone home.'",
+      "options": ["One of the boys", "gone", "have", "home", "No error"],
+      "answer": 2,
+      "explanation": "The subject is One, which is singular, so the verb should be has, not have."
+    },
+    {
+      "id": "waec-english-010",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. The region is ABUNDANT in mineral resources.",
+      "options": ["poor", "famous", "rich in people", "dry", "plentiful"],
+      "answer": 4,
+      "explanation": "Abundant means existing in large quantities, so plentiful is the nearest in meaning."
+    },
+    {
+      "id": "waec-english-011",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. The GENEROUS man gave money to the poor.",
+      "options": ["kind", "wealthy", "stingy", "cheerful", "honest"],
+      "answer": 2,
+      "explanation": "Generous means willing to give; its opposite is stingy, meaning unwilling to give."
+    },
+    {
+      "id": "waec-english-012",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct meaning of the word in capital letters. Because he was FRUGAL, he saved enough money to build a house.",
+      "options": ["wasteful", "careful with money", "greedy", "wealthy", "lucky"],
+      "answer": 1,
+      "explanation": "Frugal means careful with money and avoiding waste."
+    },
+    {
+      "id": "waec-english-013",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. The news ___ very good this morning.",
+      "options": ["are", "is", "were", "have been", "be"],
+      "answer": 1,
+      "explanation": "News is singular in form and takes a singular verb, so is is correct."
+    },
+    {
+      "id": "waec-english-014",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. I wish I ___ harder when I was in school.",
+      "options": ["study", "studied", "had studied", "will study", "am studying"],
+      "answer": 2,
+      "explanation": "After wish about the past, the past perfect had studied is used to express regret about something that did not happen."
+    },
+    {
+      "id": "waec-english-015",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the option that contains the error in the sentence: 'She did not come because she was ill, isn't it?'",
+      "options": ["isn't it", "She", "did not come", "because she was ill", "No error"],
+      "answer": 0,
+      "explanation": "The question tag must match the main clause: the subject is she and the verb is was, so the tag should be was she?"
+    },
+    {
+      "id": "waec-english-016",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. The DILIGENT student passed with distinction.",
+      "options": ["lazy", "clever", "lucky", "hardworking", "quiet"],
+      "answer": 3,
+      "explanation": "Diligent means showing steady hard work, so hardworking is the nearest in meaning."
+    },
+    {
+      "id": "waec-english-017",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. The BRAVE soldier faced the enemy without fear.",
+      "options": ["strong", "bold", "fearless", "proud", "cowardly"],
+      "answer": 4,
+      "explanation": "Brave means showing courage; its opposite is cowardly, meaning lacking courage."
+    },
+    {
+      "id": "waec-english-018",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. Hardly had we arrived ___ it started to rain.",
+      "options": ["than", "when", "then", "before", "after"],
+      "answer": 1,
+      "explanation": "Hardly had is followed by when, not than, which follows no sooner."
+    },
+    {
+      "id": "waec-english-019",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. The committee ___ divided on the matter.",
+      "options": ["is", "was", "has been", "are", "is being"],
+      "answer": 3,
+      "explanation": "When the members of a committee act as individuals, the collective noun takes a plural verb; divided shows the members disagree, so are is correct."
+    },
+    {
+      "id": "waec-english-020",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct meaning of the word in capital letters. The fame of most pop stars is EPHEMERAL.",
+      "options": ["lasting", "widespread", "deserved", "short-lived", "growing"],
+      "answer": 3,
+      "explanation": "Ephemeral means lasting for a very short time."
+    },
+    {
+      "id": "waec-english-021",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the option that contains the error in the sentence: 'Between you and I, the plan will fail.'",
+      "options": ["Between", "you and I", "the plan", "will fail", "No error"],
+      "answer": 1,
+      "explanation": "After the preposition between, the object pronoun me is required, not I."
+    },
+    {
+      "id": "waec-english-022",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. The OBSTINATE boy refused to apologise.",
+      "options": ["polite", "gentle", "wise", "cheerful", "stubborn"],
+      "answer": 4,
+      "explanation": "Obstinate means stubbornly refusing to change one's mind."
+    },
+    {
+      "id": "waec-english-023",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. The museum keeps ANCIENT artefacts.",
+      "options": ["old", "rare", "valuable", "broken", "modern"],
+      "answer": 4,
+      "explanation": "Ancient means very old; its opposite is modern."
+    },
+    {
+      "id": "waec-english-024",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. By this time next year, I ___ my degree programme.",
+      "options": ["will complete", "complete", "am completing", "have completed", "will have completed"],
+      "answer": 4,
+      "explanation": "For an action completed before a stated future time, the future perfect will have completed is used."
+    },
+    {
+      "id": "waec-english-025",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the correct option to complete the sentence. If I had known about the meeting, I ___ come.",
+      "options": ["would have", "will", "would", "shall", "can"],
+      "answer": 0,
+      "explanation": "In a third conditional about the past, the main clause uses would have plus the past participle."
+    },
+    {
+      "id": "waec-english-026",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the option that contains the error in the sentence: 'The dog chased it's tail all afternoon.'",
+      "options": ["The dog", "it's", "chased", "tail", "No error"],
+      "answer": 1,
+      "explanation": "It's means it is; the possessive form, with no apostrophe, is its."
+    },
+    {
+      "id": "waec-english-027",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word nearest in meaning to the word in capital letters. The water in the glass is TRANSPARENT.",
+      "options": ["coloured", "dirty", "clear", "thick", "dark"],
+      "answer": 2,
+      "explanation": "Transparent means allowing light through so that objects behind can be seen clearly, so clear is the nearest in meaning."
+    },
+    {
+      "id": "waec-english-028",
+      "year": "2025",
+      "topic": "Lexis and Structure",
+      "text": "Choose the word opposite in meaning to the word in capital letters. The team celebrated their VICTORY.",
+      "options": ["success", "trophy", "defeat", "celebration", "match"],
+      "answer": 2,
+      "explanation": "Victory means winning; its opposite is defeat."
+    },
+    {
+      "id": "waec-english-029",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that is stressed on the second syllable.",
+      "options": ["photograph", "beautiful", "economy", "government", "celebrate"],
+      "answer": 2,
+      "explanation": "Economy is pronounced e-CON-o-my, with the stress on the second syllable; the others are stressed on the first syllable."
+    },
+    {
+      "id": "waec-english-030",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that is stressed on the first syllable.",
+      "options": ["telephone", "discover", "important", "understand", "education"],
+      "answer": 0,
+      "explanation": "Telephone is pronounced TEL-e-phone, stressed on the first syllable; discover and important are stressed on the second, while understand and education are stressed on the third."
+    },
+    {
+      "id": "waec-english-031",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "On which syllable is the word 'photography' stressed?",
+      "options": ["second", "first", "third", "fourth", "fifth"],
+      "answer": 0,
+      "explanation": "Photography is pronounced pho-TOG-ra-phy, with the stress on the second syllable."
+    },
+    {
+      "id": "waec-english-032",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that has the same vowel sound as the vowel in 'seat'.",
+      "options": ["meet", "sit", "set", "bed", "bit"],
+      "answer": 0,
+      "explanation": "Both seat and meet contain the long vowel sound /i:/."
+    },
+    {
+      "id": "waec-english-033",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that has the same vowel sound as the vowel in 'cup'.",
+      "options": ["put", "cut", "full", "book", "good"],
+      "answer": 1,
+      "explanation": "Both cup and cut contain the vowel sound /ʌ/."
+    },
+    {
+      "id": "waec-english-034",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that has the same vowel sound as the vowel in 'law'.",
+      "options": ["cot", "cat", "cut", "caught", "coat"],
+      "answer": 3,
+      "explanation": "Both law and caught contain the long vowel sound /ɔ:/."
+    },
+    {
+      "id": "waec-english-035",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that contains the same consonant sound as 'sh' in 'ship'.",
+      "options": ["nation", "measure", "church", "zip", "sing"],
+      "answer": 0,
+      "explanation": "The 'ti' in nation is pronounced /ʃ/, the same sound as 'sh' in ship."
+    },
+    {
+      "id": "waec-english-036",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that contains the same consonant sound as 'th' in 'think'.",
+      "options": ["this", "that", "those", "they", "three"],
+      "answer": 4,
+      "explanation": "The 'th' in think is the voiceless sound /θ/, which also begins three; the others begin with the voiced /ð/."
+    },
+    {
+      "id": "waec-english-037",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that rhymes with 'though'.",
+      "options": ["go", "through", "tough", "cough", "enough"],
+      "answer": 0,
+      "explanation": "Though is pronounced /ðəʊ/, which rhymes with go."
+    },
+    {
+      "id": "waec-english-038",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that rhymes with 'bread'.",
+      "options": ["bead", "said", "breed", "need", "deed"],
+      "answer": 1,
+      "explanation": "Bread is pronounced /bred/, which rhymes with said."
+    },
+    {
+      "id": "waec-english-039",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word in which a letter is silent.",
+      "options": ["kite", "night", "knight", "kind", "keen"],
+      "answer": 2,
+      "explanation": "In knight, the letter k is not pronounced."
+    },
+    {
+      "id": "waec-english-040",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word in which the letter 'p' is silent.",
+      "options": ["paper", "psychology", "people", "purpose", "plenty"],
+      "answer": 1,
+      "explanation": "In psychology, the initial p is silent."
+    },
+    {
+      "id": "waec-english-041",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "A yes/no question, such as 'Are you coming?', is usually spoken with a ___ tone.",
+      "options": ["falling", "rising", "flat", "low", "level"],
+      "answer": 1,
+      "explanation": "Yes/no questions are normally spoken with a rising tone."
+    },
+    {
+      "id": "waec-english-042",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "A wh-question, such as 'Where are you going?', is usually spoken with a ___ tone.",
+      "options": ["rising", "rising-falling", "falling", "level", "flat"],
+      "answer": 2,
+      "explanation": "Wh-questions are normally spoken with a falling tone."
+    },
+    {
+      "id": "waec-english-043",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "In normal speech, the words that are usually stressed in a sentence are the ___ words.",
+      "options": ["function", "short", "first", "last", "content"],
+      "answer": 4,
+      "explanation": "Content words such as nouns, main verbs, adjectives and adverbs carry the meaning and are stressed; function words such as articles and prepositions are usually unstressed."
+    },
+    {
+      "id": "waec-english-044",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that is stressed on the third syllable.",
+      "options": ["beautiful", "education", "important", "photograph", "government"],
+      "answer": 1,
+      "explanation": "Education is pronounced ed-u-CA-tion, with the stress on the third syllable; beautiful, photograph and government are stressed on the first syllable, and important on the second."
+    },
+    {
+      "id": "waec-english-045",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that has the same vowel sound as the vowel in 'food'.",
+      "options": ["mood", "good", "foot", "book", "cook"],
+      "answer": 0,
+      "explanation": "Both food and mood contain the long vowel sound /u:/."
+    },
+    {
+      "id": "waec-english-046",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that contains the same consonant sound as 's' in 'measure'.",
+      "options": ["ship", "vision", "church", "sing", "zip"],
+      "answer": 1,
+      "explanation": "The 's' in measure is the voiced sound /ʒ/, which also occurs in vision."
+    },
+    {
+      "id": "waec-english-047",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "Choose the word that rhymes with 'cough'.",
+      "options": ["off", "though", "through", "bough", "dough"],
+      "answer": 0,
+      "explanation": "Cough is pronounced /kɒf/, which rhymes with off."
+    },
+    {
+      "id": "waec-english-048",
+      "year": "2025",
+      "topic": "Oral English",
+      "text": "In the sentence 'I did not say you stole the money', if the speaker stresses the word 'I', what does the speaker mean?",
+      "options": ["The speaker said something else", "The speaker denies stealing", "The money was not stolen", "The speaker said it quietly", "Someone else said it"],
+      "answer": 4,
+      "explanation": "Stressing I contrasts the speaker with someone else, implying that another person said it, not the speaker."
+    },
+    {
+      "id": "waec-english-049",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen Musa was twelve years old, his father gave him a small plot of land behind their house and told him it was his to farm. Musa was delighted. He cleared the weeds, planted maize and groundnuts, and watered the crops every evening after school. In the first year, the rains were good and his harvest was the best in the family. The second year was different. The rains failed, the soil cracked, and most of his maize withered. Musa was bitterly disappointed, but his father encouraged him to try again. He dug a shallow well, carried water in buckets, and saved what was left of his crops. That season, Musa learnt a lesson he never forgot: a farmer cannot control the weather, but hard work and patience can save a harvest.\n\nAccording to the passage, why did Musa's father give him the plot of land?",
+      "options": ["To keep him away from school", "To sell the land later", "So that he could farm it", "To punish him", "To test his strength"],
+      "answer": 2,
+      "explanation": "The passage says his father gave him the plot and told him it was his to farm."
+    },
+    {
+      "id": "waec-english-050",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen Musa was twelve years old, his father gave him a small plot of land behind their house and told him it was his to farm. Musa was delighted. He cleared the weeds, planted maize and groundnuts, and watered the crops every evening after school. In the first year, the rains were good and his harvest was the best in the family. The second year was different. The rains failed, the soil cracked, and most of his maize withered. Musa was bitterly disappointed, but his father encouraged him to try again. He dug a shallow well, carried water in buckets, and saved what was left of his crops. That season, Musa learnt a lesson he never forgot: a farmer cannot control the weather, but hard work and patience can save a harvest.\n\nWhy was Musa disappointed in the second year?",
+      "options": ["His father took the land away", "The rains failed and his crops withered", "He had no seeds to plant", "His friends laughed at him", "He fell ill"],
+      "answer": 1,
+      "explanation": "In the second year the rains failed, the soil cracked and most of his maize withered."
+    },
+    {
+      "id": "waec-english-051",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen Musa was twelve years old, his father gave him a small plot of land behind their house and told him it was his to farm. Musa was delighted. He cleared the weeds, planted maize and groundnuts, and watered the crops every evening after school. In the first year, the rains were good and his harvest was the best in the family. The second year was different. The rains failed, the soil cracked, and most of his maize withered. Musa was bitterly disappointed, but his father encouraged him to try again. He dug a shallow well, carried water in buckets, and saved what was left of his crops. That season, Musa learnt a lesson he never forgot: a farmer cannot control the weather, but hard work and patience can save a harvest.\n\nWhat lesson did Musa learn?",
+      "options": ["A farmer cannot control the weather, but hard work and patience can save a harvest", "Farming is a waste of time", "Maize grows better than groundnuts", "Wells are better than rain", "Fathers always know best"],
+      "answer": 0,
+      "explanation": "The passage states the lesson directly in its last sentence."
+    },
+    {
+      "id": "waec-english-052",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen Musa was twelve years old, his father gave him a small plot of land behind their house and told him it was his to farm. Musa was delighted. He cleared the weeds, planted maize and groundnuts, and watered the crops every evening after school. In the first year, the rains were good and his harvest was the best in the family. The second year was different. The rains failed, the soil cracked, and most of his maize withered. Musa was bitterly disappointed, but his father encouraged him to try again. He dug a shallow well, carried water in buckets, and saved what was left of his crops. That season, Musa learnt a lesson he never forgot: a farmer cannot control the weather, but hard work and patience can save a harvest.\n\nThe phrase 'the rains failed' in the passage means that ___",
+      "options": ["it rained too much", "the rain fell at night", "the rain destroyed the house", "the rain did not come", "the rain came late in the day"],
+      "answer": 3,
+      "explanation": "When rains fail, they do not come in the expected season, so the crops lack water."
+    },
+    {
+      "id": "waec-english-053",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen the old library in Ezzamgbo town closed its doors, many people thought it would never open again. The roof leaked, the shelves were empty, and the few books that remained were covered in dust. Then a group of young teachers decided to act. They wrote letters to former pupils of the town, asking for donations of books and money. Within three months, over two thousand books arrived from all parts of the country. Volunteers painted the walls, repaired the roof and arranged the books on new shelves. On the day the library reopened, children crowded through the doors before the ribbon was even cut. Today, the library is the busiest place in the town, and every evening students sit at its long tables, reading under the bright lights.\n\nWhy did many people think the library would never open again?",
+      "options": ["The teachers were on strike", "The town had no children", "The books were stolen by thieves", "The government banned libraries", "The roof leaked and the shelves were empty"],
+      "answer": 4,
+      "explanation": "The passage describes the library as ruined, with a leaking roof, empty shelves and dusty books, which made people doubt it would reopen."
+    },
+    {
+      "id": "waec-english-054",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen the old library in Ezzamgbo town closed its doors, many people thought it would never open again. The roof leaked, the shelves were empty, and the few books that remained were covered in dust. Then a group of young teachers decided to act. They wrote letters to former pupils of the town, asking for donations of books and money. Within three months, over two thousand books arrived from all parts of the country. Volunteers painted the walls, repaired the roof and arranged the books on new shelves. On the day the library reopened, children crowded through the doors before the ribbon was even cut. Today, the library is the busiest place in the town, and every evening students sit at its long tables, reading under the bright lights.\n\nHow did the teachers raise books for the library?",
+      "options": ["They bought them with their salaries", "They borrowed them from other towns", "They wrote to former pupils asking for donations", "They printed new books themselves", "They asked the government for a loan"],
+      "answer": 2,
+      "explanation": "The teachers wrote letters to former pupils asking for donations of books and money."
+    },
+    {
+      "id": "waec-english-055",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen the old library in Ezzamgbo town closed its doors, many people thought it would never open again. The roof leaked, the shelves were empty, and the few books that remained were covered in dust. Then a group of young teachers decided to act. They wrote letters to former pupils of the town, asking for donations of books and money. Within three months, over two thousand books arrived from all parts of the country. Volunteers painted the walls, repaired the roof and arranged the books on new shelves. On the day the library reopened, children crowded through the doors before the ribbon was even cut. Today, the library is the busiest place in the town, and every evening students sit at its long tables, reading under the bright lights.\n\nWhat shows that the library is now popular?",
+      "options": ["The roof no longer leaks", "Children crowded through the doors on reopening day and it is now the busiest place in town", "The teachers wrote letters", "The books arrived from all parts of the country", "The walls were painted"],
+      "answer": 1,
+      "explanation": "Children crowding in on reopening day and the library now being the busiest place in town both show its popularity."
+    },
+    {
+      "id": "waec-english-056",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nWhen the old library in Ezzamgbo town closed its doors, many people thought it would never open again. The roof leaked, the shelves were empty, and the few books that remained were covered in dust. Then a group of young teachers decided to act. They wrote letters to former pupils of the town, asking for donations of books and money. Within three months, over two thousand books arrived from all parts of the country. Volunteers painted the walls, repaired the roof and arranged the books on new shelves. On the day the library reopened, children crowded through the doors before the ribbon was even cut. Today, the library is the busiest place in the town, and every evening students sit at its long tables, reading under the bright lights.\n\nThe best title for the passage is ___",
+      "options": ["The Old Roof", "Letters from Teachers", "Children and Books", "The Library That Came Back to Life", "The Town of Ezzamgbo"],
+      "answer": 3,
+      "explanation": "The passage tells how a dead library was revived by the community, so the title about the library coming back to life fits best."
+    },
+    {
+      "id": "waec-english-057",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nClean water is something many people take for granted, but for the people of Umuokoro village, it was once a daily struggle. The only stream was a two-hour walk away, and during the dry season it often dried up completely. Women and children rose before dawn to fetch water, and the water they carried home was often dirty. Then, with the help of a charity, the village sank a borehole in the centre of the village. At first, some villagers doubted that water would be found, but when the drill struck water at last, the whole village celebrated. Today, every household in Umuokoro has clean water within a few minutes' walk, and the hours once spent fetching water are now used for farming, schooling and trade.\n\nWhat was the main problem faced by the people of Umuokoro?",
+      "options": ["Clean water was far away and often dirty", "They had no roads", "They had no school", "The charity refused to help", "The stream was too deep"],
+      "answer": 0,
+      "explanation": "The only stream was a two-hour walk away, dried up in the dry season, and the water carried home was often dirty."
+    },
+    {
+      "id": "waec-english-058",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nClean water is something many people take for granted, but for the people of Umuokoro village, it was once a daily struggle. The only stream was a two-hour walk away, and during the dry season it often dried up completely. Women and children rose before dawn to fetch water, and the water they carried home was often dirty. Then, with the help of a charity, the village sank a borehole in the centre of the village. At first, some villagers doubted that water would be found, but when the drill struck water at last, the whole village celebrated. Today, every household in Umuokoro has clean water within a few minutes' walk, and the hours once spent fetching water are now used for farming, schooling and trade.\n\nHow was the problem solved?",
+      "options": ["The villagers moved to another town", "A borehole was sunk in the centre of the village", "The stream was cleaned every day", "Rain water was collected in tanks", "The government built a dam"],
+      "answer": 1,
+      "explanation": "With the help of a charity, the village sank a borehole in its centre and struck water."
+    },
+    {
+      "id": "waec-english-059",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nClean water is something many people take for granted, but for the people of Umuokoro village, it was once a daily struggle. The only stream was a two-hour walk away, and during the dry season it often dried up completely. Women and children rose before dawn to fetch water, and the water they carried home was often dirty. Then, with the help of a charity, the village sank a borehole in the centre of the village. At first, some villagers doubted that water would be found, but when the drill struck water at last, the whole village celebrated. Today, every household in Umuokoro has clean water within a few minutes' walk, and the hours once spent fetching water are now used for farming, schooling and trade.\n\nThe phrase 'take for granted' in the passage means ___",
+      "options": ["to be thankful for", "to accept without appreciating", "to refuse to use", "to pay heavily for", "to give away freely"],
+      "answer": 1,
+      "explanation": "To take something for granted is to accept it as normal without appreciating it."
+    },
+    {
+      "id": "waec-english-060",
+      "year": "2025",
+      "topic": "Comprehension",
+      "text": "Read the following passage and answer the question.\n\nClean water is something many people take for granted, but for the people of Umuokoro village, it was once a daily struggle. The only stream was a two-hour walk away, and during the dry season it often dried up completely. Women and children rose before dawn to fetch water, and the water they carried home was often dirty. Then, with the help of a charity, the village sank a borehole in the centre of the village. At first, some villagers doubted that water would be found, but when the drill struck water at last, the whole village celebrated. Today, every household in Umuokoro has clean water within a few minutes' walk, and the hours once spent fetching water are now used for farming, schooling and trade.\n\nAccording to the passage, the borehole has helped the villagers by ___",
+      "options": ["making the stream flow again", "bringing more visitors to the village", "providing jobs for drillers", "ending the dry season", "giving them more time for farming, schooling and trade"],
+      "answer": 4,
+      "explanation": "The passage says the hours once spent fetching water are now used for farming, schooling and trade."
+    },
+    {
+      "id": "waec-english-061",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nWhat is the main idea of the passage?",
+      "options": ["Famous people are lucky", "Young people should not dream", "Footballers earn more than musicians", "Practice is boring", "Success in fame requires discipline, patience and hard work, not talent alone"],
+      "answer": 4,
+      "explanation": "The passage argues throughout that fame comes from talent joined to discipline, patience and hard work, not from luck or talent alone."
+    },
+    {
+      "id": "waec-english-062",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nThe best title for the passage is ___",
+      "options": ["Behind the Fame", "The Wealth of the Famous", "Fame Is Easy", "Young People's Dreams", "How to Become a Footballer"],
+      "answer": 0,
+      "explanation": "The passage is about the hidden effort behind fame, so Behind the Fame captures its subject best."
+    },
+    {
+      "id": "waec-english-063",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nAccording to the passage, what do young people often fail to see?",
+      "options": ["The wealth of famous people", "The years of practice, disappointments and sacrifices behind success", "The admiration of fans", "The talent of famous people", "The joy of performing"],
+      "answer": 1,
+      "explanation": "The passage says young people do not see the years of practice, disappointments and sacrifices behind every success story."
+    },
+    {
+      "id": "waec-english-064",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nThe sentence 'Fame may look like luck, but it is most often the reward of steady effort' means that ___",
+      "options": ["famous people are never lucky", "luck is more important than effort", "success usually comes from steady effort rather than chance", "steady effort guarantees fame", "famous people work only for money"],
+      "answer": 2,
+      "explanation": "The sentence contrasts the appearance of luck with the reality that success usually follows steady effort."
+    },
+    {
+      "id": "waec-english-065",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nWhich of the following is a suitable summary of the passage?",
+      "options": ["Famous musicians and footballers are wealthy and admired.", "Talent alone is enough to become famous.", "Young people should give up their dreams.", "Young people dream of fame, but success demands talent joined to discipline, patience and hard work over many years.", "Practice is the only thing that matters in life."],
+      "answer": 3,
+      "explanation": "This sentence covers the whole passage: the dream of fame, and the discipline, patience and hard work that success actually demands."
+    },
+    {
+      "id": "waec-english-066",
+      "year": "2025",
+      "topic": "Summary",
+      "text": "Read the following passage and answer the question.\n\nMany young people dream of becoming famous musicians, actors or footballers. They see the wealth and admiration that success brings and imagine that fame is easy to achieve. What they do not see are the years of practice, the disappointments and the sacrifices behind every success story. Talent alone is rarely enough; it must be joined to discipline, patience and hard work. Those who succeed are usually those who keep practising long after others have given up. Fame may look like luck, but it is most often the reward of steady effort.\n\nThe writer's main purpose is to ___",
+      "options": ["explain that fame is the reward of steady effort, not luck", "entertain the reader with stories of famous people", "warn young people that fame is impossible", "compare musicians with footballers", "describe the wealth of celebrities"],
+      "answer": 0,
+      "explanation": "The writer's aim is to explain that fame is earned by steady effort rather than luck."
+    },
+    {
+      "id": "waec-english-067",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. After years of struggling, the small company finally BIT THE DUST.",
+      "options": ["became very dusty", "moved to a new town", "failed and closed down", "became very rich", "changed its name"],
+      "answer": 2,
+      "explanation": "To bite the dust means to fail or be defeated."
+    },
+    {
+      "id": "waec-english-068",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. She BURNT THE MIDNIGHT OIL to finish her project before the deadline.",
+      "options": ["wasted fuel carelessly", "cooked food at night", "slept very early", "lit a lamp in her room", "worked late into the night"],
+      "answer": 4,
+      "explanation": "To burn the midnight oil means to work or study late into the night."
+    },
+    {
+      "id": "waec-english-069",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. He visits his hometown ONCE IN A BLUE MOON.",
+      "options": ["every month", "at night", "once a year", "very rarely", "every weekend"],
+      "answer": 3,
+      "explanation": "Once in a blue moon means very rarely."
+    },
+    {
+      "id": "waec-english-070",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. When the teacher said the class failed because of poor preparation, she HIT THE NAIL ON THE HEAD.",
+      "options": ["hurt herself", "spoke too loudly", "said exactly the right thing", "accused the students wrongly", "hit a nail with a hammer"],
+      "answer": 2,
+      "explanation": "To hit the nail on the head means to say exactly the right thing."
+    },
+    {
+      "id": "waec-english-071",
+      "year": "2025",
+      "topic": "Registers",
+      "text": "Choose the word that correctly completes the sentence. The judge delivered the ___ after listening to all the evidence.",
+      "options": ["diagnosis", "invoice", "editorial", "verdict", "sermon"],
+      "answer": 3,
+      "explanation": "In the legal register, the decision given by a judge or jury at the end of a trial is called a verdict."
+    },
+    {
+      "id": "waec-english-072",
+      "year": "2025",
+      "topic": "Registers",
+      "text": "Choose the word that correctly completes the sentence. The doctor wrote a ___ for the medicine the patient needed.",
+      "options": ["affidavit", "warrant", "recipe", "prescription", "memo"],
+      "answer": 3,
+      "explanation": "In the medical register, a doctor's written order for medicine is a prescription."
+    },
+    {
+      "id": "waec-english-073",
+      "year": "2025",
+      "topic": "Registers",
+      "text": "Choose the word that correctly completes the sentence. An ___ is an amount a bank allows a customer to withdraw beyond the balance in the account.",
+      "options": ["dividend", "premium", "tariff", "rebate", "overdraft"],
+      "answer": 4,
+      "explanation": "In the banking register, an overdraft is the facility of withdrawing more money than is in the account."
+    },
+    {
+      "id": "waec-english-074",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. Losing that job was A BLESSING IN DISGUISE because it pushed him to start his own business.",
+      "options": ["something good that seemed bad at first", "a secret gift", "a punishment from God", "a lucky accident with no benefit", "a disguise worn to church"],
+      "answer": 0,
+      "explanation": "A blessing in disguise is something that seems bad at first but turns out to be good."
+    },
+    {
+      "id": "waec-english-075",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. Do not SPILL THE BEANS about the surprise party.",
+      "options": ["cook beans for guests", "drop food on the floor", "reveal the secret", "waste money", "tell a lie"],
+      "answer": 2,
+      "explanation": "To spill the beans means to reveal a secret."
+    },
+    {
+      "id": "waec-english-076",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. I have done my part; THE BALL IS IN YOUR COURT now.",
+      "options": ["the game has ended", "you have lost the match", "it is your turn to act", "you should play football", "the court is closed"],
+      "answer": 2,
+      "explanation": "The ball is in your court means it is your turn to take action."
+    },
+    {
+      "id": "waec-english-077",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. She stayed at home because she was feeling UNDER THE WEATHER.",
+      "options": ["caught in the rain", "very angry", "afraid of thunder", "slightly ill", "too hot"],
+      "answer": 3,
+      "explanation": "To be under the weather means to feel slightly ill."
+    },
+    {
+      "id": "waec-english-078",
+      "year": "2025",
+      "topic": "Registers",
+      "text": "Choose the word that correctly completes the sentence. In football, a player is ___ if he is ahead of the last defender when the ball is played to him.",
+      "options": ["out", "foul", "corner", "penalty", "offside"],
+      "answer": 4,
+      "explanation": "In the sports register, a player in that position is said to be offside."
+    },
+    {
+      "id": "waec-english-079",
+      "year": "2025",
+      "topic": "Registers",
+      "text": "Choose the word that correctly completes the sentence. The priest delivered a ___ during the Sunday service.",
+      "options": ["verdict", "editorial", "sermon", "bulletin", "invoice"],
+      "answer": 2,
+      "explanation": "In the religious register, a talk given by a priest during worship is a sermon."
+    },
+    {
+      "id": "waec-english-080",
+      "year": "2025",
+      "topic": "Idioms",
+      "text": "Choose the meaning of the idiom in capital letters. That car COST AN ARM AND A LEG.",
+      "options": ["was very expensive", "was very cheap", "was damaged in an accident", "was bought on credit", "was painted red"],
+      "answer": 0,
+      "explanation": "To cost an arm and a leg means to be very expensive."
+    }
+  ]
+}

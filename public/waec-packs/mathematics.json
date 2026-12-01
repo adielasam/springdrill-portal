@@ -299,8 +299,458 @@
    "text": "Two angles of a triangle are 65° and 75°. Find the third angle.",
    "topic": "Geometry and Trigonometry",
    "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "12 = 2² × 3 and 18 = 2 × 3². The LCM takes the highest power of each prime: 2² × 3² = 4 × 9 = 36.",
+   "id": "waec-mathematics-021",
+   "options": [
+    "18",
+    "24",
+    "36",
+    "54",
+    "72"
+   ],
+   "text": "Find the lowest common multiple (LCM) of 12 and 18.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Simple interest = ₦20,000 × 5 × 2 ÷ 100 = ₦2,000. The total amount is ₦20,000 + ₦2,000 = ₦22,000.",
+   "id": "waec-mathematics-022",
+   "options": [
+    "₦21,000",
+    "₦22,000",
+    "₦23,000",
+    "₦24,000",
+    "₦25,000"
+   ],
+   "text": "A sum of ₦20,000 is invested at 5% simple interest per annum. Find the total amount after 2 years.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 0,
+   "explanation": "0.45 = 45/100. Dividing the numerator and the denominator by 5 gives 9/20, which cannot be reduced further.",
+   "id": "waec-mathematics-023",
+   "options": [
+    "9/20",
+    "4/9",
+    "9/25",
+    "1/2",
+    "5/11"
+   ],
+   "text": "Express 0.45 as a fraction in its lowest terms.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Move the decimal point 4 places to the right to get 4.5, so 0.00045 = 4.5 × 10⁻⁴.",
+   "id": "waec-mathematics-024",
+   "options": [
+    "4.5 × 10⁻³",
+    "4.5 × 10⁻⁴",
+    "45 × 10⁻⁵",
+    "0.45 × 10⁻³",
+    "4.5 × 10⁻⁵"
+   ],
+   "text": "Express 0.00045 in standard form.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 3,
+   "explanation": "The ratio 2 : 3 : 5 has 2 + 3 + 5 = 10 parts. The largest share is 5/10 × ₦12,000 = ₦6,000.",
+   "id": "waec-mathematics-025",
+   "options": [
+    "₦2,400",
+    "₦3,600",
+    "₦4,800",
+    "₦6,000",
+    "₦7,200"
+   ],
+   "text": "₦12,000 is shared among three boys in the ratio 2 : 3 : 5. Find the largest share.",
+   "topic": "Numbers and Numeration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "(x + 3)(x − 4) = x² − 4x + 3x − 12 = x² − x − 12.",
+   "id": "waec-mathematics-026",
+   "options": [
+    "x² + x − 12",
+    "x² − x − 12",
+    "x² − 7x − 12",
+    "x² + x + 12",
+    "x² − 12"
+   ],
+   "text": "Expand (x + 3)(x − 4).",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "2x + 3 = 5x − 9, so 3 + 9 = 5x − 2x, giving 12 = 3x and x = 4.",
+   "id": "waec-mathematics-027",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "text": "Solve the equation 2x + 3 = 5x − 9.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 3,
+   "explanation": "Substitute a = 3 and b = 2: 2a² + 3b = 2 × 3² + 3 × 2 = 2 × 9 + 6 = 18 + 6 = 24.",
+   "id": "waec-mathematics-028",
+   "options": [
+    "12",
+    "18",
+    "21",
+    "24",
+    "30"
+   ],
+   "text": "If a = 3 and b = 2, find the value of 2a² + 3b.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 0,
+   "explanation": "9x² − 25 is a difference of two squares: 9x² = (3x)² and 25 = 5², so 9x² − 25 = (3x − 5)(3x + 5).",
+   "id": "waec-mathematics-029",
+   "options": [
+    "(3x − 5)(3x + 5)",
+    "(3x + 5)(3x + 5)",
+    "(x − 5)(9x + 5)",
+    "(3x − 25)(3x + 1)",
+    "(9x − 5)(x + 5)"
+   ],
+   "text": "Factorise 9x² − 25.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "2x − 5 < 9, so 2x < 14 and x < 7.",
+   "id": "waec-mathematics-030",
+   "options": [
+    "x < 2",
+    "x < 7",
+    "x > 7",
+    "x < 5",
+    "x > 2"
+   ],
+   "text": "Solve the inequality 2x − 5 < 9.",
+   "topic": "Algebraic Processes",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The sum of the interior angles of a polygon with n sides is (n − 2) × 180°. For a pentagon, n = 5, so the sum is 3 × 180° = 540°.",
+   "id": "waec-mathematics-031",
+   "options": [
+    "360°",
+    "540°",
+    "720°",
+    "900°",
+    "1,080°"
+   ],
+   "text": "Find the sum of the interior angles of a pentagon.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 0,
+   "explanation": "tan θ = opposite ÷ adjacent = 5/12, so the opposite side is 5 and the adjacent side is 12. The hypotenuse is √(5² + 12²) = √169 = 13, so sin θ = 5/13.",
+   "id": "waec-mathematics-032",
+   "options": [
+    "5/13",
+    "12/13",
+    "5/12",
+    "13/5",
+    "12/5"
+   ],
+   "text": "If tan θ = 5/12 and θ is acute, find sin θ.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "The angle at the circumference is half the angle at the centre subtended by the same chord, so it is 120° ÷ 2 = 60°.",
+   "id": "waec-mathematics-033",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°",
+    "120°"
+   ],
+   "text": "The angle at the centre of a circle is 120°. Find the angle subtended by the same chord at the circumference.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Perimeter = 2(length + width), so 24 = 2(8 + width). Dividing by 2 gives 12 = 8 + width, so the width is 4 cm.",
+   "id": "waec-mathematics-034",
+   "options": [
+    "3 cm",
+    "4 cm",
+    "5 cm",
+    "6 cm",
+    "8 cm"
+   ],
+   "text": "The perimeter of a rectangle is 24 cm and its length is 8 cm. Find its width.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "sin 30° = 1/2 and cos 60° = 1/2, so sin 30° + cos 60° = 1/2 + 1/2 = 1.",
+   "id": "waec-mathematics-035",
+   "options": [
+    "0",
+    "0.5",
+    "1",
+    "√3/2",
+    "2"
+   ],
+   "text": "Find the value of sin 30° + cos 60°.",
+   "topic": "Geometry and Trigonometry",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Area of a trapezium = ½ × (sum of parallel sides) × height = ½ × (8 + 12) × 5 = ½ × 20 × 5 = 50 cm².",
+   "id": "waec-mathematics-036",
+   "options": [
+    "40 cm²",
+    "50 cm²",
+    "60 cm²",
+    "100 cm²",
+    "25 cm²"
+   ],
+   "text": "Find the area of a trapezium with parallel sides 8 cm and 12 cm and height 5 cm.",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 3,
+   "explanation": "Volume of a cuboid = length × breadth × height = 5 × 4 × 3 = 60 cm³.",
+   "id": "waec-mathematics-037",
+   "options": [
+    "12 cm³",
+    "30 cm³",
+    "47 cm³",
+    "60 cm³",
+    "120 cm³"
+   ],
+   "text": "Find the volume of a cuboid of length 5 cm, breadth 4 cm and height 3 cm.",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "Circumference = 2πr = 2 × (22/7) × 14 = 2 × 22 × 2 = 88 cm.",
+   "id": "waec-mathematics-038",
+   "options": [
+    "44 cm",
+    "66 cm",
+    "88 cm",
+    "176 cm",
+    "616 cm"
+   ],
+   "text": "Find the circumference of a circle of radius 14 cm. (Take π = 22/7.)",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 4,
+   "explanation": "A cube has 6 square faces. Total surface area = 6 × 5² = 6 × 25 = 150 cm².",
+   "id": "waec-mathematics-039",
+   "options": [
+    "25 cm²",
+    "75 cm²",
+    "100 cm²",
+    "125 cm²",
+    "150 cm²"
+   ],
+   "text": "Find the total surface area of a cube of side 5 cm.",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "Area of a sector = (angle ÷ 360°) × πr² = (90 ÷ 360) × (22/7) × 7² = ¼ × (22/7) × 49 = ¼ × 154 = 38.5 cm².",
+   "id": "waec-mathematics-040",
+   "options": [
+    "19.25 cm²",
+    "38.5 cm²",
+    "77 cm²",
+    "154 cm²",
+    "11 cm²"
+   ],
+   "text": "Find the area of a sector of a circle of radius 7 cm with angle 90° at the centre. (Take π = 22/7.)",
+   "topic": "Mensuration",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The mode is the value that occurs most often. The number 3 occurs three times, more than any other number in the set.",
+   "id": "waec-mathematics-041",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "text": "Find the mode of the numbers 2, 3, 5, 3, 7, 3, 4.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "The range is the highest value minus the lowest value: 25 − 7 = 18.",
+   "id": "waec-mathematics-042",
+   "options": [
+    "13",
+    "15",
+    "18",
+    "25",
+    "7"
+   ],
+   "text": "Find the range of the numbers 12, 18, 7, 25, 10.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The sum of the five numbers is 5 × 12 = 60. Removing the number 20 leaves 60 − 20 = 40, so the mean of the remaining four numbers is 40 ÷ 4 = 10.",
+   "id": "waec-mathematics-043",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "15",
+    "20"
+   ],
+   "text": "The mean of five numbers is 12. One of the numbers is 20. Find the mean of the remaining four numbers.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "Counting the marks: the mark 3 appears three times in the list, so 3 students scored 3 marks.",
+   "id": "waec-mathematics-044",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "text": "The marks scored by 10 students are 1, 2, 2, 3, 3, 3, 4, 4, 5, 5. How many students scored 3 marks?",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "The numbers are already in order. With 6 values, the median is the average of the 3rd and 4th values: (12 + 15) ÷ 2 = 13.5.",
+   "id": "waec-mathematics-045",
+   "options": [
+    "12",
+    "13",
+    "13.5",
+    "15",
+    "16.5"
+   ],
+   "text": "Find the median of the numbers 5, 8, 12, 15, 18, 20.",
+   "topic": "Statistics",
+   "year": "2025"
+  },
+  {
+   "answer": 0,
+   "explanation": "The two tosses are independent, so the probability of a head on both is 1/2 × 1/2 = 1/4.",
+   "id": "waec-mathematics-046",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1/3",
+    "2/3"
+   ],
+   "text": "Two fair coins are tossed at once. What is the probability of obtaining two heads?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "There are 4 + 6 = 10 balls in total and 6 are black, so the probability of not picking a white ball is 6/10 = 3/5.",
+   "id": "waec-mathematics-047",
+   "options": [
+    "2/5",
+    "3/5",
+    "2/3",
+    "3/2",
+    "1/2"
+   ],
+   "text": "A bag contains 4 white balls and 6 black balls. A ball is picked at random. What is the probability that it is NOT white?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 2,
+   "explanation": "The prime numbers on a die are 2, 3 and 5 — 3 out of 6 outcomes — so the probability is 3/6 = 1/2.",
+   "id": "waec-mathematics-048",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3",
+    "5/6"
+   ],
+   "text": "A fair die is thrown once. What is the probability of obtaining a prime number?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "The numbers greater than 4 on a die are 5 and 6 — 2 out of 6 outcomes — so the probability is 2/6 = 1/3.",
+   "id": "waec-mathematics-049",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3",
+    "5/6"
+   ],
+   "text": "A fair die is thrown once. What is the probability of obtaining a number greater than 4?",
+   "topic": "Probability",
+   "year": "2025"
+  },
+  {
+   "answer": 1,
+   "explanation": "There are 4 aces in a pack of 52 cards, so the probability is 4/52 = 1/13.",
+   "id": "waec-mathematics-050",
+   "options": [
+    "1/4",
+    "1/13",
+    "4/13",
+    "1/52",
+    "1/26"
+   ],
+   "text": "A card is picked at random from a standard pack of 52 playing cards. What is the probability that it is an ace?",
+   "topic": "Probability",
+   "year": "2025"
   }
  ],
  "subject": "Mathematics",
- "version": 1
+ "version": 2
 }

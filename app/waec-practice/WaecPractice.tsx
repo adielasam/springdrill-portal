@@ -570,7 +570,7 @@ export default function WaecPractice({ initialSubject }: { initialSubject?: Pack
           <fieldset className="sd-wp-field">
             <legend className="sd-wp-field-label">Set size</legend>
             <div className="sd-wp-choice-row" role="group" aria-label="Set size">
-              {[10, 20].map((n) => (
+              {[10, 20, 50, 80].map((n) => (
                 <button
                   key={n}
                   type="button"

@@ -1,0 +1,756 @@
+{
+  "questions": [
+    {
+      "answer": 4,
+      "explanation": "Each thimble division is 0.5 mm / 50 = 0.01 mm. The thimble contributes 25 x 0.01 mm = 0.25 mm. Total reading = 5.5 mm + 0.25 mm = 5.75 mm.",
+      "id": "waec-physics-001",
+      "options": [
+        "6.25 mm",
+        "5.25 mm",
+        "5.50 mm",
+        "6.00 mm",
+        "5.75 mm"
+      ],
+      "text": "A micrometer screw gauge with a pitch of 0.5 mm reads 5.5 mm on the main scale and 25 divisions on the thimble scale. What is the diameter of the wire being measured?",
+      "topic": "Measurements",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Pressure is force per unit area. Force has unit newton = kg m s^-2. Dividing by area (m^2) gives kg m s^-2 / m^2 = kg m^-1 s^-2, which is the pascal in base units.",
+      "id": "waec-physics-002",
+      "options": [
+        "kg m s^-2",
+        "kg m^-1 s^-2",
+        "kg m^2 s^-2",
+        "kg m s^-1",
+        "kg m^-1 s^-1"
+      ],
+      "text": "Which of the following is the SI unit of pressure expressed in base units?",
+      "topic": "Measurements",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Energy (work) is force x distance. Force has dimensions M L T^-2, so force x distance gives M L T^-2 x L = M L^2 T^-2. Momentum is M L T^-1, power is M L^2 T^-3 and pressure is M L^-1 T^-2.",
+      "id": "waec-physics-003",
+      "options": [
+        "Momentum",
+        "Power",
+        "Pressure",
+        "Energy",
+        "Force"
+      ],
+      "text": "A physical quantity has dimensions M L^2 T^-2. Which of the following quantities has these dimensions?",
+      "topic": "Measurements",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Using v = u + at with u = 0, a = 2 m/s^2 and t = 5 s: v = 0 + 2 x 5 = 10 m/s.",
+      "id": "waec-physics-004",
+      "options": [
+        "5 m/s",
+        "10 m/s",
+        "15 m/s",
+        "8 m/s",
+        "12 m/s"
+      ],
+      "text": "A car starts from rest and accelerates uniformly at 2 m/s^2 for 5 s. What is its final velocity?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Velocity x time has the dimensions of length, so the area under a velocity-time graph (velocity multiplied by time) gives the displacement of the body. The gradient of the graph gives acceleration.",
+      "id": "waec-physics-005",
+      "options": [
+        "Acceleration",
+        "Force",
+        "Momentum",
+        "Displacement",
+        "Velocity"
+      ],
+      "text": "The area under a velocity-time graph represents which of the following quantities?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "In a vacuum there is no air resistance, so both objects fall with the same acceleration due to gravity (g = 10 m/s^2), independent of mass. They therefore take the same time to fall the same height and reach the ground together.",
+      "id": "waec-physics-006",
+      "options": [
+        "The heavier object reaches the ground first",
+        "Both objects reach the ground at the same time",
+        "The heavier object falls more slowly",
+        "The result depends on the shape of the objects",
+        "The lighter object reaches the ground first"
+      ],
+      "text": "Two objects of masses 2 kg and 10 kg are dropped from the same height at the same time in a vacuum. Which of the following is true?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "At the maximum height the projectile momentarily stops rising before it starts to fall, so its vertical velocity is zero at that instant. Only the horizontal component of velocity remains, unchanged throughout the flight.",
+      "id": "waec-physics-007",
+      "options": [
+        "Zero",
+        "Maximum",
+        "Equal to the horizontal component",
+        "Equal to the initial velocity",
+        "Negative"
+      ],
+      "text": "A projectile is fired at an angle to the horizontal. At the highest point of its trajectory, what is the vertical component of its velocity?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "For perpendicular forces the resultant is found by Pythagoras' theorem: R = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5 N.",
+      "id": "waec-physics-008",
+      "options": [
+        "25 N",
+        "7 N",
+        "5 N",
+        "12 N",
+        "1 N"
+      ],
+      "text": "Two forces of 3 N and 4 N act on a body at right angles to each other. What is the magnitude of their resultant force?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "By Newton's second law, F = ma, so a = F / m = 20 N / 4 kg = 5 m/s^2.",
+      "id": "waec-physics-009",
+      "options": [
+        "16 m/s^2",
+        "5 m/s^2",
+        "0.2 m/s^2",
+        "80 m/s^2",
+        "1 m/s^2"
+      ],
+      "text": "A force of 20 N acts on a body of mass 4 kg initially at rest. What is the acceleration produced?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The limiting frictional force is F = mu x R, where R is the normal reaction. On a horizontal surface R = mg = 10 x 10 = 100 N, so F = 0.4 x 100 = 40 N.",
+      "id": "waec-physics-010",
+      "options": [
+        "400 N",
+        "25 N",
+        "100 N",
+        "40 N",
+        "4 N"
+      ],
+      "text": "A block of mass 10 kg rests on a horizontal surface. If the coefficient of limiting friction between the block and the surface is 0.4, what force is needed to just move the block? (g = 10 m/s^2)",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Total momentum is conserved: initial momentum = 2 x 4 + 2 x 0 = 8 kg m/s. After collision the combined mass is 4 kg, so common velocity v = 8 / 4 = 2 m/s.",
+      "id": "waec-physics-011",
+      "options": [
+        "8 m/s",
+        "4 m/s",
+        "3 m/s",
+        "1 m/s",
+        "2 m/s"
+      ],
+      "text": "A body of mass 2 kg moving at 4 m/s collides with a stationary body of mass 2 kg and they stick together. What is their common velocity after the collision?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Impulse is force multiplied by the time for which it acts: J = F x t = 50 N x 0.2 s = 10 N s. It is also equal to the change in momentum of the body.",
+      "id": "waec-physics-012",
+      "options": [
+        "5 N s",
+        "10 N s",
+        "250 N s",
+        "25 N s",
+        "50 N s"
+      ],
+      "text": "A constant force of 50 N acts on a body for 0.2 s. What is the impulse of the force?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Kinetic energy = 1/2 mv^2 = 1/2 x 2 x 5^2 = 1/2 x 2 x 25 = 25 J.",
+      "id": "waec-physics-013",
+      "options": [
+        "25 J",
+        "10 J",
+        "50 J",
+        "100 J",
+        "125 J"
+      ],
+      "text": "What is the kinetic energy of a body of mass 2 kg moving with a velocity of 5 m/s?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Work done against gravity equals the gain in gravitational potential energy: W = mgh = 5 x 10 x 4 = 200 J.",
+      "id": "waec-physics-014",
+      "options": [
+        "20 J",
+        "50 J",
+        "100 J",
+        "200 J",
+        "400 J"
+      ],
+      "text": "A load of mass 5 kg is raised vertically through a height of 4 m. How much work is done against gravity? (g = 10 m/s^2)",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Power is the rate of doing work: P = W / t = 600 J / 20 s = 30 W.",
+      "id": "waec-physics-015",
+      "options": [
+        "20 W",
+        "1200 W",
+        "30 W",
+        "12 W",
+        "120 W"
+      ],
+      "text": "A machine does 600 J of work in 20 s. What is the power developed by the machine?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Centripetal acceleration a = v^2 / r = 10^2 / 20 = 100 / 20 = 5 m/s^2, directed towards the centre of the circle.",
+      "id": "waec-physics-016",
+      "options": [
+        "5 m/s^2",
+        "0.5 m/s^2",
+        "200 m/s^2",
+        "2 m/s^2",
+        "20 m/s^2"
+      ],
+      "text": "A stone is whirled in a horizontal circle of radius 20 m at a speed of 10 m/s. What is its centripetal acceleration?",
+      "topic": "Mechanics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Wave speed v = f x lambda = 50 Hz x 0.4 m = 20 m/s.",
+      "id": "waec-physics-017",
+      "options": [
+        "200 m/s",
+        "20 m/s",
+        "12.5 m/s",
+        "125 m/s",
+        "50 m/s"
+      ],
+      "text": "A wave has a frequency of 50 Hz and a wavelength of 0.4 m. What is its speed?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Every wave transfers energy from one place to another without a net transfer of matter. Electromagnetic waves need no medium, transverse waves can be polarised but longitudinal waves cannot, and only light travels at the speed of light.",
+      "id": "waec-physics-018",
+      "options": [
+        "They are all longitudinal",
+        "They all travel at the speed of light",
+        "They need a material medium to travel",
+        "They transfer energy without transferring matter",
+        "They can all be polarised"
+      ],
+      "text": "Which of the following is a property of all waves?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "The pulse travels to the cliff and back, so the total distance covered is 340 x 0.5 = 170 m. The cliff is half of this, 170 / 2 = 85 m away.",
+      "id": "waec-physics-019",
+      "options": [
+        "85 m",
+        "340 m",
+        "680 m",
+        "42.5 m",
+        "170 m"
+      ],
+      "text": "A sound pulse sent towards a cliff returns as an echo after 0.5 s. If the speed of sound in air is 340 m/s, how far away is the cliff?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "In a sound wave the particles of the medium vibrate to and fro along the direction of travel, which is the definition of a longitudinal wave. Light, radio waves and X-rays are transverse electromagnetic waves, and water ripples are surface waves.",
+      "id": "waec-physics-020",
+      "options": [
+        "Sound wave",
+        "Water ripple",
+        "Radio wave",
+        "X-ray",
+        "Light wave"
+      ],
+      "text": "Which of the following is a longitudinal wave?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Sound travels fastest in solids, slower in liquids and slowest in gases, because the particles are closest together in solids and the elastic restoring forces are strongest. Sound cannot travel at all in a vacuum. Steel is the solid medium listed.",
+      "id": "waec-physics-021",
+      "options": [
+        "Oil",
+        "Water",
+        "Steel",
+        "Air",
+        "Vacuum"
+      ],
+      "text": "In which of the following media does sound travel fastest?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "The nth harmonic has frequency n times the fundamental frequency. The third harmonic is 3 x 100 Hz = 300 Hz.",
+      "id": "waec-physics-022",
+      "options": [
+        "400 Hz",
+        "100 Hz",
+        "500 Hz",
+        "300 Hz",
+        "200 Hz"
+      ],
+      "text": "The fundamental frequency of a stretched string is 100 Hz. What is the frequency of its third harmonic?",
+      "topic": "Waves",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "By Ohm's law, I = V / R = 12 V / 4 ohms = 3 A.",
+      "id": "waec-physics-023",
+      "options": [
+        "8 A",
+        "0.33 A",
+        "48 A",
+        "3 A",
+        "16 A"
+      ],
+      "text": "A potential difference of 12 V is applied across a resistor of resistance 4 ohms. What current flows through the resistor?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "For resistors in series the total resistance is the sum of the individual resistances: R = 2 + 3 + 5 = 10 ohms.",
+      "id": "waec-physics-024",
+      "options": [
+        "30 ohms",
+        "15 ohms",
+        "3 ohms",
+        "10 ohms",
+        "6 ohms"
+      ],
+      "text": "Resistors of 2 ohms, 3 ohms and 5 ohms are connected in series. What is their total resistance?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "For resistors in parallel, 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2, so R = 2 ohms.",
+      "id": "waec-physics-025",
+      "options": [
+        "3 ohms",
+        "1 ohm",
+        "2 ohms",
+        "4 ohms",
+        "9 ohms"
+      ],
+      "text": "Resistors of 6 ohms and 3 ohms are connected in parallel. What is their combined resistance?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Electrical power P = V x I = 240 V x 5 A = 1200 W.",
+      "id": "waec-physics-026",
+      "options": [
+        "48 W",
+        "1200 W",
+        "2400 W",
+        "240 W",
+        "4800 W"
+      ],
+      "text": "An electric heater operates on a 240 V supply and draws a current of 5 A. What is its power rating?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Energy = power x time = 100 W x 5 h = 500 Wh = 0.5 kWh.",
+      "id": "waec-physics-027",
+      "options": [
+        "5 kWh",
+        "500 kWh",
+        "1 kWh",
+        "0.5 kWh",
+        "50 kWh"
+      ],
+      "text": "A 100 W electric bulb is switched on for 5 hours. How much electrical energy does it consume?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "In a metal, raising the temperature makes the ions vibrate more vigorously, so the conduction electrons collide more often and the resistance rises. Shortening the wire or increasing its cross-sectional area lowers the resistance.",
+      "id": "waec-physics-028",
+      "options": [
+        "Its temperature decreases",
+        "Its cross-sectional area increases",
+        "Its length decreases",
+        "The voltage across it decreases",
+        "Its temperature increases"
+      ],
+      "text": "The resistance of a metallic conductor increases when which of the following happens?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Current I = Q / t, the quantity of electric charge passing a point per second. Its unit, the ampere, is one coulomb per second.",
+      "id": "waec-physics-029",
+      "options": [
+        "Resistance",
+        "Charge",
+        "Energy",
+        "Voltage",
+        "Power"
+      ],
+      "text": "Electric current is defined as the rate of flow of which of the following?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Total resistance = external resistance + internal resistance = 2.5 + 0.5 = 3.0 ohms. Current I = E / total resistance = 1.5 / 3.0 = 0.5 A.",
+      "id": "waec-physics-030",
+      "options": [
+        "3 A",
+        "0.6 A",
+        "1.5 A",
+        "0.25 A",
+        "0.5 A"
+      ],
+      "text": "A cell of e.m.f. 1.5 V and internal resistance 0.5 ohm is connected to an external resistor of 2.5 ohms. What current flows in the circuit?",
+      "topic": "Electricity",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Iron is strongly attracted to a magnet and can itself be magnetised, which is the definition of a ferromagnetic material. Copper and aluminium are non-magnetic, and wood and glass are insulators that are not attracted to magnets.",
+      "id": "waec-physics-031",
+      "options": [
+        "Iron",
+        "Copper",
+        "Glass",
+        "Aluminium",
+        "Wood"
+      ],
+      "text": "Which of the following materials is ferromagnetic?",
+      "topic": "Magnetism",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Fleming's left-hand rule relates the directions of the magnetic field, the current and the force on a conductor (the motor effect). The right-hand rule is used for electromagnetic induction, while Lenz's law and Faraday's law concern the direction and size of an induced e.m.f.",
+      "id": "waec-physics-032",
+      "options": [
+        "Fleming's right-hand rule",
+        "Lenz's law",
+        "Faraday's law",
+        "Fleming's left-hand rule",
+        "Ohm's law"
+      ],
+      "text": "The direction of the force on a current-carrying conductor placed in a magnetic field is given by which of the following rules?",
+      "topic": "Magnetism",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "For an ideal transformer, Vs / Vp = Ns / Np, so Vs = 20 x (1000 / 200) = 20 x 5 = 100 V. The transformer steps the voltage up because the secondary has more turns.",
+      "id": "waec-physics-033",
+      "options": [
+        "100 V",
+        "4 V",
+        "1000 V",
+        "20 V",
+        "200 V"
+      ],
+      "text": "A transformer has 200 turns in its primary coil and 1000 turns in its secondary coil. If the primary voltage is 20 V, what is the secondary voltage?",
+      "topic": "Magnetism",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Faraday's law states that the induced e.m.f. is proportional to the rate of change of magnetic flux linkage through the coil. A stronger magnet can help, but it is how fast the flux changes that determines the size of the e.m.f.",
+      "id": "waec-physics-034",
+      "options": [
+        "The strength of the magnet only",
+        "The length of the wire only",
+        "The colour of the coil",
+        "The temperature of the coil",
+        "The rate of change of magnetic flux through the coil"
+      ],
+      "text": "The magnitude of the e.m.f. induced in a coil depends mainly on which of the following?",
+      "topic": "Magnetism",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "By the law of reflection, the angle of reflection equals the angle of incidence, both measured from the normal. The angle of reflection is therefore 30 degrees.",
+      "id": "waec-physics-035",
+      "options": [
+        "30 degrees",
+        "90 degrees",
+        "15 degrees",
+        "45 degrees",
+        "60 degrees"
+      ],
+      "text": "A ray of light strikes a plane mirror at an angle of incidence of 30 degrees to the normal. What is the angle of reflection?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "By Snell's law, n = sin i / sin r = sin 60 / sin 30 = 0.866 / 0.5 = 1.73.",
+      "id": "waec-physics-036",
+      "options": [
+        "1.50",
+        "2.00",
+        "1.33",
+        "1.00",
+        "1.73"
+      ],
+      "text": "A ray of light passes from air into glass with an angle of incidence of 60 degrees and an angle of refraction of 30 degrees. What is the refractive index of the glass?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "The critical angle c satisfies sin c = 1 / n = 1 / 1.5 = 0.667, so c = sin^-1(0.667) which is approximately 42 degrees.",
+      "id": "waec-physics-037",
+      "options": [
+        "30 degrees",
+        "42 degrees",
+        "48 degrees",
+        "60 degrees",
+        "35 degrees"
+      ],
+      "text": "The refractive index of a certain glass is 1.5. What is the critical angle for light travelling from the glass into air?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "Using the mirror formula 1/v + 1/u = 1/f: 1/v = 1/10 - 1/20 = 2/20 - 1/20 = 1/20, so v = 20 cm. The image is real, inverted and the same size as the object.",
+      "id": "waec-physics-038",
+      "options": [
+        "10 cm",
+        "6.7 cm",
+        "20 cm",
+        "30 cm",
+        "40 cm"
+      ],
+      "text": "An object is placed 20 cm in front of a concave mirror of focal length 10 cm. How far from the mirror is the image formed?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Using the lens formula 1/v - 1/u = 1/f with magnitudes: 1/v = 1/f - 1/u = 1/20 - 1/30 = 3/60 - 2/60 = 1/60, so v = 60 cm. The image is real, inverted and magnified.",
+      "id": "waec-physics-039",
+      "options": [
+        "60 cm",
+        "30 cm",
+        "20 cm",
+        "120 cm",
+        "12 cm"
+      ],
+      "text": "An object is placed 30 cm from a convex lens of focal length 20 cm. How far from the lens is the image formed?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "A plane mirror forms an image behind the mirror that cannot be caught on a screen (virtual), upright, the same size as the object, and as far behind the mirror as the object is in front of it.",
+      "id": "waec-physics-040",
+      "options": [
+        "Real, inverted and magnified",
+        "Real, upright and diminished",
+        "Virtual, upright and the same size as the object",
+        "Virtual, inverted and the same size as the object",
+        "Real, inverted and the same size as the object"
+      ],
+      "text": "Which of the following correctly describes the image formed by a plane mirror?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 1,
+      "explanation": "Lens power P = 1 / f, with f in metres: P = 1 / 0.25 = 4 dioptres.",
+      "id": "waec-physics-041",
+      "options": [
+        "2 D",
+        "4 D",
+        "0.25 D",
+        "25 D",
+        "1 D"
+      ],
+      "text": "What is the power of a lens of focal length 0.25 m?",
+      "topic": "Optics",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Heat supplied Q = m x c x delta T = 2 x 4200 x 10 = 84,000 J.",
+      "id": "waec-physics-042",
+      "options": [
+        "8400 J",
+        "21000 J",
+        "168000 J",
+        "42000 J",
+        "84000 J"
+      ],
+      "text": "How much heat is needed to raise the temperature of 2 kg of water by 10 K? (Specific heat capacity of water = 4200 J/kg K)",
+      "topic": "Heat",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "Heat needed to melt a solid at its melting point is Q = m x L = 0.5 x 3.36 x 10^5 = 168,000 J. The temperature stays at 0 degrees Celsius while the ice melts.",
+      "id": "waec-physics-043",
+      "options": [
+        "168000 J",
+        "672000 J",
+        "336000 J",
+        "84000 J",
+        "16800 J"
+      ],
+      "text": "How much heat is needed to melt 0.5 kg of ice at 0 degrees Celsius? (Specific latent heat of fusion of ice = 3.36 x 10^5 J/kg)",
+      "topic": "Heat",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "Increase in length = alpha x L x delta T = 1.2 x 10^-5 x 2 x 50 = 1.2 x 10^-3 m = 1.2 mm.",
+      "id": "waec-physics-044",
+      "options": [
+        "0.12 mm",
+        "12 mm",
+        "0.6 mm",
+        "2.4 mm",
+        "1.2 mm"
+      ],
+      "text": "A steel rod of length 2 m is heated through a temperature rise of 50 K. By how much does its length increase? (Linear expansivity of steel = 1.2 x 10^-5 per K)",
+      "topic": "Heat",
+      "year": "2025"
+    },
+    {
+      "answer": 4,
+      "explanation": "At constant volume, pressure is directly proportional to absolute temperature (the pressure law): P2 = P1 x (T2 / T1) = 100 x (600 / 300) = 200 kPa.",
+      "id": "waec-physics-045",
+      "options": [
+        "600 kPa",
+        "300 kPa",
+        "100 kPa",
+        "50 kPa",
+        "200 kPa"
+      ],
+      "text": "A fixed mass of gas at constant volume has a pressure of 100 kPa at 300 K. What is its pressure when the temperature is raised to 600 K?",
+      "topic": "Heat",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "By Einstein's photoelectric equation, maximum kinetic energy = photon energy - work function = 5.0 eV - 2.0 eV = 3.0 eV.",
+      "id": "waec-physics-046",
+      "options": [
+        "1.0 eV",
+        "5.0 eV",
+        "3.0 eV",
+        "2.0 eV",
+        "7.0 eV"
+      ],
+      "text": "The work function of a metal surface is 2.0 eV. Light of photon energy 5.0 eV falls on the surface. What is the maximum kinetic energy of the emitted photoelectrons?",
+      "topic": "Modern Physics",
+      "year": "2025"
+    },
+    {
+      "answer": 0,
+      "explanation": "After each half-life the remaining fraction halves: after one half-life 1/2 remains, after two 1/4 remains, and after three 1/8 remains.",
+      "id": "waec-physics-047",
+      "options": [
+        "1/8",
+        "1/4",
+        "1/16",
+        "1/2",
+        "1/3"
+      ],
+      "text": "After three half-lives, what fraction of a radioactive sample remains undecayed?",
+      "topic": "Modern Physics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "20 days is two half-lives. After the first half-life 40 g remains, and after the second half-life half of that remains, giving 20 g.",
+      "id": "waec-physics-048",
+      "options": [
+        "10 g",
+        "60 g",
+        "20 g",
+        "80 g",
+        "40 g"
+      ],
+      "text": "A radioactive sample of mass 80 g has a half-life of 10 days. What mass remains after 20 days?",
+      "topic": "Modern Physics",
+      "year": "2025"
+    },
+    {
+      "answer": 2,
+      "explanation": "An alpha particle consists of two protons and two neutrons bound together, which is the nucleus of a helium atom. It carries a charge of +2e and has a mass number of 4.",
+      "id": "waec-physics-049",
+      "options": [
+        "A proton",
+        "A neutron",
+        "A helium nucleus",
+        "An electron",
+        "A photon"
+      ],
+      "text": "An alpha particle is best described as which of the following?",
+      "topic": "Modern Physics",
+      "year": "2025"
+    },
+    {
+      "answer": 3,
+      "explanation": "Photon energy E = h x f = 6.6 x 10^-34 x 5 x 10^14 = 33 x 10^-20 = 3.3 x 10^-19 J.",
+      "id": "waec-physics-050",
+      "options": [
+        "6.6 x 10^-19 J",
+        "3.3 x 10^-18 J",
+        "1.65 x 10^-18 J",
+        "3.3 x 10^-19 J",
+        "1.32 x 10^-19 J"
+      ],
+      "text": "What is the energy of a photon of frequency 5 x 10^14 Hz? (Planck's constant h = 6.6 x 10^-34 J s)",
+      "topic": "Modern Physics",
+      "year": "2025"
+    }
+  ],
+  "subject": "Physics",
+  "version": 1
+}

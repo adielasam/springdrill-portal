@@ -5,7 +5,14 @@
 // are original practice questions modelled on the WAEC syllabus, not past
 // questions; see public/waec-packs/.
 
-export type PackSubject = "mathematics";
+export type PackSubject =
+  | "mathematics"
+  | "english"
+  | "biology"
+  | "chemistry"
+  | "physics"
+  | "economics"
+  | "government";
 
 export interface PackQuestion {
   id: string;
@@ -39,6 +46,12 @@ export interface RunQuestion {
 
 export const PACK_SUBJECTS: { slug: PackSubject; label: string }[] = [
   { slug: "mathematics", label: "Mathematics" },
+  { slug: "english", label: "English Language" },
+  { slug: "biology", label: "Biology" },
+  { slug: "chemistry", label: "Chemistry" },
+  { slug: "physics", label: "Physics" },
+  { slug: "economics", label: "Economics" },
+  { slug: "government", label: "Government" },
 ];
 
 export const PACK_YEARS = ["2025"];
