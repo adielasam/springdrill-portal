@@ -48,7 +48,7 @@ const TOOL_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SpringDrill Background Remover",
-  url: "https://springdrill-portal.vercel.app/tools/remove-background",
+  url: "https://www.springdrill.cv/tools/remove-background",
   applicationCategory: "MultimediaApplication",
   operatingSystem: "Any (web browser)",
   description:

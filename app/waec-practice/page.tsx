@@ -49,7 +49,7 @@ const PRACTICE_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SpringDrill WAEC Practice",
-  url: "https://springdrill-portal.vercel.app/waec-practice",
+  url: "https://www.springdrill.cv/waec-practice",
   applicationCategory: "EducationalApplication",
   operatingSystem: "Any (web browser)",
   description:

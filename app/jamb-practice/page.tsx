@@ -56,7 +56,7 @@ const PRACTICE_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   name: "SpringDrill JAMB Practice",
-  url: "https://springdrill-portal.vercel.app/jamb-practice",
+  url: "https://www.springdrill.cv/jamb-practice",
   applicationCategory: "EducationalApplication",
   operatingSystem: "Any (web browser)",
   description:

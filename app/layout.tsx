@@ -28,7 +28,7 @@ const metropolis = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://springdrill-portal.vercel.app"),
+  metadataBase: new URL("https://www.springdrill.cv"),
   title: "SpringDrill — CBT, Results & Report Cards for Nigerian Schools",
   description: "SpringDrill helps Nigerian schools set CBT tests, auto-collate results and print report cards, generate lesson plans with AI, and give students JAMB practice.",
   keywords: ["CBT", "computer-based testing", "report cards", "school results", "JAMB practice", "Nigerian schools", "lesson plans"],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SpringDrill — CBT, Results & Report Cards for Nigerian Schools",
     description: "SpringDrill helps Nigerian schools set CBT tests, auto-collate results and print report cards, generate lesson plans with AI, and give students JAMB practice.",
-    url: "https://springdrill-portal.vercel.app",
+    url: "https://www.springdrill.cv",
     siteName: "SpringDrill",
     type: "website",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Teacher guiding students at computers in a Nigerian classroom" }],
@@ -61,8 +61,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "SpringDrill",
-  url: "https://springdrill-portal.vercel.app",
-  logo: "https://springdrill-portal.vercel.app/springdrill-logo.png",
+  url: "https://www.springdrill.cv",
+  logo: "https://www.springdrill.cv/springdrill-logo.png",
   description: "SpringDrill helps Nigerian schools set CBT tests, auto-collate results and print report cards, generate lesson plans with AI, and give students JAMB practice.",
   contactPoint: {
     "@type": "ContactPoint",
